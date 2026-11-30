@@ -18341,13 +18341,19 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "verified_new_release": true,
       "terms_status": "已核實條款",
       "filing": "115.11.19國壽字第1150110003號函備查（條款）",
-      "currency": "待核對（條款未載外幣收付約定）",
-      "change_type": "新商品（官網資訊公開已上架條款；銷售起日／通路待核對）",
+      "currency": "新臺幣",
+      "change_type": "已確認現售；銷售起日待核對",
       "id": "44258",
       "first_seen_at": "2026-11-19T09:40:52+08:00",
       "first_seen_source": "discovered",
       "status_checked_at": "2026-11-26",
-      "status_source_url": "https://www.cathaylife.com.tw/official/products/health-illness/zcqzcr"
+      "status_source_url": "https://www.cathaylife.com.tw/official/products/health-illness/zcqzcr",
+      "code": "ZCQ/ZCR",
+      "product_url": "https://www.cathaylife.com.tw/official/products/health-illness/zcqzcr",
+      "dm_url": "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/products/health-illness/ZCQZCR_DM.pdf",
+      "payment_terms": "15／20年",
+      "insure_age": "15年期0–55歲；20年期0–50歲",
+      "announcement_url": "https://www.cathaylife.com.tw/official/news/hotnews/iform26112677373-news1124"
     },
     {
       "name": "富邦人壽永富紅運外幣分紅終身壽險",
