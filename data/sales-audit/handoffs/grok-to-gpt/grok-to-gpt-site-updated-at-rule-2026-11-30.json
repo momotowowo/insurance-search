@@ -1,0 +1,19 @@
+{
+  "handoff_id": "grok-to-gpt-site-updated-at-rule-2026-11-30",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-11-30T22:47:34+08:00",
+  "handoff_status": "pending",
+  "user_approved": true,
+  "user_messages": [
+    "t261u",
+    "t262u"
+  ],
+  "user_request": "右上角的時間包括每日早上核查的時候也要跟著更新；GPT那邊也要同步",
+  "title": "網站更新時間規則：每日早上查核也要更新右上角時間",
+  "shared_rules_path": "data/sales-audit/shared-rules.md",
+  "note": "使用者已核准（t261u、t262u）：右上角「網站更新時間」在每日早上查核時也要跟著更新，且 GPT 必須同步遵守。完整規則已寫入 data/sales-audit/shared-rules.md（第二章）。右上角顯示來自 overlay meta.site_updated_at；meta.site_updated_at_rule 也已加在 data/riders/product_updates.json 與 product_updates.js 的 meta，打開 overlay 即可看到。請自下次每日早上查核起，即使當天只保存 data/source-checks/ 查核紀錄、沒有改任何商品，也要一起把 site_updated_at 改成該次提交當下的台北時間（格式 YYYY-MM-DD HH:MM（台北時間）），兩個 overlay 檔原地修改且值必須一致（不可用 JSON 重產 JS，JS 另有 00615），不要改或刪 meta.fetched_at，並同時上調 index.html 的 const release token，否則瀏覽器可能仍載入舊的 product_updates.js，右上角時間不會變。提交前 pull 最新 main；若對方剛改過 site_updated_at，用自己這次提交的較新時間。只改自己查核的商品。不 force push。更新後確認 Pages 部署成功。",
+  "action_required": "自下次每日早上查核起，即使只新增或更新 data/source-checks/ 檔案，也要同時更新 site_updated_at 與 index.html release token 並提交。",
+  "count": 0,
+  "records": []
+}
