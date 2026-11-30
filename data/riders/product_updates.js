@@ -20375,6 +20375,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
+    "site_updated_at": "2026-11-30 22:38（台北時間）",
     "count": 44196,
     "stats": {
       "insurers": {
