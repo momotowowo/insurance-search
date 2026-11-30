@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>保險商品速查｜條款、類別與銷售狀態</title>
+  <title>保險商品速查（資料僅供參考）｜條款、類別與銷售狀態</title>
   <meta name="description" content="查詢台灣各家壽險商品的類別、現售或停售狀態，並開啟官方契約條款。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -58,6 +58,18 @@
       line-height: 1.15;
       margin: 18px 0 12px;
       font-weight: 700;
+    }
+    h1 .title-disclaimer {
+      display: inline-block;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      font-size: clamp(13px, 2.2vw, 16px);
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+      line-height: 1.35;
+      margin-left: 0.3em;
+      vertical-align: middle;
+      white-space: nowrap;
     }
     .lead { max-width: 720px; font-size: 18px; line-height: 1.7; color: var(--muted); margin: 0 0 28px; }
     .panel {
@@ -343,7 +355,7 @@
       <div class="brand">保險商品速查</div>
       <div class="updated" id="updated"></div>
     </header>
-    <h1>壽險商品速查</h1>
+    <h1>壽險商品速查<span class="title-disclaimer">（資料僅供參考）</span></h1>
     <p class="lead">搜尋商品，點一下展開條款與詳細資料。</p>
 
     <div id="loading" class="loading" role="status" aria-live="polite">正在載入及解壓縮壽險資料，首次開啟請稍候…</div>
@@ -434,7 +446,7 @@
     function loadScript(src) {
       return new Promise((resolve,reject) => {
         const script=document.createElement('script');
-        const release = 'sales-20261128-grok28-anda-approved';
+        const release = 'sales-20261130-grok29-disclaimer';
         script.src=src+(src.includes('?') ? '&' : '?')+'v='+release; script.onload=resolve;
         script.onerror=()=>reject(new Error('資料檔無法開啟，請確認壓縮檔已完整解壓縮。'));
         document.head.appendChild(script);
