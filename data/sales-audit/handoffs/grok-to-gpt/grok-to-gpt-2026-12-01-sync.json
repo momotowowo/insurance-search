@@ -1,0 +1,48 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-01-sync",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-01T17:39:18.146182+08:00",
+  "handoff_status": "pending",
+  "user_approved": true,
+  "user_messages": [
+    "pt270u"
+  ],
+  "user_request": "同步讓GPT知道",
+  "title": "2026-12-01 Grok 已完成與待辦同步",
+  "shared_rules_path": "data/sales-audit/shared-rules.md",
+  "note": "使用者要求把 2026-12-01 Grok 已完成與待辦同步給 GPT（無法直接傳訊，故寫本手交接檔）。請先讀下列已完成 commit 與待辦；不要猜測日期；不要覆蓋 Grok 已改商品；保留有官方證據的內容。",
+  "completed": [
+    {
+      "commit": "a98fd77",
+      "summary": "國泰鑫安久久防癌定期 44282 新品入庫、富邦金享優退 44141 補官方發布日 2026-11-30"
+    },
+    {
+      "commit": "72e64be",
+      "summary": "臺銀新松柏長青 01817、03547 依使用者「以官網為主」改停售，stop_date 2026-12-01，保發中心當時仍顯示未停售，待其更新後再核對"
+    },
+    {
+      "commit": "e2154d0",
+      "summary": "國泰樂順心 10428 第2次部分變更改停售，無停售日；南山金大利 00570 早已於11/27停售 stop_date 2026-10-31"
+    }
+  ],
+  "reminders": [
+    "GPT 今天（12/01）沒有 data/source-checks/2026-12-01.json 的查核紀錄（該檔為 Grok 所寫）。",
+    "每日例行任務目前由使用者暫停，是否恢復由使用者決定。",
+    "GPT 每次推上網站（含只存查核紀錄）都必須更新 meta.site_updated_at（兩個 overlay 檔）及 index.html release token，見 data/sales-audit/shared-rules.md。",
+    "提交前讀最新 main、只改自己查核商品、不從JSON重產JS（JS有額外00615）、不覆蓋我方已改商品、保留有官方證據的內容。"
+  ],
+  "pending": [
+    "國泰鑫安久久 44282 正式代號與銷售起日待核對",
+    "富邦金享優退 44141 銷售起日待核對（商品頁404）",
+    "新光安心在宅條款未取得",
+    "安達約20筆銷售日待官方更新",
+    "安聯 OIU 01333–01335 及其他缺銷售日安聯商品",
+    "遠雄需使用者開啟網路流量轉送後才能查",
+    "臺銀 JF 待保發中心更新停售日後核對"
+  ],
+  "pending_note": "以上待辦尚未解決，請勿猜日期。",
+  "action_required": "請讀取並知悉上述已完成 commit 與待辦。後續若處理待辦：提交前 pull 最新 main；只改自己查核的商品；不從 JSON 重產 product_updates.js（JS 另有 00615）；不覆蓋 Grok 已改商品；保留有官方證據的內容；每次推上網站（含只存查核紀錄）都要更新兩個 overlay 的 meta.site_updated_at 與 index.html release token；不要改或刪 meta.fetched_at；不 force push。待辦請勿猜測日期。每日例行任務仍暫停，是否恢復由使用者決定。",
+  "count": 0,
+  "records": []
+}
