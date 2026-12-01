@@ -1,0 +1,61 @@
+{
+  "title": "User-approved 樂順心／金大利 停售 2026-12-01",
+  "timezone": "Asia/Taipei",
+  "applied_at": "2026-12-01T12:26:05.009201+08:00",
+  "user_approval": {
+    "approved_at": "2026-12-01T12:26:05.009201+08:00",
+    "owner_message_id": "pt267u",
+    "user_words": "還有樂順心和金大利也是",
+    "context": "接在「以官網為主」之後，核准把先前僅從官方資訊公開清單不再列出、當時未改狀態的國泰樂順心與南山金大利改為停售。官方未寫停售日則不設 stop_date；現售→停售設 delisted_at；已停售者不設、不覆寫 delisted_at。不得改成未標示。"
+  },
+  "changed": [
+    {
+      "id": "10428",
+      "insurer": "國泰人壽",
+      "name": "國泰人壽樂順心手術醫療定期健康保險（外溢型）(第2次部分變更)",
+      "change": "現售→停售",
+      "status": "停售",
+      "sale_date": "2024-10-01",
+      "stop_date": null,
+      "stop_date_note": "官方清單未載明停售日，不設 stop_date（未用清單消失日、備查日或今天推測）。",
+      "delisted_at": "2026-12-01T12:25:51.245976+08:00",
+      "discontinuation_source_url": "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/laws-policies/public-info/insurance/product/LifeHealthAnnuity.pdf",
+      "discontinuation_source_name": "國泰人壽資訊公開清單（官方資訊公開清單已不再列出（無明文停售日））",
+      "prior_check": "2026-11-19 起資訊公開清單不再列出本商品（11/18 仍有，名稱對應第2次部分變更／113.10.01 修正）；2026-12-01 複查 LifeHealthAnnuity.pdf 維護日 115.11.30 仍未列出。當時因清單移除≠官方停售明文，不改狀態。此次依使用者核准以官網為準改為停售。"
+    }
+  ],
+  "unchanged_already_discontinued": [
+    {
+      "id": "00570",
+      "insurer": "南山人壽",
+      "name": "南山人壽金大利美元利率變動型還本終身保險（定期給付型）",
+      "status": "停售（原本已是停售，本次不改）",
+      "sale_date": "2026-07-04",
+      "stop_date": "2026-10-31",
+      "delisted_at": null,
+      "reason": "站內先前已依使用者 2026-11-27 核准（t249u／commit 294106c）以保發中心明確停售日改為停售，stop_date=2026-10-31。2026-12-01 查核確認南山資訊公開 prod_life_health.pdf（資料日期 2026/11/27，來源 https://www.nanshanlife.com.tw/nanshanlife/about-public-info-product/ ）已不再列出本商品，但依指示已停售者不設、不覆寫 delisted_at，也不改既有 stop_date。故本次不修改此筆，不會進入 7 日下架專區。站內僅此一個金大利版本，名稱完整匹配先前查核。"
+    },
+    {
+      "id": "01040",
+      "insurer": "國泰人壽",
+      "name": "國泰人壽樂順心手術醫療定期健康保險(外溢型)",
+      "status": "停售（歷史版本，原本已是停售，本次不改）",
+      "sale_date": "2022-10-13",
+      "stop_date": "2023-02-07",
+      "delisted_at": null,
+      "reason": "舊版（無部分變更後綴），本已停售。先前確認從官方清單消失的是仍為現售的第2次部分變更（10428）；此筆不屬該次現售→停售轉變，不設 delisted_at，未改。"
+    },
+    {
+      "id": "10151",
+      "insurer": "國泰人壽",
+      "name": "國泰人壽樂順心手術醫療定期健康保險（外溢型）(第1次部分變更)",
+      "status": "停售（歷史版本，原本已是停售，本次不改）",
+      "sale_date": "2023-02-08",
+      "stop_date": "2024-09-30",
+      "delisted_at": null,
+      "reason": "第1次部分變更本已停售。先前確認從官方清單消失的是第2次部分變更（10428）；此筆不設 delisted_at，未改。"
+    }
+  ],
+  "site_change_count": 1,
+  "commit": null
+}
