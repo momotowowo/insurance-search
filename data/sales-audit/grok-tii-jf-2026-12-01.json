@@ -1,0 +1,89 @@
+{
+  "title": "TII live check 新松柏長青 JF 2026-12-01",
+  "timezone": "Asia/Taipei",
+  "session": {
+    "unlocked_at": "2026-12-01T12:08:50+08:00",
+    "detail_fetched_at": "2026-12-01T12:10:12+08:00",
+    "total_life_rows": 66159,
+    "method": "python3 tii_session.py detail <productId>；結果移至 /workspace/tii_live_1210/，未覆蓋既有 tii/details；未執行裸 tii_session.py / --help / submit / unlock"
+  },
+  "target": {
+    "site_ids": [
+      "01817",
+      "03547"
+    ],
+    "name": "臺銀人壽新松柏長青終身醫療健康保險",
+    "code": "JF",
+    "shared_tii_productId": "201311MZ1B0JF23A11Z10000011",
+    "current_site_status": "停售（本站已依使用者核准更新）",
+    "current_site_sale_date": "2026-01-01",
+    "current_site_stop_date": "2026-12-01",
+    "previous_site_status": "現售",
+    "previous_site_stop_date": "未停售"
+  },
+  "tii_live": {
+    "url": "https://insprod.tii.org.tw/DetailList.aspx?productId=201311MZ1B0JF23A11Z10000011",
+    "name": "臺銀人壽新松柏長青終身醫療健康保險(第11次部分變更)",
+    "productId": "201311MZ1B0JF23A11Z10000011",
+    "sale_date_roc": "115/01/01",
+    "sale_date": "2026-01-01",
+    "stop_date": "未停售",
+    "filing_date_roc": "115/09/21",
+    "filing": "壽險精字第1040540001號函備查,金管保壽字第1150431279號",
+    "company": "臺銀人壽保險股份有限公司",
+    "newer_version_00012": "無資料（Z 與 B 型 00012 明細頁為空殼，非識別碼錯誤）"
+  },
+  "official_announcement": {
+    "url": "https://www.twfhclife.com.tw/商品訊息20261201_1/",
+    "posted": "2026-12-01",
+    "text": "「新松柏長青終身醫療健康保險」(險種代碼JF)自115年12月1日起停止銷售。",
+    "stop_date": "2026-12-01"
+  },
+  "decision": "已改狀態。使用者明確核准「以官網為主」：01817、03547 依臺銀官方公告 https://www.twfhclife.com.tw/商品訊息20261201_1/ （「新松柏長青終身醫療健康保險」(險種代碼JF)自115年12月1日起停止銷售）由現售改為停售，stop_date=2026-12-01，並設 delisted_at 列入商品下架專區。保發中心 2026-12-01 12:10 查詢該版本（第11次，201311MZ1B0JF23A11Z10000011）仍顯示未停售，備註已載明，待保發中心更新後再核對。未改成未標示。",
+  "other_checks": {
+    "new_sale_or_stop_11_30_or_12_01": "略過。結果頁無名稱或日期篩選，全庫約 66159 筆／分頁列出，無法用少數 GET 有效掃描；未硬爬、未動 Query.aspx。",
+    "44282_cathay_xinanjiujiu": "維持待核對。11/26 的 life_rows.tsv 無此商品；無法在不猜測 productId 的前提下取得唯一 TII 明細。",
+    "44141_fubon_jinxiangyou": "維持待核對。同樣無法在結果頁按名稱唯一檢索銷售起日。"
+  },
+  "site_changes": [
+    {
+      "id": "01817",
+      "insurer": "臺銀人壽",
+      "name": "臺銀人壽新松柏長青終身醫療健康保險",
+      "change": "現售→停售",
+      "status": "停售",
+      "sale_date": "2026-01-01",
+      "stop_date": "2026-12-01",
+      "delisted_at": "2026-12-01T12:15:59.388609+08:00",
+      "discontinuation_source_url": "https://www.twfhclife.com.tw/商品訊息20261201_1/",
+      "discontinuation_source_name": "臺銀人壽商品訊息公告",
+      "code": "JF",
+      "tii_productId": "201311MZ1B0JF23A11Z10000011",
+      "note": "以官網為準；TII 同日 12:10 仍為未停售。"
+    },
+    {
+      "id": "03547",
+      "insurer": "臺銀人壽",
+      "name": "臺銀人壽新松柏長青終身醫療健康保險(第11次部分變更)",
+      "change": "現售→停售",
+      "status": "停售",
+      "sale_date": "2026-01-01",
+      "stop_date": "2026-12-01",
+      "delisted_at": "2026-12-01T12:15:59.388609+08:00",
+      "discontinuation_source_url": "https://www.twfhclife.com.tw/商品訊息20261201_1/",
+      "discontinuation_source_name": "臺銀人壽商品訊息公告",
+      "code": "JF",
+      "tii_productId": "201311MZ1B0JF23A11Z10000011",
+      "note": "以官網為準；TII 同日 12:10 仍為未停售。"
+    }
+  ],
+  "commit": "4b2278bad597884f3bf90847627a551578f782b5",
+  "user_approval": {
+    "approved_at": "2026-12-01T12:16:16.136010+08:00",
+    "owner_message_id": "pt266u",
+    "user_words": "以官網為主",
+    "instruction": "以臺銀官方公告為準，將 01817、03547 由現售改為停售；stop_date=2026-12-01；設 delisted_at；discontinuation_source_url／name 用臺銀公告；備註寫明保發中心當日 12:10 仍顯示未停售，待其更新後再核對。不得改成未標示。"
+  },
+  "site_change_count": 2,
+  "applied_at": "2026-12-01T12:16:16.136042+08:00"
+}
