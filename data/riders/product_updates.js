@@ -19277,8 +19277,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "first_seen_at": "2026-11-17T09:41:25+08:00",
       "first_seen_source": "discovered",
       "status_checked_at": "2026-11-27",
-      "status_note": "使用者核准標為待開賣（尚未開始銷售，t250s1088）；不填銷售日。",
-      "status_source_url": "https://www.fubon.com/life/Investors/public-info/fubon/D3B4A1896E0046EB844E43A98E2FC83B/"
+      "status_note": "使用者核准標為待開賣（尚未開始銷售，t250s1088）；不填銷售日。2026-11-30 富邦官方新聞宣布攜手兆豐銀行獨家推出，惟未載銷售起日，官網商品頁仍未取得，維持待開賣。",
+      "status_source_url": "https://www.fubon.com/life/Investors/public-info/fubon/D3B4A1896E0046EB844E43A98E2FC83B/",
+      "official_release_date": "2026-11-30",
+      "announcement_url": "https://www.fubon.com/life/introduction/announcement/news/20261130-02",
+      "channel": "兆豐銀行獨家（官方新聞；銷售起日待核對）"
     },
     {
       "name": "安聯人壽扶力優長期照顧終身健康保險",
@@ -20370,12 +20373,40 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "status_checked_at": "2026-11-28",
       "status_source_url": "https://insprod.tii.org.tw/DetailList.aspx?productId=270131MV1A03723Z11Z90000005",
       "status_note": "使用者於小工具 t258s1147「01337和01492都補」核准填入販售日 2016-09-06，採用保發中心第5次部分變更 270131MV1A03723Z11Z90000005。疑義：第4次與第5次銷售日皆為105/09/06，不唯一；第4次停售日105/09/05早於銷售日且文號為10502071540。第5次文號含安達精字第1050028號（與官網最新日105.09.06相符），停售107/08/31。狀態維持停售，未改。"
+    },
+        {
+      "name": "國泰人壽鑫安久久防癌定期保險",
+      "insurer": "國泰人壽",
+      "original_insurer": "國泰人壽",
+      "current_insurer": "國泰人壽",
+      "sector": "人身保險",
+      "category": "健康險",
+      "status": "現售",
+      "code": "",
+      "source": "官網",
+      "source_name": "國泰人壽官網商品頁／條款／DM（電話行銷專屬）",
+      "source_url": "https://www.cathaylife.com.tw/official/products/health-illness/dp6",
+      "product_url": "https://www.cathaylife.com.tw/official/products/health-illness/dp6",
+      "terms_url": "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/products/health-illness/DP6.pdf",
+      "dm_url": "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/products/health-illness/DP6_DM.pdf",
+      "verified_new_release": true,
+      "change_type": "新商品上架",
+      "terms_status": "已核實條款",
+      "filing": "115.11.10國壽字第1150110001號函備查（條款）",
+      "currency": "新臺幣",
+      "official_release_date": "",
+      "sale_date": "",
+      "stop_date": "",
+      "channel": "電話行銷專屬",
+      "id": "44282",
+      "first_seen_at": "2026-12-01T11:39:28+08:00",
+      "first_seen_source": "discovered"
     }
   ],
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-11-30 22:47（台北時間）",
+    "site_updated_at": "2026-12-01 11:41（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
     "count": 44196,
     "stats": {
