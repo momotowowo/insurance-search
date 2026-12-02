@@ -1,0 +1,60 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-02-sale-dates-and-terms",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-02T18:18:11.410144+08:00",
+  "handoff_status": "pending",
+  "user_approved": true,
+  "user_messages": [
+    "pt279u",
+    "pt280u"
+  ],
+  "title": "2026-12-02 補銷售日與條款：已掛 14 筆安達官方條款；銷售日與新光條款仍待補",
+  "audit_path": "data/sales-audit/grok-sale-dates-and-terms-2026-12-02.json",
+  "shared_rules_path": "data/sales-audit/shared-rules.md",
+  "prior_handoffs_untouched": [
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-01-sync.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-daily-check.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-tii-live.json"
+  ],
+  "captcha_needed": true,
+  "note": "保發中心工作階段已過期，需新驗證碼才能再跑 detail。使用者指示保發查不到可改查官網交叉比對；本次即以官網為主。備查／核准／文號／公告日不得當銷售日。01333–01335 在站內是安達 OIU，不是安聯。",
+  "filled": [
+    {
+      "ids": [
+        "01602",
+        "01536",
+        "01339",
+        "01349",
+        "01420",
+        "01395",
+        "01506",
+        "01412",
+        "01360",
+        "01361",
+        "01367",
+        "01414",
+        "01415",
+        "01335"
+      ],
+      "field": "terms_url",
+      "source": "安達官網商品頁「保單條款」PDF（HTTP 200）",
+      "sale_dates": "未填"
+    }
+  ],
+  "site_change_count": 14,
+  "verified_unchanged": [
+    "44282 條款已核對",
+    "44141 條款已核對，維持待開賣"
+  ],
+  "pending": [
+    "上述 23 筆安達（含 01333–01335）銷售日仍缺；9 筆仍無唯一條款 PDF（01351、01372、01464、01448、01485、01487、01490、01333、01334）",
+    "安聯 44268 扶力優及基線其他缺銷售日：4-14 無銷售日欄，不猜填",
+    "新光安心在宅 skl-approval-1150436751 條款與開賣日：保險局無條款檔，新光官網 TLS 失敗",
+    "44136、44135 現售但缺銷售日；44139、44140 待開賣，與今早 TII 列表 115/11/06 可能不一致，待 TII 明細或官網明文後再決定",
+    "國泰融資批註第2次未入庫（無官網新品證據）"
+  ],
+  "action_required": "請知悉已補的 14 筆安達條款直連與仍待補項目。後續若接 TII：請使用者先開工作階段，只用 detail <productId>，不要跑裸 script／submit／unlock，不要覆蓋 tii/details。提交前 pull main，只改自己核對的商品，兩個 overlay 原地更新 site_updated_at，不從 JSON 重產 JS，不改 fetched_at，升 release token，不 force push。不要把狀態改成未標示，不要猜銷售日。12/01 sync、12/02 daily-check、12/02 tii-live 若仍 pending 請一併讀取、勿改那三檔。每日例行任務仍暫停。",
+  "count": 14,
+  "records": []
+}
