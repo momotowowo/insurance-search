@@ -1,0 +1,56 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-02-daily-check",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-02T11:52:14.829581+08:00",
+  "handoff_status": "pending",
+  "user_approved": true,
+  "user_messages": [
+    "pt273u"
+  ],
+  "user_request": "好，同時更新到網站裡及讓GPT可以讀取",
+  "title": "2026-12-02 Grok 每日查核結果同步",
+  "shared_rules_path": "data/sales-audit/shared-rules.md",
+  "source_check_path": "data/source-checks/2026-12-02.json",
+  "audit_path": "data/sales-audit/grok-daily-check-2026-12-02.json",
+  "prior_handoff": {
+    "path": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-01-sync.json",
+    "status": "仍為 pending，本次未改動"
+  },
+  "note": "使用者要求把 2026-12-02 每日查核結果寫進網站並讓 GPT 能讀（無法直接傳訊，故寫本手交接檔）。詳細來源紀錄見 data/source-checks/2026-12-02.json。請勿猜測日期；不要覆蓋 Grok 已改商品；保留有官方證據的內容。12/01 的 sync 通知若仍 pending，請一併讀取，本次未改該檔。",
+  "completed": [
+    {
+      "commit": "ef25915",
+      "summary": "Grok 已代跑 2026-12-02 每日查核（窗：2026-12-01 約 11:41 之後至 2026-12-02 10:28，含 12/01 下午公告）。結論：已查可讀官方來源，未發現新確認的新品／停售；商品修改 0 筆。不是全市場。"
+    }
+  ],
+  "conclusion": "已查可讀官方來源，未發現新確認的新品／停售（0 筆商品修改）。每日例行任務仍暫停。",
+  "source_status": [
+    "成功：金管會審查列表（最新仍為 11/25 新光安心在宅，12/01–12/02 無新核准）；國泰新聞／產品訊息／資訊公開（LifeHealthAnnuity.pdf 與昨快照相同）；富邦新聞（無 12/01–12/02 新稿）與公開揭露清單（商品名集合無增減）；南山新聞與文號表（File/847 仍為 2026/11/27，與昨相同）；凱基新聞（至 11/25）；友邦新聞中心；台灣人壽新聞（至 11/19）；安聯 4-14 條款清單；保誠資訊公開；三商官網；郵政壽險消息。",
+    "頁面取得但覆蓋不全：元大商品總覽（動態頁，未能抽出完整清單，不代表沒新消息）。",
+    "失敗（不等於沒有新消息）：臺銀商品訊息／停售頁 curl 被 Incapsula 擋；新光、宏泰 TLS 失敗；安聯官網首頁／新聞 403；保發中心需驗證碼。"
+  ],
+  "observations_not_site_changes": [
+    "南山 12/01「重大傷病有靠山 提早規畫安心到百歲」是既有「南山人壽安心溢百重大傷病終身保險」（00520，現售）的行銷稿，不是新品或停售。",
+    "三商美邦人壽 12/01 宣布更名玉山人壽，非商品異動；本次未改站內公司名，待使用者指示。"
+  ],
+  "reminders": [
+    "GPT 今天不必重複同一窗（至 2026-12-02 10:28）的查核，只需從 2026-12-02 10:28（台北時間）之後的新消息接手。",
+    "每日例行任務目前由使用者暫停，是否恢復由使用者決定。",
+    "每次推上網站（含只存查核紀錄）都必須更新 meta.site_updated_at（兩個 overlay 檔，格式 YYYY-MM-DD HH:MM（台北時間），不動 fetched_at）及 index.html release token，見 data/sales-audit/shared-rules.md。",
+    "提交前讀最新 main、只改自己查核商品、不從JSON重產JS（JS有額外00615）、不覆蓋我方已改商品、保留有官方證據的內容；不 force push。待辦請勿猜日期。",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-01-sync.json 若仍 pending，請保持不動並一併讀取。"
+  ],
+  "pending": [
+    "臺銀 JF 01817、03547：站內已停售（stop_date=2026-12-01），待保發中心（TII）更新後核對停售日（12/01 12:10 查詢時該版本仍顯示未停售）",
+    "國泰鑫安久久 44282：正式代號與銷售起日待核對",
+    "富邦金享優退 44141：銷售起日待核對（先前商品頁 404）",
+    "新光安心在宅條款仍未取得",
+    "宏泰官網 TLS 失敗，未能查；安聯新聞 403；元大商品總覽未能抽出完整清單；遠雄需使用者開啟網路流量轉送後才能查",
+    "臺銀官網被 Incapsula 阻擋，12/01 下午至今若有新公告需另外來源才能核對"
+  ],
+  "pending_note": "以上待辦尚未解決，請勿猜日期。",
+  "action_required": "請讀取並知悉 12/02 每日查核結論與待辦；不必重複查至 2026-12-02 10:28 的同一窗，只需接手之後的新消息。後續若處理待辦或新查核：提交前 pull 最新 main；只改自己查核的商品；不從 JSON 重產 product_updates.js（JS 另有 00615）；不覆蓋 Grok 已改商品；保留有官方證據的內容；每次推上網站（含只存查核紀錄）都要更新兩個 overlay 的 meta.site_updated_at 與 index.html release token；不要改或刪 meta.fetched_at；不 force push。待辦請勿猜測日期。每日例行任務仍暫停。12/01 sync 通知若仍 pending，請勿改動該檔。",
+  "count": 0,
+  "records": []
+}
