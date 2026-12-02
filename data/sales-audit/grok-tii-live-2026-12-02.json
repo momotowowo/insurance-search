@@ -1,0 +1,68 @@
+{
+  "title": "2026-12-02 11:55 TII 工作階段核對（新松柏長青 JF、鑫安久久、金享優退）",
+  "timezone": "Asia/Taipei",
+  "session": {
+    "unlocked_at": "2026-12-02T11:55:00+08:00",
+    "source": "使用者提供驗證碼後既有工作階段（約 10–20 分鐘有效）",
+    "method": "僅使用 python3 tii_session.py detail <productId>（以 /usr/bin/python3.13 搭配系統 requests）以及對既有 ResultQueryAll.aspx 的 GET 分頁；未執行裸 tii_session.py、--help、submit、unlock。明細移至 /workspace/tii_live_1255/，未留下覆蓋後的 tii/details。列表 GET 未寫入 cookies.pkl。",
+    "query": "人身保險、CompanyID=000 壽險全部，每頁 10 筆，總計 66159 筆（未改查詢條件）",
+    "evidence_dir": "/workspace/tii_live_1255/",
+    "evidence_index": "/workspace/tii_live_1255/tii-check-2026-12-02.json"
+  },
+  "results": [
+    {
+      "ids": [
+        "01817",
+        "03547"
+      ],
+      "name": "臺銀人壽新松柏長青終身醫療健康保險（第11次部分變更）",
+      "productId": "201311MZ1B0JF23A11Z10000011",
+      "tii_detail_at": "2026-12-02T11:56:00+08:00",
+      "tii_sale_date": "115/01/01",
+      "tii_stop_date": "未停售",
+      "tii_filing_date": "115/09/21（備查日，不是銷售日或停售日）",
+      "list_page": 111,
+      "list_stop_date": "未停售",
+      "official_stop_date": "2026-12-01",
+      "match": false,
+      "site_action": "不修改。站內已依官網為停售、stop_date=2026-12-01（使用者核准）。TII 此刻仍為未停售，與 2026-12-01 不一致，故不覆蓋停售日／狀態，亦不在備註加上「保發中心已核對」。差異交由使用者決定。"
+    },
+    {
+      "ids": [
+        "44282"
+      ],
+      "name": "國泰人壽鑫安久久防癌定期保險",
+      "tii_unique_match": false,
+      "tii_official_code": null,
+      "tii_sale_date": null,
+      "tii_phone_marketing_exclusive": null,
+      "reason": "在 TII 國泰人壽區塊末端（結果頁 1385–1386：最新銷售日為 115/10/15，其後為未銷售「幸福轉蛋」「Hen守護」「團體長期照顧」，下頁起為中國人壽）沒有完整名稱唯一匹配；11/26 life_rows.tsv 亦無此商品。沒有 productId，未抓明細。",
+      "site_action": "不修改。正式代號、銷售起日、電話行銷專屬與否仍待 TII 出現唯一匹配後再核對。站內 channel 既有「電話行銷專屬」來自官網，本次不以 TII 更動。"
+    },
+    {
+      "ids": [
+        "44141"
+      ],
+      "name": "富邦人壽金享優退外幣分紅終身保險",
+      "codes": "FPHA–FPHH",
+      "tii_unique_match": false,
+      "tii_sale_date": null,
+      "reason": "在 TII 富邦人壽區塊末端（結果頁 3213–3219：115/11/06 美好年華／紅運心傳／安鑫平安／永裕一生之後即為既有未銷售商品）沒有完整名稱唯一匹配。沒有 productId，未抓明細。",
+      "site_action": "不修改。維持待開賣，不猜銷售起日。"
+    }
+  ],
+  "optional_list_scan": {
+    "done": true,
+    "scope": "只穩當取得臺銀、國泰、富邦三家區塊末端，未改查詢條件，未全市場硬爬。",
+    "new_sale_or_stop_on_2026-12-01_or_02": "三家末端皆無 115/12/01 或 115/12/02 的銷售日或停售日。",
+    "jf_on_list": "臺銀頁 111：新松柏長青第11次仍為 115/01/01、未停售，與明細一致。",
+    "incidental_not_applied": "相對 11/26 清單，國泰末端有 115/10/13–10/15 商品、富邦末端有 115/10/12、10/23、11/06 商品；皆非 12/01–12/02 窗，本次未經官網交叉核對，不入庫。"
+  },
+  "site_changes": [],
+  "site_change_count": 0,
+  "decision": "商品欄位 0 筆修改。本提交只寫稽核與 grok-to-gpt 交接，並依規則更新 site_updated_at 與 release token。",
+  "user_messages": [
+    "pt276u"
+  ],
+  "applied_at": "2026-12-02T12:07:47.120368+08:00"
+}

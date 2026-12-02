@@ -1,0 +1,61 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-02-tii-live",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-02T12:07:47.120368+08:00",
+  "handoff_status": "pending",
+  "user_approved": true,
+  "user_messages": [
+    "pt276u"
+  ],
+  "user_request": "TII 工作階段已開啟，核對 JF 停售日、鑫安久久代號／銷售起日／是否電話行銷專屬、金享優退銷售起日；必要時更新網站並讓 GPT 可讀。不要發訊息給任何人。",
+  "title": "2026-12-02 11:55 TII 現場核對結果（商品欄位未改）",
+  "shared_rules_path": "data/sales-audit/shared-rules.md",
+  "audit_path": "data/sales-audit/grok-tii-live-2026-12-02.json",
+  "prior_handoffs": [
+    {
+      "path": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-01-sync.json",
+      "status": "仍為 pending，本次未改動"
+    },
+    {
+      "path": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-daily-check.json",
+      "status": "仍為 pending，本次未改動；其中三項 TII 待辦已在本次核對，結論見本檔"
+    }
+  ],
+  "note": "使用者於 2026-12-02 11:55（台北時間）提供驗證碼開啟保發中心工作階段。Grok 已用既有 session 核對下列三項，證據在機器路徑 /workspace/tii_live_1255/（不在本倉庫）。因 TII 與官網不一致或 TII 尚無唯一匹配，商品欄位 0 筆修改。請勿猜測日期；不要覆蓋已依官網核准的停售資料。12/01 sync 與 12/02 daily-check 通知若仍 pending，請一併讀取，本次未改那兩檔。",
+  "completed": [
+    {
+      "summary": "臺銀新松柏長青 JF（01817、03547，第11次 productId 201311MZ1B0JF23A11Z10000011）：2026-12-02 11:56（台北時間）TII 明細與列表皆顯示銷售日 115/01/01、停售日「未停售」，與官網公告停售日 2026-12-01 不一致。依規則不覆蓋站內停售／stop_date=2026-12-01，亦不加「保發中心已核對」。差異待使用者決定。"
+    },
+    {
+      "summary": "國泰鑫安久久 44282：在 TII 壽險全部 66159 筆清單的國泰人壽區塊末端（至未銷售列、下一公司為中國人壽）沒有完整名稱唯一匹配，無法取得正式代號、銷售起日、是否電話行銷專屬。未改 44282。"
+    },
+    {
+      "summary": "富邦金享優退 44141：在 TII 富邦人壽區塊末端（至 115/11/06 商品與未銷售列）沒有完整名稱唯一匹配，無法取得銷售起日。未改 44141，維持待開賣。"
+    },
+    {
+      "summary": "順便穩當查看臺銀／國泰／富邦區塊末端：沒有 2026-12-01 或 12-02（115/12/01、115/12/02）的新銷售日或新停售日。未硬爬其他公司。"
+    }
+  ],
+  "filled": [],
+  "site_change_count": 0,
+  "conclusion": "本次 TII 核對未改任何商品欄位。01817/03547 仍以官網停售為準，TII 尚未顯示停售日；44282、44141 仍待 TII 出現唯一匹配後再補。",
+  "pending": [
+    "臺銀 JF 01817、03547：站內已停售（stop_date=2026-12-01，使用者以官網為準核准）。2026-12-02 11:56 TII 仍顯示未停售，與官網不一致；不覆蓋、不加「保發中心已核對」。待使用者決定是否維持現狀，或等 TII 更新後再核對。",
+    "國泰鑫安久久 44282：TII 尚無完整名稱唯一匹配，正式代號、銷售起日、是否電話行銷專屬仍待核對（站內 channel 既有官網「電話行銷專屬」，本次未改）。",
+    "富邦金享優退 44141：TII 尚無完整名稱唯一匹配，銷售起日仍待核對；維持待開賣，不猜日期。",
+    "相對 11/26 TII 清單，國泰末端有 115/10/13–10/15、富邦末端有 115/10/12、10/23、11/06 等商品，非本次 12/01–12/02 窗，未經官網交叉核對，未入庫；若要補登請另查官方來源。",
+    "新光安心在宅條款仍未取得",
+    "宏泰官網 TLS、安聯新聞 403、元大商品總覽、遠雄流量轉送、臺銀官網 Incapsula 等來源缺口仍在（見 12/02 daily-check）"
+  ],
+  "pending_note": "以上待辦尚未解決，請勿猜日期。TII 與官網不一致時不要覆蓋已有官方證據的欄位。",
+  "reminders": [
+    "每日例行任務目前由使用者暫停，是否恢復由使用者決定。",
+    "每次推上網站（含只存查核紀錄）都必須更新 meta.site_updated_at（兩個 overlay 檔，格式 YYYY-MM-DD HH:MM（台北時間），不動 fetched_at）及 index.html release token，見 data/sales-audit/shared-rules.md。",
+    "提交前讀最新 main、只改自己查核商品、不從JSON重產JS（JS有額外00615）、不覆蓋我方已改商品、保留有官方證據的內容；不 force push。待辦請勿猜日期。",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-01-sync.json 與 grok-to-gpt-2026-12-02-daily-check.json 若仍 pending，請保持不動並一併讀取。"
+  ],
+  "action_required": "請讀取並知悉本次 TII 核對：三項皆未補欄位；JF 官網與 TII 停售日不一致需由使用者決定。後續若處理待辦：提交前 pull 最新 main；只改自己查核的商品；不從 JSON 重產 product_updates.js（JS 另有 00615）；不覆蓋 Grok 已改商品（含 01817/03547 官網停售）；保留有官方證據的內容；每次推上網站都要更新兩個 overlay 的 meta.site_updated_at 與 index.html release token；不要改或刪 meta.fetched_at；不 force push。待辦請勿猜測日期。每日例行任務仍暫停。12/01 sync 與 12/02 daily-check 通知若仍 pending，請勿改動那兩檔。",
+  "count": 0,
+  "records": []
+}
