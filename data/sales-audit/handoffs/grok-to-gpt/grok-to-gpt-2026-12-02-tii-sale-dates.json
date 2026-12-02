@@ -1,0 +1,111 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-02-tii-sale-dates",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-02T18:36:42.971846+08:00",
+  "handoff_status": "pending",
+  "user_approved": true,
+  "user_messages": [
+    "pt282u"
+  ],
+  "title": "2026-12-02 保發中心 18:24 工作階段：已補 11 筆銷售日；3 筆衝突只記錄；其餘仍待 productId 或官網明文",
+  "audit_path": "data/sales-audit/grok-tii-sale-dates-2026-12-02.json",
+  "shared_rules_path": "data/sales-audit/shared-rules.md",
+  "prior_handoffs_untouched": [
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-01-sync.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-daily-check.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-tii-live.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-sale-dates-and-terms.json"
+  ],
+  "captcha_needed": true,
+  "note": "本次只用 detail <productId>，57 次均未過期（46 筆有商品資料、11 筆為探測下一版空白頁），資料存在 /workspace/tii_live_1824/，未覆蓋 tii/details。若要再查尚無 productId 的商品需新驗證碼並另開清單（本次規則不允許 submit）。備查／核准／文號／公告日不得當銷售日。01333–01335 是安達 OIU 不是安聯。",
+  "filled": [
+    {
+      "id": "01339",
+      "sale_date": "2019-07-22",
+      "stop_date": "2019-12-31",
+      "source": "TII 銷售日（文號與官網 10804276411 唯一對應）"
+    },
+    {
+      "id": "01349",
+      "sale_date": "2019-07-22",
+      "stop_date": "2019-12-31",
+      "source": "TII 銷售日（文號與官網 10804276411 唯一對應）"
+    },
+    {
+      "id": "01420",
+      "sale_date": "2019-07-22",
+      "stop_date": "2019-12-31",
+      "source": "TII 銷售日（第15次，文號與官網 10804276411 唯一對應）"
+    },
+    {
+      "id": "01395",
+      "sale_date": "2016-09-06",
+      "stop_date": "2017-03-30",
+      "source": "TII 銷售日（文號與官網 10502071540 唯一對應）"
+    },
+    {
+      "id": "01506",
+      "sale_date": "2016-09-06",
+      "stop_date": "2017-03-30",
+      "source": "TII 銷售日（文號與官網 10502071540 唯一對應）"
+    },
+    {
+      "id": "01412",
+      "sale_date": "2016-09-06",
+      "stop_date": "2018-08-31",
+      "source": "TII 銷售日（文號與官網 10502071540 唯一對應）"
+    },
+    {
+      "id": "01448",
+      "sale_date": "2012-12-28",
+      "stop_date": "2013-02-28",
+      "source": "TII 銷售日（第8次，文號與官網 10102515491 唯一對應）"
+    },
+    {
+      "id": "01485",
+      "sale_date": "2010-04-09",
+      "stop_date": "2010-08-31",
+      "source": "TII 銷售日（第11次，文號與官網 990019 唯一對應）"
+    },
+    {
+      "id": "01490",
+      "sale_date": "2010-04-09",
+      "stop_date": "2010-08-31",
+      "source": "TII 銷售日（第8次，文號與官網 990020 唯一對應）"
+    },
+    {
+      "id": "44136",
+      "sale_date": "2026-11-06",
+      "source": "TII 銷售日（富壽商精字第1150004210號；官網現售、無衝突銷售日）"
+    },
+    {
+      "id": "44135",
+      "sale_date": "2026-11-06",
+      "source": "TII 銷售日（富壽商精字第1150002114號；官網現售、無衝突銷售日）"
+    }
+  ],
+  "conflicts_not_overwritten": [
+    "44139",
+    "44140",
+    "01602"
+  ],
+  "site_change_count": 14,
+  "pending": [
+    "01536 美樂利無 TII productId，官網只有備查日",
+    "01351 01372 01360 01361 01464 01487 01367 01414 01415 文號無法唯一對應",
+    "01333 01334 01335 安達 OIU 無 TII productId，官網無銷售日",
+    "44282 44141 安心在宅 無 TII productId，官網無銷售日",
+    "44139 44140 TII 已開賣 vs 官網待開賣，不改",
+    "01602 TII 第6次文號與官網不一致，不改",
+    "安聯缺銷售日（含扶力優）：官網 403，無唯一文號對應，不填"
+  ],
+  "action_required": "請知悉已補的 11 筆銷售日（及其中 9 筆停售日）、3 筆衝突只記錄、以及仍待補項目。後續若接 TII：請使用者先開工作階段，只用 detail <productId>，不要跑裸 script／submit／unlock，不要覆蓋 tii/details。提交前 pull main，只改自己核對的商品，兩個 overlay 原地更新 site_updated_at，不從 JSON 重產 JS，不改 fetched_at，升 release token，不 force push。不要把狀態改成未標示，不要猜銷售日。12/01 sync、12/02 daily-check、12/02 tii-live、12/02 sale-dates-and-terms 若仍 pending 請一併讀取、勿改那四檔。每日例行任務仍暫停。",
+  "count": 11,
+  "tii_detail_success_before_expiry": {
+    "calls": 57,
+    "with_product_data": 46,
+    "empty_pages": 11,
+    "expired": 0
+  }
+}
