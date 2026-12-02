@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Taipei",
+  "baseline": "data/source-checks/2026-12-01.json",
+  "production_revision": "8a75098",
+  "window": {
+    "from": "2026-12-01T11:41:00+08:00",
+    "to": "2026-12-02T10:28:30.670023+08:00",
+    "note": "含 12/01 下午至今的新公告；上次查核約 2026-12-01 11:41（台北時間）"
+  },
+  "prior_work": {
+    "gpt_source_check_2026-12-02": false,
+    "gpt_new_commits_since_8a75098": false,
+    "grok_to_gpt_2026-12-01-sync": "仍為 pending，GPT 尚未處理"
+  },
+  "daily_routine": "仍暫停，本次不恢復",
+  "notification_keys": [],
+  "coverage": [
+    {
+      "insurer": "金管會保險局",
+      "url": "https://www.ib.gov.tw/ch/home.jsp?id=64&parentpath=0%2C8",
+      "scope": "保險商品審查公告列表（壽險＋產險混列）",
+      "ok": true,
+      "observation": "列表最新仍為 2026-11-25 核准「新光人壽安心在宅一年期住院日額暨在宅急症照護健康保險」（已入庫）。12/01、12/02 無新核准公告。頁面有「更新日期：2026-12-01」，但首筆未變。其後可見產險案件（如富邦產物好家在），非壽險新品。"
+    },
+    {
+      "insurer": "國泰人壽",
+      "url": "https://www.cathaylife.com.tw/official/news/hotnews",
+      "scope": "新聞媒體列表",
+      "ok": true,
+      "observation": "最新仍為 2026/11/30「滿溢鍾心」（已入庫／已補資料，非本期新品）。12/01–12/02 無新則。"
+    },
+    {
+      "insurer": "國泰人壽",
+      "url": "https://www.cathaylife.com.tw/official/news/products",
+      "scope": "產品訊息",
+      "ok": true,
+      "observation": "未見 12/01–12/02 新品或停售專稿。"
+    },
+    {
+      "insurer": "國泰人壽",
+      "url": "https://www.cathaylife.com.tw/official/news/all",
+      "scope": "最新消息彙整",
+      "ok": true,
+      "observation": "與熱門新聞／產品訊息一致，本期無新商品或停售公告。"
+    },
+    {
+      "insurer": "國泰人壽",
+      "url": "https://www.cathaylife.com.tw/official/laws-policies/public-info/info-insurance",
+      "scope": "資訊公開－保險商品；LifeHealthAnnuity.pdf",
+      "ok": true,
+      "observation": "LifeHealthAnnuity.pdf 與 12/01 11:29 快照位元組完全相同，清單無增減。"
+    },
+    {
+      "insurer": "國泰人壽",
+      "url": "https://www.cathaylife.com.tw/official/products/health-illness",
+      "scope": "健康醫療險商品列表",
+      "ok": true,
+      "observation": "未發現較 12/01 查核新增的商品名稱。"
+    },
+    {
+      "insurer": "富邦人壽",
+      "url": "https://www.fubon.com/life/introduction/announcement/news",
+      "scope": "最新消息",
+      "ok": true,
+      "observation": "最新商品相關新聞仍為 20261130-02 金享優退（已補官方發布日，維持待開賣）。無 20261201／20261202 新聞 slug。11/27、11/23 既有商品行銷不在本期窗。"
+    },
+    {
+      "insurer": "富邦人壽",
+      "url": "https://www.fubon.com/life/Investors/public-info/fubon/D3B4A1896E0046EB844E43A98E2FC83B/",
+      "scope": "公開揭露－保險商品／契約條款清單",
+      "ok": true,
+      "observation": "頁面有 2026-12-01T19:27:01.163 時間戳，但與 12/01 晨間快照比對，抽出的富邦人壽商品名集合相同（312 筆，無增減）；差異僅為前端 token／時間戳。"
+    },
+    {
+      "insurer": "南山人壽",
+      "url": "https://www.nanshanlife.com.tw/nanshanlife/news/",
+      "scope": "最新消息",
+      "ok": true,
+      "observation": "115年12月01日新聞「重大傷病有靠山 提早規畫安心到百歲」（https://www.nanshanlife.com.tw/nanshanlife/news/newscenter/1729）是既有商品「南山人壽安心溢百重大傷病終身保險」（NCIC；站內 00520，現售，sale_date=2026-10-09）的行銷專稿，文內寫「市場反應佳」，不是新商品上架或停售公告。"
+    },
+    {
+      "insurer": "南山人壽",
+      "url": "https://www.nanshanlife.com.tw/nanshanlife/about-public-info-product/",
+      "scope": "資訊公開－保險商品；File/847 個人壽險暨健康險文號表",
+      "ok": true,
+      "observation": "prod_life_health.pdf（File/847）與 12/01 快照完全相同，資料日期仍為 2026/11/27，無新備查列。"
+    },
+    {
+      "insurer": "凱基人壽",
+      "url": "https://www.kgilife.com.tw/zh-tw/latest-news/latest-news-list",
+      "scope": "最新消息",
+      "ok": true,
+      "observation": "列表可見日期至 2026.11.25，無 12/01–12/02 新品或停售。"
+    },
+    {
+      "insurer": "友邦人壽",
+      "url": "https://www.aia.com.tw/zh-tw/about-aia/media-centre",
+      "scope": "新聞中心",
+      "ok": true,
+      "observation": "頁面已取得（HTTP 200），未見 12/01–12/02 日期之新品或停售稿。"
+    },
+    {
+      "insurer": "臺銀人壽",
+      "url": "https://www.twfhclife.com.tw/最新消息/商品訊息/",
+      "scope": "商品訊息（依指示先用 curl；瀏覽器渲染本次不可用）",
+      "ok": false,
+      "observation": "HTTP 200 但內容為 Incapsula 阻擋頁（212 bytes）。停售商品頁同樣被擋。依指示記為缺口，不改以瀏覽器繞過。因此無法核對 12/01 下午至今是否另有新商品訊息。"
+    },
+    {
+      "insurer": "臺銀人壽",
+      "url": "https://www.twfhclife.com.tw/商品專區/停售商品/",
+      "scope": "停售商品彙整頁",
+      "ok": false,
+      "observation": "同樣被 Incapsula 阻擋（212 bytes）。"
+    },
+    {
+      "insurer": "台灣人壽",
+      "url": "https://www.taiwanlife.com/news",
+      "scope": "新聞中心",
+      "ok": true,
+      "observation": "可見日期至 2026/11/19，無 12/01–12/02 官方新品或停售新聞。第三方清單所見「實支實付醫療健康保險第11次部分變更」未在官網新聞出現，屬文件修訂／資料庫更新線索，非正式新品上架證據，不入庫。"
+    },
+    {
+      "insurer": "新光人壽",
+      "url": "https://esg.skl.com.tw/zh/news",
+      "scope": "ESG／新聞",
+      "ok": false,
+      "observation": "TLS 連線失敗（curl exit 35，即使 -k 亦失敗）。www.skl.com.tw 同樣 TLS 失敗。安心在宅條款仍未取得。來源失敗不等於沒有新消息。"
+    },
+    {
+      "insurer": "新光人壽",
+      "url": "https://www.skl.com.tw/",
+      "scope": "官網首頁",
+      "ok": false,
+      "observation": "TLS 連線失敗（curl exit 35）。"
+    },
+    {
+      "insurer": "安聯人壽",
+      "url": "https://www.allianz.com.tw/",
+      "scope": "官網首頁／新聞",
+      "ok": false,
+      "observation": "HTTP 403。新聞路徑同樣 403。來源失敗不等於沒有新消息。"
+    },
+    {
+      "insurer": "安聯人壽",
+      "url": "https://es.allianz.com.tw/customer/companyInfo/publicInfo/open-0414.aspx",
+      "scope": "資訊公開 4-14 契約條款清單（robots 允許 /customer/）",
+      "ok": true,
+      "observation": "清單頁 HTTP 200 已取得。頁面未見 12/01–12/02 日期標記；本次無昨日逐筆快照可對差異。不據此宣稱全清單無變化。"
+    },
+    {
+      "insurer": "元大人壽",
+      "url": "https://www.yuantalife.com.tw/products/overview",
+      "scope": "商品總覽",
+      "ok": true,
+      "observation": "HTTP 200，但為前端動態頁，本次未能抽出完整商品名稱清單，覆蓋不完整，不代表沒有新消息。"
+    },
+    {
+      "insurer": "三商美邦人壽",
+      "url": "https://www.mli.com.tw/",
+      "scope": "官網首頁最新消息",
+      "ok": true,
+      "observation": "115/12/01 新聞快訊「三商美邦人壽更名玉山人壽」；11/27 預告 12/1 系統暫停以配合更名。這是公司更名，不是新商品或停售公告。本次不批次改站內公司名，待使用者指示。"
+    },
+    {
+      "insurer": "宏泰人壽",
+      "url": "https://www.hontai.com.tw/",
+      "scope": "官網首頁與資訊公開 /18pages/info",
+      "ok": false,
+      "observation": "TLS 連線失敗（curl exit 35，-k 亦失敗）。來源失敗不等於沒有新消息。既有候選「美康富傳」仍待官網核實，本次無法複查。"
+    },
+    {
+      "insurer": "保誠人壽",
+      "url": "https://www.pcalife.com.tw/zh/public-info/",
+      "scope": "資訊公開",
+      "ok": true,
+      "observation": "頁面 HTTP 200 已取得，未見 12/01–12/02 日期之新品或停售標示。"
+    },
+    {
+      "insurer": "中華郵政簡易壽險",
+      "url": "https://www.post.gov.tw/post/internet/Message/index.jsp?ID=150104",
+      "scope": "壽險消息（附加查核）",
+      "ok": true,
+      "observation": "未見 12/01–12/02 新品或停售。"
+    },
+    {
+      "insurer": "保發中心",
+      "url": "https://insprod.tii.org.tw/Query.aspx",
+      "scope": "商品查詢入口（需驗證碼）",
+      "ok": false,
+      "observation": "入口頁可取得，但有圖形驗證碼。依規定未自行取得、未 OCR、未執行裸 tii_session.py／--help／submit／unlock。TII 即時明細略過，待使用者提供驗證碼後再核對：臺銀 JF 01817／03547 保發中心停售日、國泰鑫安久久 44282 代號與銷售日、富邦金享優退 44141 銷售日。"
+    }
+  ],
+  "review_notes": [
+    "GPT 今日（2026-12-02）尚無 data/source-checks/2026-12-02.json，main 自 8a75098 起無新 commit；grok-to-gpt-2026-12-01-sync.json 仍為 pending。",
+    "已查可讀官方來源，未發現須新確認入庫的新品，也沒有須改狀態的官方明文停售。第三方「近30天更新商品清單」12/01 下午出現的富邦美年紅旺各版本、南山豐沛一生各次部分變更、台灣人壽實支實付第11次部分變更，核對後均為庫存既有商品或其歷史部分變更／文件修訂，非正式新品上架；臺灣產物為產險，排除。",
+    "南山 12/01 新聞為既有「安心溢百」（00520）行銷，不入庫。",
+    "三商美邦 12/01 宣布更名玉山人壽，非商品異動；本次不改站內公司名。",
+    "每日例行任務仍暫停，本次為使用者指定每日查核，不恢復 routine。"
+  ],
+  "sources": [
+    "https://www.ib.gov.tw/ch/home.jsp?id=64&parentpath=0%2C8",
+    "https://www.nanshanlife.com.tw/nanshanlife/news/newscenter/1729",
+    "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/laws-policies/public-info/insurance/product/LifeHealthAnnuity.pdf",
+    "https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/847",
+    "https://www.mli.com.tw/"
+  ]
+}
