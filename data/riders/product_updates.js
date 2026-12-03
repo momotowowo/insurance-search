@@ -20400,7 +20400,9 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "channel": "電話行銷專屬",
       "id": "44282",
       "first_seen_at": "2026-12-01T11:39:28+08:00",
-      "first_seen_source": "discovered"
+      "first_seen_source": "discovered",
+      "payment_terms": "20年",
+      "insure_age": "18歲至60歲"
     },
     {
       "name": "臺銀人壽新松柏長青終身醫療健康保險",
@@ -20920,20 +20922,50 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "status_checked_at": "2026-12-02",
       "status_source_url": "https://insprod.tii.org.tw/DetailList.aspx?productId=209131MA5B00323B11E10000000",
       "status_note": "2026-12-02 保發中心明細「銷售日」115/11/06 已填（productId=209131MA5B00323B11E10000000，文號 富壽商精字第1150002114號函備查）。官網商品頁為現售、未另載銷售起始日，與保發中心銷售日無衝突。DM 檔名「起適用」不是銷售日，不採用。狀態未改。"
+    },
+    {
+      "id": "44283",
+      "name": "凱基人壽月來月富分紅終身保險－定期給付型",
+      "insurer": "凱基人壽",
+      "original_insurer": "凱基人壽",
+      "current_insurer": "凱基人壽",
+      "sector": "人身保險",
+      "category": "壽險",
+      "status": "現售",
+      "code": "APQCPL",
+      "contract_type": "主約",
+      "source": "官網",
+      "source_name": "凱基人壽官方商品頁",
+      "source_url": "https://www.kgilife.com.tw/zh-tw/product-overview/personal/life-refund/apqcpl",
+      "announcement_url": "https://www.kgilife.com.tw/zh-tw/latest-news/latest-news-detail?id=32531224baa64978a2c7e74bf1eb049e",
+      "terms_url": "https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/product-overview/personal/life-refund/clause/whole-life-with-coupon/apqcpl_.pdf",
+      "dm_url": "https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/product-overview/personal/life-refund/dm/whole-life-with-coupon/pldl1150187_1151125.pdf",
+      "image_url": "https://www.kgilife.com.tw/zh-tw/-/media/images/kgil/zh-tw/product-overview/personal/life-refund/dm/whole-life-with-coupon/apqcpl.jpg?h=1080&iar=0&w=763",
+      "terms_status": "已核實條款",
+      "filing": "115.11.25 凱壽商一字第1153000195號",
+      "currency": "新臺幣",
+      "payment_terms": "2年、6年",
+      "insure_age": "2年期0–80歲；6年期0–76歲",
+      "sale_date": "",
+      "official_release_date": "2026-12-02",
+      "verified_new_release": true,
+      "change_type": "新商品上架",
+      "first_seen_at": "2026-12-03T10:05:29+08:00",
+      "first_seen_source": "discovered"
     }
   ],
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-12-02 18:36（台北時間）",
+    "site_updated_at": "2026-12-03 10:05（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
-    "count": 44196,
+    "count": 44197,
     "stats": {
       "insurers": {
         "中華郵政簡易壽險": 283,
         "保誠人壽": 1911,
         "全球人壽": 1402,
-        "凱基人壽": 603,
+        "凱基人壽": 604,
         "南山人壽": 2226,
         "台灣人壽": 2875,
         "合作金庫人壽": 980,
@@ -20979,25 +21011,25 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
         "蘇黎世國際人壽": 15
       },
       "sectors": {
-        "人身保險": 44197
+        "人身保險": 44198
       },
       "statuses": {
         "停售": 40148,
-        "現售": 4024,
+        "現售": 4025,
         "未標示": 0,
         "待開賣": 5,
         "未銷售": 22
       },
       "sources": {
         "官網+保發中心": 2327,
-        "官網": 423,
+        "官網": 424,
         "保發中心": 41445,
         "金管會保險局": 1,
         "工商時報": 1
       },
       "categories": {
         "附約": 7723,
-        "壽險": 908,
+        "壽險": 909,
         "簡易人壽": 8,
         "健康險": 288,
         "傷害險": 86,
