@@ -519,7 +519,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44142",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=XAH%20P_1101201.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽臻愛一世防癌終身健康保險附約(第九次部分變更)",
@@ -537,7 +541,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44143",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=XCH%20Y_1120209.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽臻鑫久久豁免保險費健康保險附約（B型）(第三次部分變更)",
@@ -555,7 +563,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44144",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=XWB%20Y_1120209.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽臻愛20防癌一年期健康保險附約(第一次部分變更)",
@@ -573,7 +585,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44145",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=XCC%20Y_1120209.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽全面醫靠長期照顧一年期健康保險附約(第一次部分變更)",
@@ -591,7 +607,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44146",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=XTC%20Y_1120209.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽臻平安傷害保險附約(第二次部分變更)",
@@ -609,7 +629,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44147",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=XAN%20AAC_1130930.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽平安守護傷害失能保險附約(第二次部分變更)",
@@ -627,7 +651,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44148",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/transglobe_resource/leap_do/gallery/PD/1642850565480/XAS.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽新醫療費用健康保險自負額附加條款(第二次部分變更)",
@@ -645,7 +673,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44149",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=XHQN%20AAB_1130712.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽臻愛一生防癌終身健康保險(第八次部分變更)",
@@ -663,7 +695,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44150",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=PCH%20Y_1120209.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽重大疾病終身健康保險(乙型)(第八次部分變更)",
@@ -681,7 +717,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44151",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=DDB%20Y_1120209.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽88鑫傳富利率變動型終身壽險(定額給付型)(第三次部分變更)",
@@ -717,7 +757,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44153",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=QHD_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽88鑫傳承利率變動型終身壽險(定額給付型)(第二次部分變更)",
@@ -753,7 +797,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44155",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=QBW_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽豪享樂退利率變動型終身壽險(定額給付型)(第一次部分變更)",
@@ -771,7 +819,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44156",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=QMS_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽年年有利利率變動型還本終身保險(定額給付型)(第一次部分變更)",
@@ -789,7 +841,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44157",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=QJP_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽豪鑫368利率變動型終身壽險(定額給付型)(第一次部分變更)",
@@ -807,7 +863,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44158",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=QVW_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽傷害保險醫療保險金附加條款(第七次部分變更)",
@@ -825,7 +885,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44159",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/transglobe_resource/leap_do/gallery/PD/1543135496316/4-1-4_5_XMR.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽重大燒燙傷給付附加條款(第四次部分變更)",
@@ -843,7 +907,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44160",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=0F001_1090101.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽健康守護重大傷病定期保險附約(第十六次部分變更)",
@@ -861,7 +929,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44161",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/transglobe_resource/leap_do/gallery/PD/1543136977767/4-1-6_5_ZSP.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽安心生命尊嚴提前給付附加條款(第四次部分變更)",
@@ -879,7 +951,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44162",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/transglobe_resource/leap_do/gallery/PD/1543138203740/4-1-9_8_ZZ1.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽重大燒燙傷保險金附加條款(第三次部分變更)",
@@ -897,7 +973,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44163",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=MBE_1090101.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽神力盈多福利率變動型終身壽險(定額給付型)(第一次部分變更)",
@@ -915,7 +995,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44164",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=QWW_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽附加傷害醫療保險給付(日額型)附加條款(第六次部分變更)",
@@ -951,7 +1035,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44166",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/transglobe_resource/leap_do/gallery/PD/1543135496384/4-1-4_4_XAR.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽美元豁免保險費健康保險附約(第五次部分變更)",
@@ -969,7 +1057,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44167",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=F18%20Y_1120209.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽老年照護住院醫療保險金附加條款(第五次部分變更)",
@@ -987,7 +1079,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44168",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=OME_1130930.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽平安保險(92)(第十五次部分變更)",
@@ -1005,7 +1101,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44169",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/transglobe_resource/leap_do/gallery/PD/1543135496547/4-1-4_14_ZNC.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽飛翔讚利率變動型終身壽險(定額給付型)(第一次部分變更)",
@@ -1023,7 +1123,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44170",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=QGD_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽88美傳承利率變動型美元終身壽險(定額給付型)(第三次部分變更)",
@@ -1059,7 +1163,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44172",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=FJP_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽美利樂沛利率變動型美元還本終身保險(定額給付型)(第一次部分變更)",
@@ -1077,7 +1185,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44173",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=FMP_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽美富88利率變動型美元終身壽險(定額給付型)(第一次部分變更)",
@@ -1095,7 +1207,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44174",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=FYW_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽豪美368利率變動型美元終身壽險(定額給付型)(第一次部分變更)",
@@ -1113,7 +1229,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44175",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=FVW_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽美滿樂退利率變動型美元終身壽險(定額給付型)(第一次部分變更)",
@@ -1131,7 +1251,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44176",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=FMS_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽幸福玉守利率變動型美元終身壽險(定額給付型)(第一次部分變更)",
@@ -1149,7 +1273,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44177",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=FXW_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽豪美樂利利率變動型美元終身壽險(定額給付型)(第二次部分變更)",
@@ -1167,7 +1295,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44178",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=FKD_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽尊榮37利率變動型美元終身壽險(定額給付型)(第一次部分變更)",
@@ -1185,7 +1317,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44179",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=F3W_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽神力美添旺利率變動型美元終身壽險(定額給付型)(第一次部分變更)",
@@ -1203,7 +1339,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44180",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=F5W_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽金美好富貴利率變動型美元終身壽險(定額給付型)(第一次部分變更)",
@@ -1221,7 +1361,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44181",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=F7W_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽鑫億68利率變動型美元終身壽險(定額給付型)(第一次部分變更)",
@@ -1239,7 +1383,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44182",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=F8W_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽溢美至富利率變動型美元還本終身保險(定額給付型)(第一次部分變更)",
@@ -1257,7 +1405,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44183",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/api/jsp/TransportFile.jsp?type=clause_review&file=FKP_AAF_1151015.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "全球人壽空中乘客傷害保險附加條款(第六次部分變更)",
@@ -1275,7 +1427,11 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "id": "44184",
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
-      "rider_source_checked_at": "2026-11-17"
+      "rider_source_checked_at": "2026-11-17",
+      "terms_url": "https://www.transglobe.com.tw/transglobe_resource/leap_do/gallery/PD/1543138203763/4-1-9_11_ZZ3.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-03"
     },
     {
       "name": "元大人壽真安心保本防癌保險(第17次部分變更)",
@@ -22602,7 +22758,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-12-03 16:21（台北時間）",
+    "site_updated_at": "2026-12-03 16:48（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
     "count": 44197,
     "stats": {
