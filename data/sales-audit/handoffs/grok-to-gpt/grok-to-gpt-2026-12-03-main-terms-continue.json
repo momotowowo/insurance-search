@@ -1,10 +1,10 @@
 {
-  "summary": "截至 2026-12-04 00:24（台北時間），Grok 主約最近一批仍是 grok58 元大剩餘 12 筆已上線。本提交（grok59）不改商品條款，只把「尚未完成／若 Grok 消失由 GPT 接手」完整待辦寫進本檔與 shared-rules.md「GPT 接手入口」。現售缺條款共 913 筆（主約 768、附約 145；附約屬 GPT，已含其 batch05–08 等）。下一優先主約：國泰 2 → 台灣其餘 → 凱基 3 → 保誠 29 → 遠雄 44（不是舊數 73）→ 三商美邦 46 → 富邦 82 → 安聯剩餘 9（原 95 筆已補 86）→ 其他剩餘 → 較舊第 N 次第二輪。跳過新光 233、宏泰 167、中國人壽 8（egress／TLS）。完整未完清單見本檔 unfinished_if_grok_gone 與 remaining_mains_by_company。若 Grok 停下，請 GPT 從本檔與 shared-rules.md「GPT 接手入口」自行續做，不必等使用者轉貼指令。",
+  "summary": "截至 2026-12-04 06:04（台北時間），Grok 主約最新一批是 grok60 遠雄剩餘：43 筆已掛官方現售條款 PDF（termsLink UUID、最後公司備查／修正日＝銷售日）。遠雄現售主約只剩 26666 新躉繳即期年金（官方 NJD 最後備查 2020-09-28 ≠ 2026-01-01）。同批也寫入：凱基 3 與保誠 29 再查均 0 填（保誠 pdd_info5-1.pdf 與 grok49 檔案雜湊相同）；國泰 10494 改列 date_mismatch。現售缺條款共 839 筆（主約 725、附約 114；附約屬 GPT，已含其 batch09 等）。下一優先主約：三商美邦 46 → 富邦 82 → 安聯剩餘 9 → 其他剩餘 → 較舊第 N 次第二輪。跳過新光 233、宏泰 167、中國人壽 8（egress／TLS）。完整未完清單見本檔 unfinished_if_grok_gone 與 remaining_mains_by_company。",
   "next_steps": [
     "先讀本檔 unfinished_if_grok_gone、summary、matching_rules、commit_procedure，以及 data/sales-audit/shared-rules.md 最上方「GPT 接手入口」的同名小節。",
     "git pull --rebase（工作區先提交或清理乾淨，避免 --autostash 把 index.html token 打出衝突標記）。不可用舊檔整份覆蓋 overlay。",
     "若接手主約：只改現售主約條款四欄。不要改附約商品或附約連結。",
-    "建議順序：國泰 2 → 台灣其餘 → 凱基 → 保誠 29 → 遠雄 44 → 三商美邦 46 → 富邦 82 → 安聯剩餘 9 → 第一金／安達／元大／友邦／南山／合庫／巴黎／全球剩餘。跳過新光、宏泰；中國人壽與國泰若 TLS 失敗不要強行補。",
+    "建議順序：三商美邦 46 → 富邦 82 → 安聯剩餘 9（不可把 open-0414.aspx 當 terms_url）→ 第一金／安達／元大／友邦／南山／合庫／巴黎／全球／國泰／台灣／凱基／保誠剩餘 → 遠雄僅剩 26666（文號日不符）。跳過新光、宏泰；中國人壽在 TLS／egress 恢復前不要強行補。",
     "第二輪才處理 older_version：必須有官方明文點名該版本。",
     "銷售日、狀態衝突、臺銀 JF、每日查核等見 unfinished_if_grok_gone，不要猜填；每日例行任務仍暫停。",
     "每家單獨提交；stamp 兩個 overlay、token 往上加、測試、push，確認 Pages 且 index.html 無衝突標記。",
@@ -12,16 +12,16 @@
   ],
   "unfinished_if_grok_gone": {
     "title": "Grok 尚未完成／若 Grok 消失由 GPT 接手",
-    "as_of": "2026-12-04 00:24（台北時間）",
-    "as_of_iso": "2026-12-04T00:24:52+08:00",
-    "head_at_write": "91be3063c35424b1fb8af7be0a9d7f22dca3a2ac",
-    "intro": "使用者 t300u：要把還沒做完的寫在 GPT 接收入口，以免 Grok 隨時停下。若本檔之後沒有更新的主約批次且 Grok 已停，請 GPT 從本節與 remaining_mains_by_company 自行續做，不必等使用者轉貼指令。主約條款四欄以外的待辦（銷售日、狀態衝突、每日查核）同樣列在這裡，不要猜填。",
-    "id_lists": "現售缺條款主約的完整 id／品名／原因分類，見本檔 remaining_mains_by_company（按公司）。不要用過期筆數（例如遠雄不是 73，目前是 44）。",
+    "as_of": "2026-12-04 06:04（台北時間）",
+    "as_of_iso": "2026-12-04T06:04:13+08:00",
+    "head_at_write": "d274803",
+    "intro": "Grok 若消失，請從這裡接手主約條款。最新進度：grok60 已補遠雄 43 筆，遠雄只剩 26666。下一優先：三商美邦 46。跳過新光／宏泰／中國人壽。附約屬 GPT。",
+    "id_lists": "現售缺條款主約的完整 id／品名／原因分類，見本檔 remaining_mains_by_company（按公司）。不要用過期筆數（遠雄不是 73，也已不是 44；目前只剩 1 筆 26666）。",
     "current_counts": {
-      "onsale_missing_terms": 913,
-      "onsale_missing_main_terms": 768,
-      "onsale_missing_rider_terms": 145,
-      "note": "附約 145 屬 GPT（已含 batch05–08 等）。主約 768 為 2026-12-04 00:22 對最新 origin/main（91be306 之後）重算，與 remaining_mains_by_company 一致。"
+      "onsale_missing_terms": 839,
+      "onsale_missing_main_terms": 725,
+      "onsale_missing_rider_terms": 114,
+      "note": "附約 114 屬 GPT（已含 batch05–09 等）。主約 725 為 2026-12-04 06:04（台北時間） 對最新 origin/main（d274803 之後、本批 grok60 已填 43 筆遠雄）重算，與 remaining_mains_by_company 一致。"
     },
     "division": "Grok 只改現售主約條款四欄。GPT 只改附約商品與附約連結。提交前 pull，不可整份覆蓋 overlay。跳過新光／宏泰主約與 /workspace/terms_probe/。中國人壽、國泰官網 TLS 不穩時不要強行補。",
     "evidence_rules_common": [
@@ -38,15 +38,15 @@
       {
         "id": "main-terms-priority",
         "title": "現售主約缺條款（優先續做）",
-        "status": "進行中；grok58 元大剩餘 12 筆已上線。下一優先：國泰 → 台灣其餘 → 凱基 → 保誠 → 遠雄 → 三商美邦 → 富邦 → 安聯剩餘 → 其他剩餘 → 較舊第 N 次第二輪。",
-        "counts": "主約仍缺 768。完整 id 清單：本檔 remaining_mains_by_company。",
+        "status": "進行中；grok60 遠雄剩餘 43 筆已上線（遠雄只剩 26666）。下一優先：三商美邦 → 富邦 → 安聯剩餘 → 其他剩餘 → 較舊第 N 次第二輪。",
+        "counts": "主約仍缺 725。完整 id 清單：本檔 remaining_mains_by_company。",
         "next_step": "按建議順序對最新現售版做官方站擴大搜尋；每家單獨提交並更新本檔與 shared-rules 接手入口。",
         "evidence_rules": "見 evidence_rules_common。"
       },
       {
         "id": "cathay-2",
         "title": "國泰人壽主約條款 2 筆",
-        "status": "尚未補。先前官方 info-insurance 未唯一對上；IN享愛商品頁存在，但 cathaylife TLS 在本環境曾 unexpected eof，條款 PDF 尚未取回。",
+        "status": "尚未補。10494 已改列 date_mismatch（DX4.pdf 最後依函修正 2024-12-31 ≠ 銷售 2025-01-01）。10268 官方未列，不可配「新鍾心滿福」。",
         "ids": [
           {
             "id": "10268",
@@ -58,10 +58,10 @@
             "id": "10494",
             "name": "國泰人壽IN享愛定期壽險（外溢型）(第2次部分變更)",
             "sale_date": "2025-01-01",
-            "reason": "not_officially_listed"
+            "reason": "date_mismatch：官方 DX4.pdf 含完整條款，最後依函修正 2024-12-31 ≠ 銷售 2025-01-01，不可掛。"
           }
         ],
-        "next_step": "用 --tlsv1.2 或可連線方式重抓 https://www.cathaylife.com.tw/official/laws-policies/public-info/info-insurance 與商品頁 https://www.cathaylife.com.tw/official/products/life-caring/dx4 的保單條款（不是內容摘要 DX4.pdf）。唯一對上且文號日＝銷售日才可填。",
+        "next_step": "10268 不可配新鍾心滿福；10494 只有出現最後文號日剛好等於 2025-01-01 的官方檔才可再填。不要把內容摘要頁本身當條款 URL，除非該檔已核實為完整條款且文號日相符（目前 DX4 文號日不符）。",
         "evidence_rules": "官方 cathaylife 網域；不要把內容摘要當條款。"
       },
       {
@@ -101,7 +101,7 @@
       {
         "id": "kgi-3",
         "title": "凱基人壽主約條款 3 筆",
-        "status": "尚未補。",
+        "status": "2026-12-04 再查仍 0 筆可唯一填。",
         "ids": [
           {
             "id": "12686",
@@ -121,29 +121,29 @@
             "reason": "not_officially_listed"
           }
         ],
-        "tried": "kgilife 202412-insurance-products-clause（約 346 PDF）。證據：/workspace/terms-fill-20261203/kgi/（不在 repo）。",
-        "next_step": "擴大官方站搜 12686、12749 精確商品名＋條款 PDF。12692 除非出現只對應該商品的獨立官方 PDF，否則不填。",
+        "tried": "kgilife 202412-insurance-products-clause 再抓 345 個 PDF 錨點。預定利率表列出年年開鑫、旺旺來（2024/1/1）但無條款 href。證據：/workspace/terms-fill-20261203/kgi/（不在 repo）。",
+        "next_step": "除非官方出現只對應 12686／12749 的獨立條款 PDF，或 12692 獨用（非 nta.pdf）官方檔，否則這 3 筆無法填。",
         "evidence_rules": "共用 PDF 不可掛到標題未涵蓋的商品。"
       },
       {
         "id": "pca-29",
         "title": "保誠人壽主約條款 29 筆",
-        "status": "尚未補最新未列／未唯一對上者。grok49 已補 2 筆（07705 等）。",
+        "status": "2026-12-04 重抓現行 pdd_info5-1.pdf（public-info 路徑）與 grok49 檔案雜湊相同，29 筆仍未唯一對上。",
         "counts": "29，皆 not_officially_listed。完整 id：remaining_mains_by_company「保誠人壽」。",
-        "tried": "pcalife AEM provision PDF 與目錄 pdd_info5-1.pdf。目錄品名會換行，需用垂直位置配對連結。不要把「新 X」配「X」，也不要把超美利(115) 配成超美利29(115)、福安滿利配福康滿利。",
-        "next_step": "重抓現行官方條款目錄與商品頁，對 29 筆最新現售做唯一名稱＋文號日比對。",
+        "tried": "現行目錄 https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/public-info/pdd_info5-1.pdf 更新日期仍為 115/10/30，SHA-256 與 grok49 相同；galleries/pdf/pdd/pdd_info5-1.pdf 404。不要把「新超美利29」配 07825「超美利29(115)」；批註條款不可當主約。",
+        "next_step": "等官方目錄或商品頁出現新的唯一主約條款 PDF，再對 29 筆做名稱＋文號日比對。",
         "evidence_rules": "官方 pcalife 網域；文號日＝銷售日；避免近似品名誤配。",
         "audit": "data/sales-audit/grok-pca-terms-2026-12-03.json"
       },
       {
-        "id": "farglory-44",
-        "title": "遠雄人壽主約條款 44 筆（不是舊數 73）",
-        "status": "grok45 已補 7 筆。目前仍缺 44，續做清單列為 not_officially_listed（先前多為無法唯一對上／MULTI）。",
-        "counts": "44。完整 id：remaining_mains_by_company「遠雄人壽」。",
-        "tried": "fglife refreshGoodsTermsDetail。證據：/workspace/terms-fill-20261203/farglory/。",
-        "next_step": "再從官方商品／條款查詢介面以精確商品名＋版本搜尋；只有唯一命中且文號日＝銷售日才可填。",
+        "id": "farglory-1",
+        "title": "遠雄人壽主約條款（原 44 筆；grok60 已補 43）",
+        "status": "grok45 已補 7、grok60 已補 43。目前只剩 26666，原因 date_mismatch。",
+        "counts": "剩餘 1。id：26666 遠雄人壽新躉繳利率變動型即期年金保險(第4次部分變更)，銷售 2026-01-01；官方現售 NJD 最後備查 2020-09-28。",
+        "tried": "2026-12-04 重抓 refreshGoodsTermsDetail（現售主約 107 筆）。44 筆在字形正規化後皆對上唯一現售主約；43 筆 PDF（%PDF 且 %%EOF）最後公司備查／修正日＝銷售日已填。證據：/workspace/terms-fill-20261203/farglory/。",
+        "next_step": "26666 只有官方出現最後文號日＝2026-01-01 的該商品條款檔才可再填。不要把 2020 年檔掛上去。",
         "evidence_rules": "不要把一筆官方檔同時掛到多個商品。遠雄條款常需官網送出查詢後下載。",
-        "audit": "data/sales-audit/grok-farglory-terms-2026-12-03.json"
+        "audit": "data/sales-audit/grok-farglory-leftover-terms-2026-12-04.json"
       },
       {
         "id": "mercuries-46",
@@ -364,14 +364,14 @@
         "evidence_rules": "須官方或 TII 明文；不一致只記錄。"
       }
     ],
-    "product_commit": "875b8a59e117f386b92b17ab6efeda01d7e008e2"
+    "product_commit": null
   },
   "handoff_id": "grok-to-gpt-2026-12-03-main-terms-continue",
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-04 00:24（台北時間）",
-  "last_updated_iso": "2026-12-04T00:24:52+08:00",
+  "last_updated": "2026-12-04 06:04（台北時間）",
+  "last_updated_iso": "2026-12-04T06:04:13+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": [
@@ -387,11 +387,11 @@
   "pointer_in": "data/sales-audit/shared-rules.md （最上方「GPT 接手入口」）",
   "division_note": "常態分工仍是 GPT 做附約、Grok 做主約。本檔是為防 Grok 中途停下，讓 GPT 能在 repo 裡自己讀到主約剩餘清單與規則並續做。若雙方同時進行：GPT 勿與 Grok 同一批改同一主約條款欄；每次提交前必 pull。",
   "progress": {
-    "as_of": "2026-12-04 00:24（台北時間）",
-    "as_of_iso": "2026-12-04T00:24:52+08:00",
-    "head_at_write": "91be3063c35424b1fb8af7be0a9d7f22dca3a2ac",
-    "live_token_expected_before_this_commit": "sales-20261203-gpt-riders-08-official-versions-handoff",
-    "live_site_updated_at_before_this_commit": "2026-12-03 23:03（台北時間）",
+    "as_of": "2026-12-04 06:04（台北時間）",
+    "as_of_iso": "2026-12-04T06:04:13+08:00",
+    "head_at_write": "d274803",
+    "live_token_expected_before_this_commit": "sales-20261204-gpt09-official-riders-handoff",
+    "live_site_updated_at_before_this_commit": "2026-12-04 05:55（台北時間）",
     "last_completed_batches": [
       {
         "batch": "grok54",
@@ -443,6 +443,18 @@
         "live_verified": false,
         "product_commit": "875b8a59e117f386b92b17ab6efeda01d7e008e2",
         "note": "把尚未完成待辦寫進 GPT 接手入口與 continuation unfinished_if_grok_gone；未改商品條款。"
+      },
+      {
+        "batch": "grok60",
+        "company": "遠雄人壽",
+        "filled": 43,
+        "remaining_this_company": 1,
+        "product_commit": null,
+        "hash_commit": null,
+        "token": "sales-20261204-grok60-farglory-terms",
+        "site_updated_at": "2026-12-04 06:04（台北時間）",
+        "live_verified": false,
+        "note": "43 筆最新現售主約，官方現售條款 PDF 名稱唯一且最後公司文號日＝銷售日。26666 官方檔過期未掛。"
       }
     ],
     "onsale_missing_terms": 913,
@@ -611,11 +623,14 @@
       "notes": "三商美邦人壽↔玉山人壽 為允許的公司前綴字形轉換。115/12/01 玉山壽品字第1150000134號是更名備查，不是更新的部分變更。"
     },
     "遠雄人壽": {
-      "status": "grok45 已補 7 筆；仍缺 44，先前多為 MULTI（非唯一）。",
+      "status": "grok45 已補 7；grok60 再補 43（全為各底名最新現售，官方現售主約名稱唯一，PDF 最後公司備查／修正日等於銷售日）。仍缺 1：26666 新躉繳利率變動型即期年金保險(第4次部分變更)，官方 NJD 最後備查 2020-09-28 ≠ 銷售 2026-01-01（date_mismatch）。先前列為 not_officially_listed／MULTI，是因為官方品名用全形括號、全形「ｅ／Ａ」等，正規化後即可唯一對上；不是較舊第 N 次。",
       "sources": [
-        "遠雄 fglife refreshGoodsTermsDetail"
+        "https://www.fglife.com.tw/initGoodsTermsO.html",
+        "https://www.fglife.com.tw/refreshGoodsTermsDetail.html",
+        "https://www.fglife.com.tw/termsLink.html?UUID={code}&termsKind=O"
       ],
-      "audit": "data/sales-audit/grok-farglory-terms-2026-12-03.json",
+      "audit": "data/sales-audit/grok-farglory-leftover-terms-2026-12-04.json",
+      "prior_audit": "data/sales-audit/grok-farglory-terms-2026-12-03.json",
       "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/farglory/"
     },
     "合作金庫人壽": {
@@ -639,14 +654,14 @@
       "notes": "允許 巴黎↔巴黎。"
     },
     "保誠人壽": {
-      "status": "grok49 主約補 2 筆（07705 ahintb3.pdf 等）；仍缺 29 筆主約，多數不在官方 115/10/30 目錄。",
+      "status": "t301u／2026-12-04 重抓現行資訊公開目錄。正確路徑 https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/public-info/pdd_info5-1.pdf 為 HTTP 200、1,379,373 bytes，SHA-256 與 grok49（目錄更新 115/10/30）完全相同；舊 galleries/pdf/pdd/pdd_info5-1.pdf 路徑 404。zh/public-info 頁仍指向同一檔。29 筆最新現售主約仍未列或不可唯一配（目錄有「新超美利29」2026-03-09，不可配 07825「超美利29(115)」；鑫想事成／新美澳雙享僅投資標的批註條款，不可當主約）。sitemap 為 slug、無中文品名可交叉命中新條款。",
       "sources": [
-        "保誠 pcalife AEM provision PDFs",
-        "目錄 pdd_info5-1.pdf（目錄名稱換行時，用垂直位置約 70px 配對連結）"
+        "https://www.pcalife.com.tw/zh/public-info/",
+        "https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/public-info/pdd_info5-1.pdf",
+        "https://www.pcalife.com.tw/zh/sitemap.xml"
       ],
       "audit": "data/sales-audit/grok-pca-terms-2026-12-03.json",
-      "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/pca/",
-      "notes": "不要把「新X」配成「X」；「超美利(115)」不可配「超美利29(115)」；福安滿利不可配福康滿利。"
+      "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/pca/"
     },
     "全球人壽": {
       "status": "grok44 已補 39 筆；仍缺 3。先前記載 44152／44165／44154／44171，以本檔剩餘清單為準。",
@@ -657,20 +672,20 @@
       "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/transglobe/"
     },
     "凱基人壽": {
-      "status": "仍缺 3：12692 非唯一（shared_page）；12686 年年開鑫、12749 旺旺來不在官方 346-PDF 條款清單。",
+      "status": "t301u／2026-12-04 再抓現行條款頁（271866 bytes，345 個 PDF 錨點）仍 0 筆可唯一填。12692 仍與新旅行平安保險共用 nta.pdf（PDF 標題只有後者），不可填。12686 年年開鑫、12749 旺旺來不在條款清單（清單有天天開鑫 apktpl.pdf、鑫旺來／享旺來 apoapl.pdf／金旺來 DM，不可近似配）。官網預定利率表有「凱基人壽年年開鑫」「凱基人壽旺旺來」（2024/1/1）及中國人壽同名列，但該表儲存格沒有條款 href；clause-new、publicinfo 頁也 0 命中。",
       "sources": [
-        "凱基 kgilife 202412-insurance-products-clause"
+        "https://www.kgilife.com.tw/zh-tw/footer/corp/publicinfo/piinsurance-products/202412-insurance-products-clause",
+        "https://www.kgilife.com.tw/kgil/sitemap.xml"
       ],
-      "notes": "官方 HTML 將「新旅行平安保險」與「兒童旅行傷害醫療保險」掛同一 nta.pdf，但 PDF 標題只有新旅行平安保險；不可填 12692。00330 已使用該 URL，條款批次不要「修正」它。",
       "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/kgi/"
     },
     "國泰人壽": {
-      "status": "仍缺 2 筆 10268、10494。",
+      "status": "t301u 再查：10494 IN享愛第2次已取得官方 DX4.pdf（內容摘要頁實際含完整條款），最後依函修正 2024-12-31 ≠ 銷售 2025-01-01，改列 date_mismatch，不可填。10268 鍾心滿福不可配「新鍾心滿福重大傷病定期保險(外溢型)」。info-insurance 用 --tlsv1.2 可抓（約 412 個具名 PDF）；部分商品頁仍 unexpected eof。",
       "sources": [
-        "cathaylife official info-insurance（TLS 常用 --tlsv1.2，本環境曾 unexpected eof）",
-        "IN享愛商品頁 /official/products/life-caring/dx4（內容摘要 DX4.pdf 不是條款）"
+        "https://www.cathaylife.com.tw/official/laws-policies/public-info/info-insurance",
+        "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/products/life-caring/DX4.pdf"
       ],
-      "notes": "下一步先取回商品頁保單條款 PDF，再比文號日與 10494 銷售 2025-01-01。"
+      "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/cathay/"
     },
     "南山人壽": {
       "status": "仍缺 1 筆 14694 陪童旅行傷害醫療保險。",
@@ -713,7 +728,7 @@
     "shared_rules": "data/sales-audit/shared-rules.md",
     "working_evidence_not_in_repo": "/workspace/terms-fill-20261203/（勿提交；勿碰 /workspace/terms_probe/）"
   },
-  "remaining_main_total": 768,
+  "remaining_main_total": 725,
   "remaining_by_company_counts": {
     "元大人壽": 26,
     "友邦人壽": 32,
@@ -722,7 +737,7 @@
     "台灣人壽": 4,
     "凱基人壽": 3,
     "保誠人壽": 29,
-    "遠雄人壽": 44,
+    "遠雄人壽": 1,
     "三商美邦人壽": 46,
     "合作金庫人壽": 4,
     "法國巴黎人壽": 3,
@@ -1423,7 +1438,8 @@
       "insurer": "國泰人壽",
       "remaining_main": 2,
       "reason_counts": {
-        "not_officially_listed": 2
+        "not_officially_listed": 1,
+        "date_mismatch": 1
       },
       "skipped": false,
       "items": [
@@ -1443,11 +1459,11 @@
           "name": "國泰人壽IN享愛定期壽險（外溢型）(第2次部分變更)",
           "sale_date": "2025-01-01",
           "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
+          "reason_category": "date_mismatch",
+          "reason": "官方 DX4.pdf（https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/products/life-caring/DX4.pdf）標題為國泰人壽IN享愛定期壽險（外溢型），檔案雖標內容摘要但含完整條款；最後依函修正 113.12.31＝2024-12-31，不等於銷售日 2025-01-01，不可掛。不可把「新鍾心滿福」配給 10268。",
           "latest_id": null,
           "latest_name": null,
-          "last_wenhao": null
+          "last_wenhao": "2024-12-31"
         }
       ]
     },
@@ -1881,495 +1897,22 @@
     },
     {
       "insurer": "遠雄人壽",
-      "remaining_main": 44,
+      "remaining_main": 1,
       "reason_counts": {
-        "not_officially_listed": 44
+        "date_mismatch": 1
       },
       "skipped": false,
       "items": [
-        {
-          "id": "26327",
-          "name": "遠雄人壽有利HIGH利率變動型年金保險(甲型)(第3次部分變更)",
-          "sale_date": "2020-07-01",
-          "N": 3,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26328",
-          "name": "遠雄人壽豪利HIGH利率變動型年金保險(甲型)(第2次部分變更)",
-          "sale_date": "2020-07-01",
-          "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26415",
-          "name": "遠雄人壽超級新人生傷害保險(第5次部分變更)",
-          "sale_date": "2022-12-02",
-          "N": 5,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26450",
-          "name": "遠雄人壽輕鬆醫起來定期健康保險(第1次部分變更)",
-          "sale_date": "2022-12-02",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26592",
-          "name": "遠雄人壽新意大力終身傷害保險(第3次部分變更)",
-          "sale_date": "2024-10-01",
-          "N": 3,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26595",
-          "name": "遠雄人壽寶貝偉骨力傷害失能保險(第3次部分變更)",
-          "sale_date": "2024-10-01",
-          "N": 3,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26596",
-          "name": "遠雄人壽超級偉骨力傷害保險(第3次部分變更)",
-          "sale_date": "2024-10-01",
-          "N": 3,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26601",
-          "name": "遠雄人壽e富通重大疾病定期健康保險(甲型)(第2次部分變更)",
-          "sale_date": "2024-10-01",
-          "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26602",
-          "name": "遠雄人壽e富通一年期重大疾病健康保險(甲型)(第2次部分變更)",
-          "sale_date": "2024-10-01",
-          "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26606",
-          "name": "遠雄人壽愛無價85防癌健康保險(第5次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 5,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26608",
-          "name": "遠雄人壽富貴喜多利利率變動型終身還本保險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26609",
-          "name": "遠雄人壽守護醫級棒醫療保本終身保險(103)(第12次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 12,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26610",
-          "name": "遠雄人壽愛無限A型防癌照護終身健康保險(第8次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 8,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26611",
-          "name": "遠雄人壽美滿金永樂利率變動型增額終身壽險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26612",
-          "name": "遠雄人壽鈦好鑽外幣變額年金保險(112)(第7次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 7,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26613",
-          "name": "遠雄人壽愛無懼防癌保本終身保險(第12次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 12,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26614",
-          "name": "遠雄人壽傳富聚鑫利率變動型終身壽險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26615",
-          "name": "遠雄人壽富貴鑽美利美元利率變動型終身還本保險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26616",
-          "name": "遠雄人壽鈦好鑽變額年金保險(112)(第6次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 6,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26617",
-          "name": "遠雄人壽雄有溢85精選傷病定期保險(第3次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 3,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26619",
-          "name": "遠雄人壽樂活吉利變額年金保險(112)(第7次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 7,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26622",
-          "name": "遠雄人壽富貴喜相逢利率變動型終身還本保險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26624",
-          "name": "遠雄人壽永安手術醫療終身保險(第16次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 16,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26625",
-          "name": "遠雄人壽傳富倍多紛利率變動型終身壽險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26626",
-          "name": "遠雄人壽美滿美利讚美元利率變動型增額終身壽險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26628",
-          "name": "遠雄人壽平安超得意保本終身保險(103)(第10次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 10,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26632",
-          "name": "遠雄人壽美滿金優利利率變動型增額終身壽險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26636",
-          "name": "遠雄人壽美滿雄樂福美元利率變動型增額終身壽險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26637",
-          "name": "遠雄人壽傳富雄給利利率變動型終身壽險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26638",
-          "name": "遠雄人壽傳富雄美利美元利率變動型終身壽險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26639",
-          "name": "遠雄人壽美滿金享優利率變動型增額終身壽險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26650",
-          "name": "遠雄人壽新美滿致富增額終身壽險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26651",
-          "name": "遠雄人壽傳富新終身壽險(110)(第9次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 9,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26652",
-          "name": "遠雄人壽e富通五年定期壽險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26653",
-          "name": "遠雄人壽e富通二十年定期壽險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26658",
-          "name": "遠雄人壽樂活吉利變額壽險(112)(第9次部分變更)",
-          "sale_date": "2025-04-25",
-          "N": 9,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26659",
-          "name": "遠雄人壽實足守護醫療終身保險(第1次部分變更)",
-          "sale_date": "2025-10-03",
-          "N": 1,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26660",
-          "name": "遠雄人壽樂活吉利外幣變額壽險(112)(第11次部分變更)",
-          "sale_date": "2026-01-01",
-          "N": 11,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26661",
-          "name": "遠雄人壽金吉利變額萬能壽險(112)(第78次部分變更)",
-          "sale_date": "2026-01-01",
-          "N": 78,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26662",
-          "name": "遠雄人壽全家保小額終身壽險(111)(第8次部分變更)",
-          "sale_date": "2026-01-01",
-          "N": 8,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26663",
-          "name": "遠雄人壽e富通小額終身壽險(第3次部分變更)",
-          "sale_date": "2026-01-01",
-          "N": 3,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26664",
-          "name": "遠雄人壽66大吉變額萬能壽險(第4次部分變更)",
-          "sale_date": "2026-01-01",
-          "N": 4,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "26665",
-          "name": "遠雄人壽樂活吉利外幣變額年金保險(112)(第9次部分變更)",
-          "sale_date": "2026-01-01",
-          "N": 9,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
         {
           "id": "26666",
           "name": "遠雄人壽新躉繳利率變動型即期年金保險(第4次部分變更)",
           "sale_date": "2026-01-01",
           "N": 4,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
+          "reason_category": "date_mismatch",
+          "reason": "官網現售條款專區有唯一對應「遠雄人壽新躉繳利率變動型即期年金保險」（UUID=NJD, termsKind=O），PDF 標題唯一相符，但最後備查文號 民國 109 年 09 月 28 日＝2020-09-28，早於銷售日 2026-01-01，屬過期官方檔，不可掛。",
+          "latest_id": "26666",
+          "latest_name": "遠雄人壽新躉繳利率變動型即期年金保險(第4次部分變更)",
+          "last_wenhao": "2020-09-28"
         }
       ]
     },
@@ -9359,8 +8902,8 @@
       ]
     }
   ],
-  "commit_hash": "875b8a59e117f386b92b17ab6efeda01d7e008e2",
-  "release_token": "sales-20261204-grok59-unfinished-handoff",
-  "site_updated_at": "2026-12-04 00:24（台北時間）",
-  "commit_short": "875b8a5"
+  "commit_hash": null,
+  "release_token": "sales-20261204-grok60-farglory-terms",
+  "site_updated_at": "2026-12-04 06:04（台北時間）",
+  "commit_short": null
 }

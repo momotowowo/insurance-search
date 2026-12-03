@@ -13,30 +13,30 @@
 1. 讀上面那份 JSON 的 `summary`、`next_steps`、`matching_rules`、`commit_procedure`，以及各公司 `tried_per_company` 與 `remaining_mains_by_company`。
 2. `git pull --rebase`（或讀取最新 `origin/main`），不可用舊檔整份覆蓋。
 3. 只補現售**主約**條款四欄（`terms_url`、`terms_status`、`terms_source`、`terms_checked_at`）。不要改附約商品或附約連結，除非另依附約分工處理且不與主約同一組衝突欄位。
-4. 建議順序：國泰 → 台灣其餘 → 凱基 → 保誠 → 遠雄（目前 44 筆，不是舊數 73）→ 三商美邦 → 富邦 → 安聯剩餘 9（原 95 筆已補 86；不可把 `open-0414.aspx` 當 `terms_url`）→ 其他剩餘。**跳過新光、宏泰**（也不要碰 `/workspace/terms_probe/`）。中國人壽在 TLS／egress 恢復前不要強行補。
+4. 建議順序：三商美邦 46 → 富邦 82 → 安聯剩餘 9（原 95 筆已補 86；不可把 `open-0414.aspx` 當 `terms_url`）→ 其他剩餘（第一金／安達／元大／友邦／南山／合庫／巴黎／全球／國泰／台灣／凱基／保誠；遠雄只剩 26666）。**跳過新光、宏泰**（也不要碰 `/workspace/terms_probe/`）。中國人壽在 TLS／egress 恢復前不要強行補。
 5. 較舊「第 N 次」只有在官方明文點名該版本時才可掛檔。
 6. 每家單獨提交；兩個 overlay 的 `meta.site_updated_at` 改為當下台北時間，不要改 `fetched_at`，`index.html` release token 往上加；測試後 push，確認 Pages。
 7. **每一批之後更新上述續做 JSON**（同一路徑，更新 `summary`／`next_steps`／`progress`／剩餘清單／`last_updated`）以及本節的時間與進度，再提交。
 
 ### 目前進度（請每批改這一段）
 
-- 更新時間：2026-12-04 00:24（台北時間）
-- 續做檔最後狀態：Grok 已完成 grok54 第一金 76、grok55 安達 93、grok57 安聯 86、grok58 元大剩餘 12。本提交 grok59 不改商品，只補「尚未完成」清單。現售缺條款 913（主約 768、附約 145）。下一優先：國泰 2 筆主約。新光／宏泰跳過。寫本檔時 HEAD 為 `91be3063c354`。
-- 本交接提交 token：`sales-20261204-grok59-unfinished-handoff`
+- 更新時間：2026-12-04 06:04（台北時間）
+- 續做檔最後狀態：Grok 已完成 grok54 第一金 76、grok55 安達 93、grok57 安聯 86、grok58 元大剩餘 12、grok60 遠雄剩餘 43（遠雄只剩 26666 文號日不符）。凱基 3、保誠 29 本輪再查 0 填；國泰 10494 改列 date_mismatch。現售缺條款 839（主約 725、附約 114，附約屬 GPT，已含 batch09）。下一優先：三商美邦 46。新光／宏泰／中國人壽跳過。寫本檔時 pull 後 HEAD 為 `d274803`（GPT rider batch09）；本批 product commit 雜湊見續做 JSON。
+- 本交接提交 token：`sales-20261204-grok60-farglory-terms`
 - 完整未完清單（id、下一步、證據規則）見下一小節，以及 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-main-terms-continue.json` 的 `unfinished_if_grok_gone` 與 `remaining_mains_by_company`。
 
 ### Grok 尚未完成／若 Grok 消失由 GPT 接手
 
-**這是給 GPT 直接讀的待辦，不必等使用者轉貼。** 主約缺條款的完整 id 清單在續做 JSON 的 `remaining_mains_by_company`。細節、已試來源與下一步在同一檔的 `unfinished_if_grok_gone`。以下是同一份清單的入口摘要（時間 2026-12-04 00:24（台北時間）；寫入時 commit `91be3063c35424b1fb8af7be0a9d7f22dca3a2ac`；本提交 token `sales-20261204-grok59-unfinished-handoff`）。現售缺條款 **913**（主約 **768**、附約 **145**，附約屬 GPT）。
+**這是給 GPT 直接讀的待辦，不必等使用者轉貼。** 主約缺條款的完整 id 清單在續做 JSON 的 `remaining_mains_by_company`。細節、已試來源與下一步在同一檔的 `unfinished_if_grok_gone`。以下是同一份清單的入口摘要（時間 2026-12-04 06:04（台北時間）；寫入時已 pull 至 `d274803`，本批 product commit 雜湊見續做 JSON；本提交 token `sales-20261204-grok60-farglory-terms`）。現售缺條款 **839**（主約 **725**、附約 **114**，附約屬 GPT，已含 batch09）。
 
 證據通則（各項都適用，除非該項另註）：只採用官方網域；不得編造；備查日／核准日／文號日／公告日不是銷售日；條款批次只改 `terms_url`、`terms_status`、`terms_source`、`terms_checked_at`；名稱＋版本必須唯一（不要把「新 X」配成「X」，不要去掉 (110)/(115) 等年度代碼）；HTTP 200 且檔案為 PDF（%PDF，最好有 %%EOF）；最後公司備查或「依」前面的修訂日必須等於銷售日；較舊第 N 次除非官方明文點名該版，否則不掛現行 PDF；不可把共用頁當條款（合庫 `JV_Info_1_20260427.pdf`、安聯 `open-0414.aspx`、凱基共用 `nta.pdf`、南山陪童合訂樣本等）；TII 與官網不一致只記錄不覆寫；不要把狀態改成「未標示」。提交前 pull，不可整份覆蓋 overlay；兩個 overlay 要 stamp，token 要往上加。
 
-1. **現售主約缺條款（優先）**：仍缺 768。下一優先：國泰 → 台灣其餘 → 凱基 → 保誠 29 → 遠雄 44 → 三商美邦 46 → 富邦 82 → 安聯剩餘 → 其他 → 較舊第 N 次第二輪。每家單獨提交並更新本節與續做 JSON。
-2. **國泰 2 筆**：10268 鍾心滿福（2023-08-31）、10494 IN享愛第2次（2025-01-01）。商品頁 dx4 存在，內容摘要不是條款；官網 TLS 曾失敗。下一步用 `--tlsv1.2` 取回保單條款 PDF，文號日須等於銷售日。
+1. **現售主約缺條款（優先）**：仍缺 725。下一優先：三商美邦 46 → 富邦 82 → 安聯剩餘 9 → 其他剩餘 → 較舊第 N 次第二輪。每家單獨提交並更新本節與續做 JSON。
+2. **國泰 2 筆**：10268 鍾心滿福（2023-08-31）仍未列，不可配「新鍾心滿福重大傷病定期保險(外溢型)」。10494 IN享愛第2次已改列 date_mismatch：官方 DX4.pdf（路徑在 content/dam/.../DX4.pdf）含完整條款，最後依函修正 2024-12-31 ≠ 銷售 2025-01-01，不可掛。只有文號日剛好相等的新官方檔才可再填。
 3. **台灣 4 筆**：05767 新e點愛(110)第7次已找到官方 (110) 檔，但最後修訂 2025-01-01 ≠ 銷售 2023-03-17，不可配 (115) File/3759。06026 績優GOOD、06027 好薪G 仍未列。05958 住院醫療保險附加特約條款先確認是否其實是附約（應交 GPT）。
-4. **凱基 3 筆**：12686 年年開鑫、12749 旺旺來不在官方約 346 筆條款清單。12692 兒童旅行傷害醫療與「新旅行平安保險」共用 nta.pdf，PDF 標題只有後者，不可填；00330 已用該 URL，不要在條款批次「修正」它。
-5. **保誠 29 筆**：皆尚未唯一對上（grok49 已補 2 筆）。id 見 JSON。重抓 pcalife 條款目錄／商品頁；目錄換行用位置配對；不要誤配超美利／福安滿利等近似名。審計：`data/sales-audit/grok-pca-terms-2026-12-03.json`。
-6. **遠雄 44 筆（不是舊數 73）**：grok45 已補 7。先前多無法唯一對上。用官方 refreshGoodsTermsDetail 精確搜尋；不要一檔多掛。id 見 JSON。審計：`data/sales-audit/grok-farglory-terms-2026-12-03.json`。
+4. **凱基 3 筆**：2026-12-04 再抓條款頁（345 個 PDF 錨點）仍 0 填。12686 年年開鑫、12749 旺旺來不在清單（不可配天天開鑫／鑫旺來／享旺來／金旺來）。官方預定利率表有這兩個品名（2024/1/1）但儲存格沒有條款 href。12692 仍與「新旅行平安保險」共用 nta.pdf，PDF 標題只有後者，不可填；00330 已用該 URL，不要在條款批次「修正」它。
+5. **保誠 29 筆**：2026-12-04 重抓現行目錄 `https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/public-info/pdd_info5-1.pdf`，與 grok49（更新 115/10/30）檔案雜湊相同；舊 galleries 路徑 404。29 筆仍未唯一對上。不可把「新超美利29」配 07825「超美利29(115)」；投資標的批註條款不可當主約。審計：`data/sales-audit/grok-pca-terms-2026-12-03.json`。
+6. **遠雄（原 44 筆，不是舊數 73）**：grok45 已補 7，grok60 已補 43。目前只剩 **26666** 新躉繳利率變動型即期年金保險(第4次部分變更)，官方現售 NJD PDF 最後備查 2020-09-28 ≠ 銷售 2026-01-01（date_mismatch），不可掛過期檔。其餘 43 筆在字形正規化後可唯一對上官方現售主約，且文號日＝銷售日。審計：`data/sales-audit/grok-farglory-leftover-terms-2026-12-04.json`。
 7. **三商美邦（玉山）46 筆**：10 較舊、36 文號日不符或 blob 不穩（grok46／53 已補 11）。從現行商品頁重取條款下載，不要用會 302 的舊 blob。允許「三商美邦人壽↔玉山人壽」字形。審計：`data/sales-audit/grok-mercuries-latest-terms-2026-12-03.json`。
 8. **富邦 82 筆**：第一輪 0 筆唯一可填（57 未列、25 較舊）。改從商品頁／資訊公開擴大搜尋 57 筆最新版。id 見 JSON。
 9. **安聯原 95 筆缺口**：grok57 已補 86（FileDownload GUID，不是 open-0414.aspx）。仍缺 9，皆文號日不符：30209、30401、30399、30397、30406（官方日早於銷售）；30327、30358、30331、30308 新豐沛系列（官方最後 2026-10-30 晚於銷售 2025-01-01）。只有文號日剛好相等的新官方檔才可再填。審計：`data/sales-audit/grok-allianz-terms-2026-12-03.json`。
