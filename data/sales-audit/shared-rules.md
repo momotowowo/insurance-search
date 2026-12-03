@@ -21,13 +21,13 @@
 ### 目前進度（請每批改這一段）
 
 - 更新時間：2026-12-04 06:04（台北時間）
-- 續做檔最後狀態：Grok 已完成 grok54 第一金 76、grok55 安達 93、grok57 安聯 86、grok58 元大剩餘 12、grok60 遠雄剩餘 43（遠雄只剩 26666 文號日不符）。凱基 3、保誠 29 本輪再查 0 填；國泰 10494 改列 date_mismatch。現售缺條款 839（主約 725、附約 114，附約屬 GPT，已含 batch09）。下一優先：三商美邦 46。新光／宏泰／中國人壽跳過。寫本檔時 pull 後 HEAD 為 `d274803`（GPT rider batch09）；本批 product commit 雜湊見續做 JSON。
+- 續做檔最後狀態：Grok 已完成 grok54 第一金 76、grok55 安達 93、grok57 安聯 86、grok58 元大剩餘 12、grok60 遠雄剩餘 43（遠雄只剩 26666 文號日不符）。凱基 3、保誠 29 本輪再查 0 填；國泰 10494 改列 date_mismatch。現售缺條款 835（主約 725、附約 110，附約屬 GPT，已含 batch10）。下一優先：三商美邦 46。新光／宏泰／中國人壽跳過。寫本檔時已 rebase 在 GPT rider batch10（`4406490`）之上；本批 product commit `944186e`。
 - 本交接提交 token：`sales-20261204-grok60-farglory-terms`
 - 完整未完清單（id、下一步、證據規則）見下一小節，以及 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-main-terms-continue.json` 的 `unfinished_if_grok_gone` 與 `remaining_mains_by_company`。
 
 ### Grok 尚未完成／若 Grok 消失由 GPT 接手
 
-**這是給 GPT 直接讀的待辦，不必等使用者轉貼。** 主約缺條款的完整 id 清單在續做 JSON 的 `remaining_mains_by_company`。細節、已試來源與下一步在同一檔的 `unfinished_if_grok_gone`。以下是同一份清單的入口摘要（時間 2026-12-04 06:04（台北時間）；寫入時已 pull 至 `d274803`，本批 product commit 雜湊見續做 JSON；本提交 token `sales-20261204-grok60-farglory-terms`）。現售缺條款 **839**（主約 **725**、附約 **114**，附約屬 GPT，已含 batch09）。
+**這是給 GPT 直接讀的待辦，不必等使用者轉貼。** 主約缺條款的完整 id 清單在續做 JSON 的 `remaining_mains_by_company`。細節、已試來源與下一步在同一檔的 `unfinished_if_grok_gone`。以下是同一份清單的入口摘要（時間 2026-12-04 06:04（台北時間）；寫入時已 rebase 在 GPT batch10 之上，本批 product commit `944186eefc840c77f4f3da8b5f17c36cac38a4fc`；本提交 token `sales-20261204-grok60-farglory-terms`）。現售缺條款 **835**（主約 **725**、附約 **110**，附約屬 GPT，已含 batch10）。
 
 證據通則（各項都適用，除非該項另註）：只採用官方網域；不得編造；備查日／核准日／文號日／公告日不是銷售日；條款批次只改 `terms_url`、`terms_status`、`terms_source`、`terms_checked_at`；名稱＋版本必須唯一（不要把「新 X」配成「X」，不要去掉 (110)/(115) 等年度代碼）；HTTP 200 且檔案為 PDF（%PDF，最好有 %%EOF）；最後公司備查或「依」前面的修訂日必須等於銷售日；較舊第 N 次除非官方明文點名該版，否則不掛現行 PDF；不可把共用頁當條款（合庫 `JV_Info_1_20260427.pdf`、安聯 `open-0414.aspx`、凱基共用 `nta.pdf`、南山陪童合訂樣本等）；TII 與官網不一致只記錄不覆寫；不要把狀態改成「未標示」。提交前 pull，不可整份覆蓋 overlay；兩個 overlay 要 stamp，token 要往上加。
 

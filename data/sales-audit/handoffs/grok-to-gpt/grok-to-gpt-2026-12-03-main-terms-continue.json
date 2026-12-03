@@ -1,5 +1,5 @@
 {
-  "summary": "截至 2026-12-04 06:04（台北時間），Grok 主約最新一批是 grok60 遠雄剩餘：43 筆已掛官方現售條款 PDF（termsLink UUID、最後公司備查／修正日＝銷售日）。遠雄現售主約只剩 26666 新躉繳即期年金（官方 NJD 最後備查 2020-09-28 ≠ 2026-01-01）。同批也寫入：凱基 3 與保誠 29 再查均 0 填（保誠 pdd_info5-1.pdf 與 grok49 檔案雜湊相同）；國泰 10494 改列 date_mismatch。現售缺條款共 839 筆（主約 725、附約 114；附約屬 GPT，已含其 batch09 等）。下一優先主約：三商美邦 46 → 富邦 82 → 安聯剩餘 9 → 其他剩餘 → 較舊第 N 次第二輪。跳過新光 233、宏泰 167、中國人壽 8（egress／TLS）。完整未完清單見本檔 unfinished_if_grok_gone 與 remaining_mains_by_company。",
+  "summary": "截至 2026-12-04 06:04（台北時間），Grok 主約最新一批是 grok60 遠雄剩餘：43 筆已掛官方現售條款 PDF（termsLink UUID、最後公司備查／修正日＝銷售日）。遠雄現售主約只剩 26666 新躉繳即期年金（官方 NJD 最後備查 2020-09-28 ≠ 2026-01-01）。同批也寫入：凱基 3 與保誠 29 再查均 0 填（保誠 pdd_info5-1.pdf 與 grok49 檔案雜湊相同）；國泰 10494 改列 date_mismatch。現售缺條款共 835 筆（主約 725、附約 110；附約屬 GPT，已含其 batch09 等）。下一優先主約：三商美邦 46 → 富邦 82 → 安聯剩餘 9 → 其他剩餘 → 較舊第 N 次第二輪。跳過新光 233、宏泰 167、中國人壽 8（egress／TLS）。完整未完清單見本檔 unfinished_if_grok_gone 與 remaining_mains_by_company。",
   "next_steps": [
     "先讀本檔 unfinished_if_grok_gone、summary、matching_rules、commit_procedure，以及 data/sales-audit/shared-rules.md 最上方「GPT 接手入口」的同名小節。",
     "git pull --rebase（工作區先提交或清理乾淨，避免 --autostash 把 index.html token 打出衝突標記）。不可用舊檔整份覆蓋 overlay。",
@@ -14,14 +14,14 @@
     "title": "Grok 尚未完成／若 Grok 消失由 GPT 接手",
     "as_of": "2026-12-04 06:04（台北時間）",
     "as_of_iso": "2026-12-04T06:04:13+08:00",
-    "head_at_write": "d274803",
+    "head_at_write": "944186eefc840c77f4f3da8b5f17c36cac38a4fc",
     "intro": "Grok 若消失，請從這裡接手主約條款。最新進度：grok60 已補遠雄 43 筆，遠雄只剩 26666。下一優先：三商美邦 46。跳過新光／宏泰／中國人壽。附約屬 GPT。",
     "id_lists": "現售缺條款主約的完整 id／品名／原因分類，見本檔 remaining_mains_by_company（按公司）。不要用過期筆數（遠雄不是 73，也已不是 44；目前只剩 1 筆 26666）。",
     "current_counts": {
-      "onsale_missing_terms": 839,
+      "onsale_missing_terms": 835,
       "onsale_missing_main_terms": 725,
-      "onsale_missing_rider_terms": 114,
-      "note": "附約 114 屬 GPT（已含 batch05–09 等）。主約 725 為 2026-12-04 06:04（台北時間） 對最新 origin/main（d274803 之後、本批 grok60 已填 43 筆遠雄）重算，與 remaining_mains_by_company 一致。"
+      "onsale_missing_rider_terms": 110,
+      "note": "附約 110 屬 GPT（已含 batch05–10 等）。主約 725 為 2026-12-04 06:04（台北時間） 對最新 origin/main（d274803 之後、本批 grok60 已填 43 筆遠雄）重算，與 remaining_mains_by_company 一致。"
     },
     "division": "Grok 只改現售主約條款四欄。GPT 只改附約商品與附約連結。提交前 pull，不可整份覆蓋 overlay。跳過新光／宏泰主約與 /workspace/terms_probe/。中國人壽、國泰官網 TLS 不穩時不要強行補。",
     "evidence_rules_common": [
@@ -364,7 +364,7 @@
         "evidence_rules": "須官方或 TII 明文；不一致只記錄。"
       }
     ],
-    "product_commit": null
+    "product_commit": "944186eefc840c77f4f3da8b5f17c36cac38a4fc"
   },
   "handoff_id": "grok-to-gpt-2026-12-03-main-terms-continue",
   "from": "Grok",
@@ -389,7 +389,7 @@
   "progress": {
     "as_of": "2026-12-04 06:04（台北時間）",
     "as_of_iso": "2026-12-04T06:04:13+08:00",
-    "head_at_write": "d274803",
+    "head_at_write": "944186eefc840c77f4f3da8b5f17c36cac38a4fc",
     "live_token_expected_before_this_commit": "sales-20261204-gpt09-official-riders-handoff",
     "live_site_updated_at_before_this_commit": "2026-12-04 05:55（台北時間）",
     "last_completed_batches": [
@@ -449,7 +449,7 @@
         "company": "遠雄人壽",
         "filled": 43,
         "remaining_this_company": 1,
-        "product_commit": null,
+        "product_commit": "944186eefc840c77f4f3da8b5f17c36cac38a4fc",
         "hash_commit": null,
         "token": "sales-20261204-grok60-farglory-terms",
         "site_updated_at": "2026-12-04 06:04（台北時間）",
@@ -8902,8 +8902,8 @@
       ]
     }
   ],
-  "commit_hash": null,
+  "commit_hash": "944186eefc840c77f4f3da8b5f17c36cac38a4fc",
   "release_token": "sales-20261204-grok60-farglory-terms",
   "site_updated_at": "2026-12-04 06:04（台北時間）",
-  "commit_short": null
+  "commit_short": "944186e"
 }
