@@ -1,10 +1,10 @@
 {
-  "summary": "截至 2026-12-03 21:53（台北時間），Grok 主約最近一批是 grok57 安聯 86 筆（terms_url 為 es.allianz.com.tw FileDownload GUID，不是 open-0414.aspx）。此前 grok54 第一金 76、grok55 安達 93 已上線。現售缺條款共 1018 筆，其中主約 780、附約 238（附約仍屬 GPT）。安聯主約仍缺 9，皆 date_mismatch。下一優先：元大剩餘，再友邦、遠雄、三商、南山、國泰、台灣、凱基、保誠、富邦等。新光 233 + 宏泰 167 為 blocked_site，跳過。若 Grok 停下，請 GPT 從本檔與 shared-rules.md「GPT 接手入口」自行續做主約，不必等使用者轉貼指令。",
+  "summary": "截至 2026-12-03 22:02（台北時間），Grok 主約最近一批是 grok58 元大剩餘 12 筆（條款 URL 為 www.yuantalife.com.tw/api/api/resource/pdf/{code}.pdf；已核對 200／%PDF／%%EOF，文號日等於銷售日）。此前 grok57 安聯 86、grok54 第一金 76、grok55 安達 93 已上線。現售缺條款共 982 筆，其中主約 768、附約 214（附約仍屬 GPT；GPT 剛完成安聯附約 24 筆 batch05）。元大主約仍缺 26（22 older_version、3 not_officially_listed、1 date_mismatch 39114 鑽金）。下一優先：友邦剩餘，再遠雄、三商、南山、國泰、台灣、凱基、保誠、富邦等。新光 233 + 宏泰 167 為 blocked_site，跳過。若 Grok 停下，請 GPT 從本檔與 shared-rules.md「GPT 接手入口」自行續做主約，不必等使用者轉貼指令。",
   "next_steps": [
     "先讀本檔與 data/sales-audit/shared-rules.md 最上方「GPT 接手入口」。",
     "git pull --rebase（工作區先提交或清理乾淨，避免 --autostash 把 index.html token 打出衝突標記）。不可用舊檔整份覆蓋 overlay。",
     "若接手主約：只改現售主約條款四欄。不要改附約商品或附約連結。",
-    "建議順序：元大剩餘 → 友邦剩餘 → 遠雄、三商美邦、南山、國泰、台灣、凱基、保誠、富邦、第一金／安達／安聯剩餘、其他。跳過新光、宏泰；中國人壽 TLS 恢復前不要強行補。安聯剩餘 9 筆須另有文號日相符的官方檔才可填。",
+    "建議順序：友邦剩餘 → 遠雄、三商美邦、南山、國泰、台灣、凱基、保誠、富邦、第一金／安達／安聯／元大剩餘、其他。跳過新光、宏泰；中國人壽 TLS 恢復前不要強行補。元大剩餘 3 筆未列與 1 筆文號日不符須另有相符官方檔才可填；22 筆較舊版本留第二輪。",
     "第二輪才處理 older_version：必須有官方明文點名該版本。",
     "官方網域、名稱+版本唯一、200/%PDF、最近公司備查或依函修訂日等於銷售日。安聯不可把 open-0414.aspx 當 terms_url。",
     "每家單獨提交；stamp 兩個 overlay、token 往上加、測試、push，確認 Pages 且 index.html 無衝突標記。",
@@ -14,8 +14,8 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-03 21:53（台北時間）",
-  "last_updated_iso": "2026-12-03T21:53:40+08:00",
+  "last_updated": "2026-12-03 22:02（台北時間）",
+  "last_updated_iso": "2026-12-03T22:02:00+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": [
@@ -31,11 +31,11 @@
   "pointer_in": "data/sales-audit/shared-rules.md （最上方「GPT 接手入口」）",
   "division_note": "常態分工仍是 GPT 做附約、Grok 做主約。本檔是為防 Grok 中途停下，讓 GPT 能在 repo 裡自己讀到主約剩餘清單與規則並續做。若雙方同時進行：GPT 勿與 Grok 同一批改同一主約條款欄；每次提交前必 pull。",
   "progress": {
-    "as_of": "2026-12-03 21:53（台北時間）",
-    "as_of_iso": "2026-12-03T21:53:40+08:00",
-    "head_at_write": "8f079c615a6d1da70d362e38a4bbd48b56414890",
-    "live_token_expected_before_this_commit": "sales-20261203-grok55-chubb-terms",
-    "live_site_updated_at_before_this_commit": "2026-12-03 21:30（台北時間）",
+    "as_of": "2026-12-03 22:02（台北時間）",
+    "as_of_iso": "2026-12-03T22:02:00+08:00",
+    "head_at_write": "11ac4f8",
+    "live_token_expected_before_this_commit": "sales-20261203-gpt-riders-05-allianz-handoff",
+    "live_site_updated_at_before_this_commit": "2026-12-03 22:00（台北時間）",
     "last_completed_batches": [
       {
         "batch": "grok54",
@@ -63,21 +63,33 @@
         "filled": 86,
         "token": "sales-20261203-grok57-allianz-terms",
         "site_updated_at": "2026-12-03 21:53（台北時間）",
+        "live_verified": true,
+        "product_commit": "636c480c19d562c6f69c1dfbcb947e67ad93f3a3",
+        "hash_commit": "f06a09253159e424f90c4180b412fef5a8d09ecd"
+      },
+      {
+        "batch": "grok58",
+        "company": "元大人壽",
+        "filled": 12,
+        "token": "sales-20261203-grok58-yuanta-leftover-terms",
+        "site_updated_at": "2026-12-03 22:02（台北時間）",
         "live_verified": false,
-        "product_commit": "636c480c19d562c6f69c1dfbcb947e67ad93f3a3"
+        "product_commit": "",
+        "hash_commit": "",
+        "note": "剩餘主約再掃官方契約條款 API。12 筆最新版文號日相符已補；仍缺 26。"
       }
     ],
-    "onsale_missing_terms": 1018,
-    "onsale_missing_main_terms": 780,
-    "onsale_missing_rider_terms": 238,
+    "onsale_missing_terms": 982,
+    "onsale_missing_main_terms": 768,
+    "onsale_missing_rider_terms": 214,
     "reason_totals": {
       "older_version": 109,
-      "not_officially_listed": 165,
+      "not_officially_listed": 152,
+      "date_mismatch": 98,
       "shared_page": 1,
-      "date_mismatch": 97,
       "blocked_site": 408
     },
-    "in_progress": "Grok 剛完成 grok57 安聯 86 筆，下一步元大剩餘。若本檔之後沒有更新的主約批次且工作停住，GPT 可接手。",
+    "in_progress": "Grok 剛完成 grok58 元大剩餘 12 筆，下一步友邦剩餘。若本檔之後沒有更新的主約批次且工作停住，GPT 可接手。",
     "do_not_restore_daily_routine": true,
     "do_not_message_anyone": true,
     "note_after_write": "寫本檔時 origin 已有 GPT 附約 batch02（4501b17／b212ca5，token sales-20261203-gpt-riders-02-handoff，38 筆附約，附約缺條款改為 244）。pull 時 autostash 曾把 index.html 的 release token 衝突標記誤提交，已在後續提交清除，僅保留 grok56 token。",
@@ -88,6 +100,14 @@
       "site_updated_at": "2026-12-03 21:32（台北時間）",
       "filled_riders": 38,
       "handoff": "data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-03-riders-batch02.json"
+    },
+    "gpt_rider_batch05": {
+      "product_commit": "4359165",
+      "hash_commit": "11ac4f8",
+      "token": "sales-20261203-gpt-riders-05-allianz-handoff",
+      "site_updated_at": "2026-12-03 22:00（台北時間）",
+      "filled_riders": 24,
+      "handoff": "data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-03-riders-batch05-allianz.json"
     }
   },
   "reason_category_legend": {
@@ -166,15 +186,17 @@
       "notes": "36497 富貴大贏家變額年金保險第1次部分變更銷售日 2025-01-01，官方現行 PDF 最近備查 2026-07-15，屬 date_mismatch，未掛檔。爬蟲勿用 endswith(\"life.html\") 過濾，否則會誤刪 *whole-life.html、*par-life.html。"
     },
     "元大人壽": {
-      "status": "grok43 已補 82 筆；仍缺 38（22 較舊版本、16 官方未列）。",
+      "status": "grok43 已補 82；grok58 再補剩餘最新版 12。仍缺 26（22 較舊版本、3 官方未列、1 文號日不符）。",
       "sources": [
-        "元大官方商品／條款 API（companyinfoitem 等）",
-        "官方條款／商品專區先前已掃"
+        "https://www.yuantalife.com.tw/api/api/companyinfoitem/42BCCFE8-6B65-4F3B-BE30-A2D3F6AB9D02 契約條款（2026-12-03 重抓，153 PDF）",
+        "https://www.yuantalife.com.tw/api/api/companyinfoitem/95F14F96-EFD5-415C-9D61-FFCCE43A40A0 保險商品之文號及日期 PDF",
+        "條款 PDF /api/api/resource/pdf/{code}.pdf"
       ],
-      "audit": "data/sales-audit/grok-yuanta-terms-2026-12-03.json",
-      "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-yuanta-terms.json",
+      "audit": "data/sales-audit/grok-yuanta-leftover-terms-2026-12-03.json",
+      "prior_audit": "data/sales-audit/grok-yuanta-terms-2026-12-03.json",
+      "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-yuanta-leftover-terms.json",
       "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/yuanta/",
-      "notes": "剩餘需再擴大官方站內搜尋（sitemap、公告、精確商品名+條款 PDF）。較舊版本除非官方明文對應該版，否則不掛現行 PDF。"
+      "notes": "美承富／美家富／金美承富官方條款與文號清單皆未列（不可配元承富或金美富）。鑽金（甲型）第4次 39114 官方最後備查 2022-10-01 ≠ 銷售日 2025-03-26。較舊版本除非官方明文對應該版，否則不掛現行 PDF。"
     },
     "友邦人壽": {
       "status": "先前已補部分；仍缺 32（28 較舊版本、4 官方未列）。部分舊 DOCUMENT／AIA 路徑曾 404，只在有現行唯一官方來源時才替換。",
@@ -314,9 +336,9 @@
     "shared_rules": "data/sales-audit/shared-rules.md",
     "working_evidence_not_in_repo": "/workspace/terms-fill-20261203/（勿提交；勿碰 /workspace/terms_probe/）"
   },
-  "remaining_main_total": 780,
+  "remaining_main_total": 768,
   "remaining_by_company_counts": {
-    "元大人壽": 38,
+    "元大人壽": 26,
     "友邦人壽": 32,
     "南山人壽": 1,
     "國泰人壽": 2,
@@ -339,10 +361,11 @@
   "remaining_mains_by_company": [
     {
       "insurer": "元大人壽",
-      "remaining_main": 38,
+      "remaining_main": 26,
       "reason_counts": {
         "older_version": 22,
-        "not_officially_listed": 16
+        "not_officially_listed": 3,
+        "date_mismatch": 1
       },
       "skipped": false,
       "items": [
@@ -428,11 +451,11 @@
           "name": "元大人壽鑽金利率變動型年金保險（甲型）(第4次部分變更)",
           "sale_date": "2025-03-26",
           "N": 4,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
+          "reason_category": "date_mismatch",
+          "reason": "官方現行條款 PDF（EA，111-8-19 檔名）及「保險商品之文號及日期」最後公司備查日為 2022-10-01（111年10月1日元壽字第1110003064號函備查），早於銷售日 2025-03-26，屬過期官檔，不可掛上。",
           "latest_id": null,
           "latest_name": null,
-          "last_wenhao": null
+          "last_wenhao": "2022-10-01"
         },
         {
           "id": "39125",
@@ -630,138 +653,6 @@
           "reason": "older version, latest = 39167（元大人壽元元豐收變額年金保險(第3次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
           "latest_id": "39167",
           "latest_name": "元大人壽元元豐收變額年金保險(第3次部分變更)",
-          "last_wenhao": null
-        },
-        {
-          "id": "39154",
-          "name": "元大人壽e小額終身壽險(第4次部分變更)",
-          "sale_date": "2026-01-01",
-          "N": 4,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39155",
-          "name": "元大人壽小額終身壽險(第4次部分變更)",
-          "sale_date": "2026-01-01",
-          "N": 4,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39160",
-          "name": "元大人壽大利元滿變額萬能壽險(第9次部分變更)",
-          "sale_date": "2026-03-03",
-          "N": 9,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39163",
-          "name": "元大人壽大利元滿變額年金保險(第10次部分變更)",
-          "sale_date": "2026-03-03",
-          "N": 10,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39164",
-          "name": "元大人壽享利元元變額萬能壽險(第8次部分變更)",
-          "sale_date": "2026-03-03",
-          "N": 8,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39165",
-          "name": "元大人壽全元得益變額年金保險(第8次部分變更)",
-          "sale_date": "2026-03-03",
-          "N": 8,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39166",
-          "name": "元大人壽元元豐收變額萬能壽險(第3次部分變更)",
-          "sale_date": "2026-03-03",
-          "N": 3,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39167",
-          "name": "元大人壽元元豐收變額年金保險(第3次部分變更)",
-          "sale_date": "2026-03-03",
-          "N": 3,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39168",
-          "name": "元大人壽全元得益變額萬能壽險(第7次部分變更)",
-          "sale_date": "2026-03-03",
-          "N": 7,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39169",
-          "name": "元大人壽元元致富變額年金保險(第2次部分變更)",
-          "sale_date": "2026-03-03",
-          "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39171",
-          "name": "元大人壽享利元元變額年金保險(第9次部分變更)",
-          "sale_date": "2026-03-03",
-          "N": 9,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "39173",
-          "name": "元大人壽元元致富變額萬能壽險(第2次部分變更)",
-          "sale_date": "2026-03-03",
-          "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
-          "latest_id": null,
-          "latest_name": null,
           "last_wenhao": null
         }
       ]
@@ -9090,7 +8981,7 @@
     }
   ],
   "commit_hash": "636c480c19d562c6f69c1dfbcb947e67ad93f3a3",
-  "release_token": "sales-20261203-grok57-allianz-terms",
-  "site_updated_at": "2026-12-03 21:53（台北時間）",
+  "release_token": "sales-20261203-grok58-yuanta-leftover-terms",
+  "site_updated_at": "2026-12-03 22:02（台北時間）",
   "commit_short": "636c480"
 }

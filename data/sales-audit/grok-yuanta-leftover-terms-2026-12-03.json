@@ -1,0 +1,444 @@
+{
+  "audit_id": "grok-yuanta-leftover-terms-2026-12-03",
+  "batch": "grok58",
+  "company": "元大人壽",
+  "checked_at": "2026-12-03 22:02（台北時間）",
+  "scope": "現售主約剩餘條款（grok43 之後）。只補最新第 N 次；較舊版本留第二輪。",
+  "sources": [
+    "https://www.yuantalife.com.tw/api/api/companyinfoitem/42BCCFE8-6B65-4F3B-BE30-A2D3F6AB9D02 （契約條款，153 筆 PDF）",
+    "https://www.yuantalife.com.tw/api/api/companyinfoitem/95F14F96-EFD5-415C-9D61-FFCCE43A40A0 （保險商品之文號及日期）",
+    "條款 PDF：https://www.yuantalife.com.tw/api/api/resource/pdf/{code}.pdf ，已核對 HTTP 200、%PDF、%%EOF"
+  ],
+  "filled_count": 12,
+  "remaining_mains": 26,
+  "reason_counts": {
+    "older_version": 22,
+    "not_officially_listed": 3,
+    "date_mismatch": 1
+  },
+  "fields_changed": [
+    "terms_url",
+    "terms_status",
+    "terms_source",
+    "terms_checked_at"
+  ],
+  "terms_status": "已核實條款",
+  "terms_source": "官網",
+  "terms_checked_at": "2026-12-03",
+  "url_pattern": "https://www.yuantalife.com.tw/api/api/resource/pdf/{code}.pdf",
+  "matching_note": "唯一商品名對上官方現行條款 PDF，且最後公司備查或依函／令修正日等於銷售日；皆為同底名最新現售第 N 次。較舊現售版本未掛此現行 PDF。",
+  "filled": [
+    {
+      "id": "39154",
+      "name": "元大人壽e小額終身壽險(第4次部分變更)",
+      "sale_date": "2026-01-01",
+      "official_name": "元大人壽e小額終身壽險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/EL020001.pdf",
+      "last_wenhao": "2026-01-01",
+      "official_code": "EL020001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39155",
+      "name": "元大人壽小額終身壽險(第4次部分變更)",
+      "sale_date": "2026-01-01",
+      "official_name": "元大人壽小額終身壽險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/LE030001.pdf",
+      "last_wenhao": "2026-01-01",
+      "official_code": "LE030001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39160",
+      "name": "元大人壽大利元滿變額萬能壽險(第9次部分變更)",
+      "sale_date": "2026-03-03",
+      "official_name": "元大人壽大利元滿變額萬能壽險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/W1040001.pdf",
+      "last_wenhao": "2026-03-03",
+      "official_code": "W1040001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39163",
+      "name": "元大人壽大利元滿變額年金保險(第10次部分變更)",
+      "sale_date": "2026-03-03",
+      "official_name": "元大人壽大利元滿變額年金保險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/W2050001.pdf",
+      "last_wenhao": "2026-03-03",
+      "official_code": "W2050001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39164",
+      "name": "元大人壽享利元元變額萬能壽險(第8次部分變更)",
+      "sale_date": "2026-03-03",
+      "official_name": "元大人壽享利元元變額萬能壽險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/W3040001.pdf",
+      "last_wenhao": "2026-03-03",
+      "official_code": "W3040001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39165",
+      "name": "元大人壽全元得益變額年金保險(第8次部分變更)",
+      "sale_date": "2026-03-03",
+      "official_name": "元大人壽全元得益變額年金保險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/V6040001.pdf",
+      "last_wenhao": "2026-03-03",
+      "official_code": "V6040001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39166",
+      "name": "元大人壽元元豐收變額萬能壽險(第3次部分變更)",
+      "sale_date": "2026-03-03",
+      "official_name": "元大人壽元元豐收變額萬能壽險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/U2040001.pdf",
+      "last_wenhao": "2026-03-03",
+      "official_code": "U2040001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39167",
+      "name": "元大人壽元元豐收變額年金保險(第3次部分變更)",
+      "sale_date": "2026-03-03",
+      "official_name": "元大人壽元元豐收變額年金保險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/U3040001.pdf",
+      "last_wenhao": "2026-03-03",
+      "official_code": "U3040001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39168",
+      "name": "元大人壽全元得益變額萬能壽險(第7次部分變更)",
+      "sale_date": "2026-03-03",
+      "official_name": "元大人壽全元得益變額萬能壽險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/V5030001.pdf",
+      "last_wenhao": "2026-03-03",
+      "official_code": "V5030001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39169",
+      "name": "元大人壽元元致富變額年金保險(第2次部分變更)",
+      "sale_date": "2026-03-03",
+      "official_name": "元大人壽元元致富變額年金保險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/U6030001.pdf",
+      "last_wenhao": "2026-03-03",
+      "official_code": "U6030001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39171",
+      "name": "元大人壽享利元元變額年金保險(第9次部分變更)",
+      "sale_date": "2026-03-03",
+      "official_name": "元大人壽享利元元變額年金保險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/W4050001.pdf",
+      "last_wenhao": "2026-03-03",
+      "official_code": "W4050001",
+      "js": "appended",
+      "json": "appended"
+    },
+    {
+      "id": "39173",
+      "name": "元大人壽元元致富變額萬能壽險(第2次部分變更)",
+      "sale_date": "2026-03-03",
+      "official_name": "元大人壽元元致富變額萬能壽險",
+      "terms_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/U5030001.pdf",
+      "last_wenhao": "2026-03-03",
+      "official_code": "U5030001",
+      "js": "appended",
+      "json": "appended"
+    }
+  ],
+  "skipped_latest": [
+    {
+      "id": "39114",
+      "name": "元大人壽鑽金利率變動型年金保險（甲型）(第4次部分變更)",
+      "sale_date": "2025-03-26",
+      "reason_category": "date_mismatch",
+      "official_last_wenhao": "2022-10-01",
+      "official_url": "https://www.yuantalife.com.tw/api/api/resource/pdf/111-8-19      EA元大人壽鑽金利率變動型年金保險（甲型）7.5tp 2頁.pdf",
+      "reason": "官方現行 EA 條款 PDF 與文號及日期清單最後公司備查日為 2022-10-01（111年10月1日元壽字第1110003064號函備查），早於銷售日 2025-03-26，不過期官檔不可掛上。"
+    },
+    {
+      "id": "38943",
+      "name": "元大人壽美承富美元利率變動型終身壽險(第1次部分變更)",
+      "sale_date": "2023-01-01",
+      "reason_category": "not_officially_listed",
+      "reason": "官方契約條款 API 與保險商品之文號及日期 PDF 均無「美承富」。接近名稱「元承富／金美富／金美寶／金美利」不可配對。"
+    },
+    {
+      "id": "38947",
+      "name": "元大人壽美家富美元利率變動型終身壽險(第2次部分變更)",
+      "sale_date": "2023-01-01",
+      "reason_category": "not_officially_listed",
+      "reason": "官方契約條款 API 與文號及日期 PDF 均無「美家富」。不可與其他「美／家／富」商品配對。"
+    },
+    {
+      "id": "38975",
+      "name": "元大人壽金美承富美元利率變動型終身壽險(第1次部分變更)",
+      "sale_date": "2023-03-01",
+      "reason_category": "not_officially_listed",
+      "reason": "官方契約條款 API 與文號及日期 PDF 均無「金美承富」。不可配成「金美富」或「元承富」。"
+    }
+  ],
+  "older_versions": [
+    {
+      "id": "38891",
+      "name": "元大人壽鑽金利率變動型年金保險（甲型）(第3次部分變更)",
+      "sale_date": "2022-10-01",
+      "N": 3,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39114（元大人壽鑽金利率變動型年金保險（甲型）(第4次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39114",
+      "latest_name": "元大人壽鑽金利率變動型年金保險（甲型）(第4次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "38903",
+      "name": "元大人壽金美承富美元利率變動型終身壽險",
+      "sale_date": "2022-12-12",
+      "N": 0,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 38975（元大人壽金美承富美元利率變動型終身壽險(第1次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "38975",
+      "latest_name": "元大人壽金美承富美元利率變動型終身壽險(第1次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39080",
+      "name": "元大人壽小額終身壽險(第3次部分變更)",
+      "sale_date": "2025-01-01",
+      "N": 3,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39155（元大人壽小額終身壽險(第4次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39155",
+      "latest_name": "元大人壽小額終身壽險(第4次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39096",
+      "name": "元大人壽e小額終身壽險(第3次部分變更)",
+      "sale_date": "2025-01-01",
+      "N": 3,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39154（元大人壽e小額終身壽險(第4次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39154",
+      "latest_name": "元大人壽e小額終身壽險(第4次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39125",
+      "name": "元大人壽大利元滿變額年金保險(第8次部分變更)",
+      "sale_date": "2025-06-30",
+      "N": 8,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39163（元大人壽大利元滿變額年金保險(第10次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39163",
+      "latest_name": "元大人壽大利元滿變額年金保險(第10次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39126",
+      "name": "元大人壽大利元滿變額萬能壽險(第7次部分變更)",
+      "sale_date": "2025-06-30",
+      "N": 7,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39160（元大人壽大利元滿變額萬能壽險(第9次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39160",
+      "latest_name": "元大人壽大利元滿變額萬能壽險(第9次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39127",
+      "name": "元大人壽享利元元變額年金保險(第7次部分變更)",
+      "sale_date": "2025-06-30",
+      "N": 7,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39171（元大人壽享利元元變額年金保險(第9次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39171",
+      "latest_name": "元大人壽享利元元變額年金保險(第9次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39128",
+      "name": "元大人壽元元豐收變額萬能壽險(第1次部分變更)",
+      "sale_date": "2025-06-30",
+      "N": 1,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39166（元大人壽元元豐收變額萬能壽險(第3次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39166",
+      "latest_name": "元大人壽元元豐收變額萬能壽險(第3次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39129",
+      "name": "元大人壽元元豐收變額年金保險(第1次部分變更)",
+      "sale_date": "2025-06-30",
+      "N": 1,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39167（元大人壽元元豐收變額年金保險(第3次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39167",
+      "latest_name": "元大人壽元元豐收變額年金保險(第3次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39130",
+      "name": "元大人壽享利元元變額萬能壽險(第6次部分變更)",
+      "sale_date": "2025-06-30",
+      "N": 6,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39164（元大人壽享利元元變額萬能壽險(第8次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39164",
+      "latest_name": "元大人壽享利元元變額萬能壽險(第8次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39131",
+      "name": "元大人壽元元致富變額年金保險",
+      "sale_date": "2025-06-30",
+      "N": 0,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39169（元大人壽元元致富變額年金保險(第2次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39169",
+      "latest_name": "元大人壽元元致富變額年金保險(第2次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39132",
+      "name": "元大人壽元元致富變額萬能壽險",
+      "sale_date": "2025-06-30",
+      "N": 0,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39173（元大人壽元元致富變額萬能壽險(第2次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39173",
+      "latest_name": "元大人壽元元致富變額萬能壽險(第2次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39133",
+      "name": "元大人壽全元得益變額年金保險(第7次部分變更)",
+      "sale_date": "2025-06-30",
+      "N": 7,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39165（元大人壽全元得益變額年金保險(第8次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39165",
+      "latest_name": "元大人壽全元得益變額年金保險(第8次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39134",
+      "name": "元大人壽全元得益變額萬能壽險(第6次部分變更)",
+      "sale_date": "2025-06-30",
+      "N": 6,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39168（元大人壽全元得益變額萬能壽險(第7次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39168",
+      "latest_name": "元大人壽全元得益變額萬能壽險(第7次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39139",
+      "name": "元大人壽大利元滿變額年金保險(第9次部分變更)",
+      "sale_date": "2025-09-19",
+      "N": 9,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39163（元大人壽大利元滿變額年金保險(第10次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39163",
+      "latest_name": "元大人壽大利元滿變額年金保險(第10次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39140",
+      "name": "元大人壽元元致富變額萬能壽險(第1次部分變更)",
+      "sale_date": "2025-09-19",
+      "N": 1,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39173（元大人壽元元致富變額萬能壽險(第2次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39173",
+      "latest_name": "元大人壽元元致富變額萬能壽險(第2次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39142",
+      "name": "元大人壽享利元元變額萬能壽險(第7次部分變更)",
+      "sale_date": "2025-09-19",
+      "N": 7,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39164（元大人壽享利元元變額萬能壽險(第8次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39164",
+      "latest_name": "元大人壽享利元元變額萬能壽險(第8次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39144",
+      "name": "元大人壽元元豐收變額萬能壽險(第2次部分變更)",
+      "sale_date": "2025-09-19",
+      "N": 2,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39166（元大人壽元元豐收變額萬能壽險(第3次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39166",
+      "latest_name": "元大人壽元元豐收變額萬能壽險(第3次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39145",
+      "name": "元大人壽享利元元變額年金保險(第8次部分變更)",
+      "sale_date": "2025-09-19",
+      "N": 8,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39171（元大人壽享利元元變額年金保險(第9次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39171",
+      "latest_name": "元大人壽享利元元變額年金保險(第9次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39146",
+      "name": "元大人壽大利元滿變額萬能壽險(第8次部分變更)",
+      "sale_date": "2025-09-19",
+      "N": 8,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39160（元大人壽大利元滿變額萬能壽險(第9次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39160",
+      "latest_name": "元大人壽大利元滿變額萬能壽險(第9次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39147",
+      "name": "元大人壽元元致富變額年金保險(第1次部分變更)",
+      "sale_date": "2025-09-19",
+      "N": 1,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39169（元大人壽元元致富變額年金保險(第2次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39169",
+      "latest_name": "元大人壽元元致富變額年金保險(第2次部分變更)",
+      "last_wenhao": null
+    },
+    {
+      "id": "39148",
+      "name": "元大人壽元元豐收變額年金保險(第2次部分變更)",
+      "sale_date": "2025-09-19",
+      "N": 2,
+      "reason_category": "older_version",
+      "reason": "older version, latest = 39167（元大人壽元元豐收變額年金保險(第3次部分變更)）。較舊版本仍標現售，除非官方明文對應該版，否則不掛現行 PDF。",
+      "latest_id": "39167",
+      "latest_name": "元大人壽元元豐收變額年金保險(第3次部分變更)",
+      "last_wenhao": null
+    }
+  ],
+  "commit_hash": "",
+  "release_token": "sales-20261203-grok58-yuanta-leftover-terms",
+  "site_updated_at": "2026-12-03 22:02（台北時間）",
+  "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/yuanta/"
+}
