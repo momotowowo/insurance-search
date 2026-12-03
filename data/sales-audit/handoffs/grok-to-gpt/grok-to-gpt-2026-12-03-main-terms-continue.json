@@ -1,21 +1,376 @@
 {
-  "summary": "截至 2026-12-03 22:02（台北時間），Grok 主約最近一批是 grok58 元大剩餘 12 筆（條款 URL 為 www.yuantalife.com.tw/api/api/resource/pdf/{code}.pdf；已核對 200／%PDF／%%EOF，文號日等於銷售日）。此前 grok57 安聯 86、grok54 第一金 76、grok55 安達 93 已上線。現售缺條款共 982 筆，其中主約 768、附約 214（附約仍屬 GPT；GPT 剛完成安聯附約 24 筆 batch05）。元大主約仍缺 26（22 older_version、3 not_officially_listed、1 date_mismatch 39114 鑽金）。下一優先：友邦剩餘，再遠雄、三商、南山、國泰、台灣、凱基、保誠、富邦等。新光 233 + 宏泰 167 為 blocked_site，跳過。若 Grok 停下，請 GPT 從本檔與 shared-rules.md「GPT 接手入口」自行續做主約，不必等使用者轉貼指令。",
+  "summary": "截至 2026-12-04 00:24（台北時間），Grok 主約最近一批仍是 grok58 元大剩餘 12 筆已上線。本提交（grok59）不改商品條款，只把「尚未完成／若 Grok 消失由 GPT 接手」完整待辦寫進本檔與 shared-rules.md「GPT 接手入口」。現售缺條款共 913 筆（主約 768、附約 145；附約屬 GPT，已含其 batch05–08 等）。下一優先主約：國泰 2 → 台灣其餘 → 凱基 3 → 保誠 29 → 遠雄 44（不是舊數 73）→ 三商美邦 46 → 富邦 82 → 安聯剩餘 9（原 95 筆已補 86）→ 其他剩餘 → 較舊第 N 次第二輪。跳過新光 233、宏泰 167、中國人壽 8（egress／TLS）。完整未完清單見本檔 unfinished_if_grok_gone 與 remaining_mains_by_company。若 Grok 停下，請 GPT 從本檔與 shared-rules.md「GPT 接手入口」自行續做，不必等使用者轉貼指令。",
   "next_steps": [
-    "先讀本檔與 data/sales-audit/shared-rules.md 最上方「GPT 接手入口」。",
+    "先讀本檔 unfinished_if_grok_gone、summary、matching_rules、commit_procedure，以及 data/sales-audit/shared-rules.md 最上方「GPT 接手入口」的同名小節。",
     "git pull --rebase（工作區先提交或清理乾淨，避免 --autostash 把 index.html token 打出衝突標記）。不可用舊檔整份覆蓋 overlay。",
     "若接手主約：只改現售主約條款四欄。不要改附約商品或附約連結。",
-    "建議順序：友邦剩餘 → 遠雄、三商美邦、南山、國泰、台灣、凱基、保誠、富邦、第一金／安達／安聯／元大剩餘、其他。跳過新光、宏泰；中國人壽 TLS 恢復前不要強行補。元大剩餘 3 筆未列與 1 筆文號日不符須另有相符官方檔才可填；22 筆較舊版本留第二輪。",
+    "建議順序：國泰 2 → 台灣其餘 → 凱基 → 保誠 29 → 遠雄 44 → 三商美邦 46 → 富邦 82 → 安聯剩餘 9 → 第一金／安達／元大／友邦／南山／合庫／巴黎／全球剩餘。跳過新光、宏泰；中國人壽與國泰若 TLS 失敗不要強行補。",
     "第二輪才處理 older_version：必須有官方明文點名該版本。",
-    "官方網域、名稱+版本唯一、200/%PDF、最近公司備查或依函修訂日等於銷售日。安聯不可把 open-0414.aspx 當 terms_url。",
+    "銷售日、狀態衝突、臺銀 JF、每日查核等見 unfinished_if_grok_gone，不要猜填；每日例行任務仍暫停。",
     "每家單獨提交；stamp 兩個 overlay、token 往上加、測試、push，確認 Pages 且 index.html 無衝突標記。",
-    "每一批之後更新本檔（同一路徑）與 shared-rules.md 接手入口的時間與進度，再提交。"
+    "每一批之後更新本檔（同一路徑，含 unfinished_if_grok_gone）與 shared-rules.md 接手入口，再提交。"
   ],
+  "unfinished_if_grok_gone": {
+    "title": "Grok 尚未完成／若 Grok 消失由 GPT 接手",
+    "as_of": "2026-12-04 00:24（台北時間）",
+    "as_of_iso": "2026-12-04T00:24:52+08:00",
+    "head_at_write": "91be3063c35424b1fb8af7be0a9d7f22dca3a2ac",
+    "intro": "使用者 t300u：要把還沒做完的寫在 GPT 接收入口，以免 Grok 隨時停下。若本檔之後沒有更新的主約批次且 Grok 已停，請 GPT 從本節與 remaining_mains_by_company 自行續做，不必等使用者轉貼指令。主約條款四欄以外的待辦（銷售日、狀態衝突、每日查核）同樣列在這裡，不要猜填。",
+    "id_lists": "現售缺條款主約的完整 id／品名／原因分類，見本檔 remaining_mains_by_company（按公司）。不要用過期筆數（例如遠雄不是 73，目前是 44）。",
+    "current_counts": {
+      "onsale_missing_terms": 913,
+      "onsale_missing_main_terms": 768,
+      "onsale_missing_rider_terms": 145,
+      "note": "附約 145 屬 GPT（已含 batch05–08 等）。主約 768 為 2026-12-04 00:22 對最新 origin/main（91be306 之後）重算，與 remaining_mains_by_company 一致。"
+    },
+    "division": "Grok 只改現售主約條款四欄。GPT 只改附約商品與附約連結。提交前 pull，不可整份覆蓋 overlay。跳過新光／宏泰主約與 /workspace/terms_probe/。中國人壽、國泰官網 TLS 不穩時不要強行補。",
+    "evidence_rules_common": [
+      "只採用官方網域證據，不得編造。備查日／核准日／文號日／公告日不是銷售日。",
+      "條款批次只改 terms_url、terms_status=已核實條款、terms_source=官網、terms_checked_at。不改 status、銷售日。",
+      "名稱＋版本必須唯一對上；不要把「新 X」配成「X」；不要去掉年度代碼如 (110)/(115)。",
+      "HTTP 200 且檔案為 %PDF（最好有 %%EOF），不要只用 200。",
+      "最後公司備查或「日期＋依函／令修正」之日必須等於銷售日。官方檔日早於銷售＝過期檔；晚於銷售＝較新檔不可掛到較舊部分變更。",
+      "第 N 次：先找同底名最新現售（最高 N；無後綴＝0）。只有最新版可掛現行官方 PDF（名＋文號／銷售日一致且無更新現售）。較舊版須官方明文點名該版才可掛。",
+      "不可把共用頁當條款：合庫 JV_Info_1_20260427.pdf、安聯 open-0414.aspx、凱基把兩商品掛同一 nta.pdf、南山陪童＋新安心合訂樣本等。",
+      "TII 與官網不一致時不覆寫，只記錄衝突。不要把狀態改成「未標示」。"
+    ],
+    "tasks": [
+      {
+        "id": "main-terms-priority",
+        "title": "現售主約缺條款（優先續做）",
+        "status": "進行中；grok58 元大剩餘 12 筆已上線。下一優先：國泰 → 台灣其餘 → 凱基 → 保誠 → 遠雄 → 三商美邦 → 富邦 → 安聯剩餘 → 其他剩餘 → 較舊第 N 次第二輪。",
+        "counts": "主約仍缺 768。完整 id 清單：本檔 remaining_mains_by_company。",
+        "next_step": "按建議順序對最新現售版做官方站擴大搜尋；每家單獨提交並更新本檔與 shared-rules 接手入口。",
+        "evidence_rules": "見 evidence_rules_common。"
+      },
+      {
+        "id": "cathay-2",
+        "title": "國泰人壽主約條款 2 筆",
+        "status": "尚未補。先前官方 info-insurance 未唯一對上；IN享愛商品頁存在，但 cathaylife TLS 在本環境曾 unexpected eof，條款 PDF 尚未取回。",
+        "ids": [
+          {
+            "id": "10268",
+            "name": "國泰人壽鍾心滿福重大傷病定期保險(外溢型)(實物給付型保險商品)",
+            "sale_date": "2023-08-31",
+            "reason": "not_officially_listed"
+          },
+          {
+            "id": "10494",
+            "name": "國泰人壽IN享愛定期壽險（外溢型）(第2次部分變更)",
+            "sale_date": "2025-01-01",
+            "reason": "not_officially_listed"
+          }
+        ],
+        "next_step": "用 --tlsv1.2 或可連線方式重抓 https://www.cathaylife.com.tw/official/laws-policies/public-info/info-insurance 與商品頁 https://www.cathaylife.com.tw/official/products/life-caring/dx4 的保單條款（不是內容摘要 DX4.pdf）。唯一對上且文號日＝銷售日才可填。",
+        "evidence_rules": "官方 cathaylife 網域；不要把內容摘要當條款。"
+      },
+      {
+        "id": "taiwanlife-4",
+        "title": "台灣人壽主約條款 4 筆",
+        "status": "尚未補。05767 已另找到 (110) 官方檔但文號日不符；(115) 不可配 (110)。05958 名稱是「附加特約條款」，可能實為附約，先核對 category 再決定是否屬 GPT。",
+        "ids": [
+          {
+            "id": "05767",
+            "name": "台灣人壽新e點愛小額終身壽險(110)(第7次部分變更)",
+            "sale_date": "2023-03-17",
+            "reason": "date_mismatch（已找到官方 (110) PDF，最後依函修正 2025-01-01 ≠ 銷售 2023-03-17；不可配 File/3759 的 (115)）"
+          },
+          {
+            "id": "05958",
+            "name": "台灣人壽住院醫療保險附加特約條款(第10次部分變更)",
+            "sale_date": "2024-10-01",
+            "reason": "not_officially_listed；先確認是否應改由 GPT 當附約處理"
+          },
+          {
+            "id": "06026",
+            "name": "台灣人壽績優GOOD變額年金保險(第2次部分變更)",
+            "sale_date": "2024-12-13",
+            "reason": "not_officially_listed"
+          },
+          {
+            "id": "06027",
+            "name": "台灣人壽好薪G變額年金保險(第2次部分變更)",
+            "sale_date": "2024-12-13",
+            "reason": "not_officially_listed"
+          }
+        ],
+        "tried": "www.taiwanlife.com portal-api/File/3759 為 (115)，文號 2026-01-01。ezbao.taiwanlife.com ST_00334 合倂檔為 (110)，文號最後 2025-01-01。",
+        "next_step": "其餘 06026／06027 擴大官方條款／投資型專區搜尋；05767 僅在出現文號日＝2023-03-17 的 (110) 檔時才可填。",
+        "evidence_rules": "不可去掉 (110)/(115)。文號日必須等於銷售日。"
+      },
+      {
+        "id": "kgi-3",
+        "title": "凱基人壽主約條款 3 筆",
+        "status": "尚未補。",
+        "ids": [
+          {
+            "id": "12686",
+            "name": "凱基人壽年年開鑫利率變動型終身保險－定期給付型(第1次部分變更)",
+            "sale_date": "2024-01-01",
+            "reason": "not_officially_listed"
+          },
+          {
+            "id": "12692",
+            "name": "凱基人壽兒童旅行傷害醫療保險(第1次部分變更)",
+            "sale_date": "2024-01-01",
+            "reason": "shared_page：官方 HTML 與「新旅行平安保險」共用 nta.pdf，但 PDF 標題只有新旅行平安保險；00330 已用該 URL，條款批次不要「修正」它"
+          },
+          {
+            "id": "12749",
+            "name": "凱基人壽旺旺來利率變動型終身壽險－定期給付型(第1次部分變更)",
+            "reason": "not_officially_listed"
+          }
+        ],
+        "tried": "kgilife 202412-insurance-products-clause（約 346 PDF）。證據：/workspace/terms-fill-20261203/kgi/（不在 repo）。",
+        "next_step": "擴大官方站搜 12686、12749 精確商品名＋條款 PDF。12692 除非出現只對應該商品的獨立官方 PDF，否則不填。",
+        "evidence_rules": "共用 PDF 不可掛到標題未涵蓋的商品。"
+      },
+      {
+        "id": "pca-29",
+        "title": "保誠人壽主約條款 29 筆",
+        "status": "尚未補最新未列／未唯一對上者。grok49 已補 2 筆（07705 等）。",
+        "counts": "29，皆 not_officially_listed。完整 id：remaining_mains_by_company「保誠人壽」。",
+        "tried": "pcalife AEM provision PDF 與目錄 pdd_info5-1.pdf。目錄品名會換行，需用垂直位置配對連結。不要把「新 X」配「X」，也不要把超美利(115) 配成超美利29(115)、福安滿利配福康滿利。",
+        "next_step": "重抓現行官方條款目錄與商品頁，對 29 筆最新現售做唯一名稱＋文號日比對。",
+        "evidence_rules": "官方 pcalife 網域；文號日＝銷售日；避免近似品名誤配。",
+        "audit": "data/sales-audit/grok-pca-terms-2026-12-03.json"
+      },
+      {
+        "id": "farglory-44",
+        "title": "遠雄人壽主約條款 44 筆（不是舊數 73）",
+        "status": "grok45 已補 7 筆。目前仍缺 44，續做清單列為 not_officially_listed（先前多為無法唯一對上／MULTI）。",
+        "counts": "44。完整 id：remaining_mains_by_company「遠雄人壽」。",
+        "tried": "fglife refreshGoodsTermsDetail。證據：/workspace/terms-fill-20261203/farglory/。",
+        "next_step": "再從官方商品／條款查詢介面以精確商品名＋版本搜尋；只有唯一命中且文號日＝銷售日才可填。",
+        "evidence_rules": "不要把一筆官方檔同時掛到多個商品。遠雄條款常需官網送出查詢後下載。",
+        "audit": "data/sales-audit/grok-farglory-terms-2026-12-03.json"
+      },
+      {
+        "id": "mercuries-46",
+        "title": "三商美邦人壽（玉山人壽）主約條款 46 筆",
+        "status": "grok46 無後綴 4 筆、grok53 最新第 N 次 7 筆已補。仍缺 46：10 較舊版本、36 文號日不符或官網現行清單／blob 不穩。",
+        "counts": "46。完整 id：remaining_mains_by_company「三商美邦人壽」。",
+        "tried": "esunlife Satellite blobs ＋ winj。blobs 無 session cookie 與商品頁 Referer 時會 302 到錯誤頁；部分舊 blob id 已失效。winj 常 404。允許公司前綴字形：三商美邦人壽↔玉山人壽。",
+        "next_step": "從現行商品頁重新取「條款下載」URL（不要沿用會 302 的舊 blob）；文號日須等於銷售日。較舊 10 筆留第二輪。",
+        "evidence_rules": "不要掛只會 302 的 URL。字形互換可配，名稱仍須唯一。",
+        "audit": "data/sales-audit/grok-mercuries-latest-terms-2026-12-03.json"
+      },
+      {
+        "id": "fubon-82",
+        "title": "富邦人壽主約條款 82 筆",
+        "status": "第一輪 0 筆唯一可填。仍缺 82：57 官方未列、25 較舊版本。",
+        "counts": "82。完整 id：remaining_mains_by_company「富邦人壽」。",
+        "tried": "官方條款清單（曾 401 或 0 筆唯一底名命中）。",
+        "next_step": "改從各商品頁／資訊公開／條款專區擴大搜尋 57 筆最新未列者。25 筆較舊留第二輪。",
+        "evidence_rules": "官方 fubon.com 網域；唯一名稱＋文號日＝銷售日。"
+      },
+      {
+        "id": "allianz-95",
+        "title": "安聯人壽主約條款：原 95 筆缺口的狀態",
+        "status": "grok57 已補 86 筆最新版（terms_url 為 https://es.allianz.com.tw/partner/FileDownload/FileDownload.aspx?GUID={guid}，cookieless 200／PDF。同一文件可能有多個 GUID、SHA-256 相同）。不可把 open-0414.aspx 當 terms_url。仍缺 9 筆，皆 date_mismatch；原 95 筆中 0 筆 official nohit（含萬世福「第19部分變更」缺「次」的字形已修正）、0 筆較舊版。",
+        "ids_remaining_9": [
+          {
+            "id": "30209",
+            "name": "樂齡長青癌症定期健康保險(第1次)",
+            "sale": "2024-02-07",
+            "official_last": "2023-09-28"
+          },
+          {
+            "id": "30401",
+            "name": "珍愛馨癌症定期健康保險(第1次)",
+            "sale": "2026-04-23",
+            "official_last": "2025-10-31"
+          },
+          {
+            "id": "30399",
+            "name": "美利久久外幣利率變動型終身壽險(定額給付型)(第1次)",
+            "sale": "2026-03-01",
+            "official_last": "2024-12-02"
+          },
+          {
+            "id": "30397",
+            "name": "10來旺外幣變額萬能壽險(112)(第8次)",
+            "sale": "2026-01-01",
+            "official_last": "2025-01-01"
+          },
+          {
+            "id": "30406",
+            "name": "璀璨人生外幣變額萬能壽險(112)(第6次)",
+            "sale": "2026-08-03",
+            "official_last": "2024-01-01"
+          },
+          {
+            "id": "30327",
+            "name": "新豐沛人生外幣變額年金保險(112)(第6次)",
+            "sale": "2025-01-01",
+            "official_last": "2026-10-30（晚於銷售，不可掛）"
+          },
+          {
+            "id": "30358",
+            "name": "新豐沛人生外幣變額萬能壽險(112)(第5次)",
+            "sale": "2025-01-01",
+            "official_last": "2026-10-30"
+          },
+          {
+            "id": "30331",
+            "name": "新豐沛人生變額年金保險(112)(第5次)",
+            "sale": "2025-01-01",
+            "official_last": "2026-10-30"
+          },
+          {
+            "id": "30308",
+            "name": "新豐沛人生變額萬能壽險(112)(第4次)",
+            "sale": "2025-01-01",
+            "official_last": "2026-10-30"
+          }
+        ],
+        "tried": "open-0414.aspx 只當索引，postback 取 FileDownload GUID。解析須含安總字與安總商字；依函修訂取「依」前面的日期。www.allianz.com.tw 對 curl 常 Cloudflare 403。證據：/workspace/terms-fill-20261203/allianz/。",
+        "next_step": "這 9 筆只有再出現文號日剛好等於各筆銷售日的官方檔才可填。不要重寫已掛 GUID 的 86 筆，也不要用 open-0414.aspx。",
+        "evidence_rules": "禁止共用條款頁。文號日必須相等。",
+        "audit": "data/sales-audit/grok-allianz-terms-2026-12-03.json",
+        "product_commit": "636c480c19d562c6f69c1dfbcb947e67ad93f3a3",
+        "token": "sales-20261203-grok57-allianz-terms"
+      },
+      {
+        "id": "aia-yuanta-nanshan-leftovers",
+        "title": "友邦／元大／南山剩餘主約條款",
+        "status": "友邦 32、元大 26、南山 1，最新版再搜後尚無新的可唯一掛檔。",
+        "友邦": {
+          "remaining": 32,
+          "latest_leftovers": "37551 享福人生、37566 雙享保、37578 鑫滿扶保：條款頁、model.json、資訊公開 2026.12.01 文號 PDF 均未列（不可配華利雙享、樂扶照護、金美富等近似名）。37581 5599還本終身保險(第2次) 銷售 2024-07-01：官方 PDF https://www.aia.com.tw/content/dam/tw-wise/zh-tw/help-and-support/important-info/docs/20241227/L-332(NRI).pdf 檔名／搜尋標「傳世金屋」，但 PDF 標題是「友邦人壽 5599 還本終身保險」，最後文號 2025-01-01，晚於銷售，屬 date_mismatch，不可掛。另 28 筆較舊版留第二輪。",
+          "evidence": "/workspace/terms-fill-20261203/aia/"
+        },
+        "元大": {
+          "remaining": 26,
+          "latest_leftovers": "38943 美承富、38947 美家富、38975 金美承富：官方條款與文號清單未列，不可配元承富／金美富。39114 鑽金（甲型）第4次 銷售 2025-03-26，官方 EA 最後備查 2022-10-01。另 22 筆較舊版留第二輪。",
+          "commits": "grok43 補 82；grok58 再補 12（2b877296ab9253de520e495160f71d36496e5e51，token sales-20261203-grok58-yuanta-leftover-terms）"
+        },
+        "南山": {
+          "remaining": 1,
+          "id": "14694",
+          "name": "南山人壽陪童旅行傷害醫療保險",
+          "sale_date": "2022-03-05",
+          "tried": "官方 File/8373、2910 是「陪童旅行＋新安心旅行附加條款」合訂樣本（文號雖為 2022-03-05，但非唯一商品檔）；File/3827 是兩者費率表。不可掛。Angular public-info-product 無瀏覽器較難。",
+          "next_step": "找到只含陪童旅行、且文號日＝2022-03-05 的獨立官方條款才可填。"
+        },
+        "next_step": "這三家最新版僅在出現新的唯一官方檔且文號日相符時再填；較舊版一律留第二輪。",
+        "evidence_rules": "合訂／共用／檔名與標題不符時更要核對 PDF 標題；文號日必須相等。"
+      },
+      {
+        "id": "other-mains",
+        "title": "其他公司剩餘主約條款",
+        "status": "第一金 41（grok54 已補 76；audit data/sales-audit/grok-firstlife-terms-2026-12-03.json）、安達 31（grok55 已補 93；含 36497 官方備查晚於銷售）、合庫 4、巴黎 3（皆較舊版）、全球 3。id 見 remaining_mains_by_company。",
+        "next_step": "優先清單走完後再處理。合庫絕對不要用 JV_Info_1_20260427.pdf。巴黎較舊版留第二輪。"
+      },
+      {
+        "id": "older-version-second-pass",
+        "title": "較舊第 N 次第二輪",
+        "status": "尚未開始。目前主約較舊版本約 109 筆（見 progress.reason_totals.older_version 與各公司 items）。",
+        "next_step": "只在官方審閱期／歷史條款／文號頁明文點名該第 N 次或該銷售日時才可掛檔。否則維持 older version, latest = X。",
+        "evidence_rules": "禁止把現行最新 PDF 掛到較舊現售部分變更。"
+      },
+      {
+        "id": "blocked-sites",
+        "title": "官網目前連不到、先不要強行補的主約",
+        "status": "新光人壽 233、宏泰人壽 167：blocked_site（TLS／egress）。中國人壽 8：TLS unexpected eof。使用者說 egress 開啟前不要做這三家主約。也不要碰 /workspace/terms_probe/（另有瀏覽器探測在寫）。",
+        "counts": "233＋167＋8＝408。id 見 remaining_mains_by_company。",
+        "next_step": "egress／TLS 恢復後，再用官方條款頁唯一比對。在此之前不要用非官方檔或猜測。"
+      },
+      {
+        "id": "chubb-sale-dates",
+        "title": "安達銷售日仍缺（先前未決）",
+        "status": "銷售日仍空，不要猜填。01536 美樂利為現售、已有條款，但無 TII productId，官網只有備查日（備查日不是銷售日）。其餘多為停售。01333–01335 為安達 OIU，無 TII productId。01602 富貴大贏家現售：TII 第6次文號與官網不一致，不填銷售日、不把 01602 對到第6次（已記 status_note）。",
+        "ids": [
+          "01536",
+          "01351",
+          "01372",
+          "01360",
+          "01361",
+          "01464",
+          "01487",
+          "01367",
+          "01414",
+          "01415",
+          "01333",
+          "01334",
+          "01335"
+        ],
+        "related": "01602 文號衝突只記錄不覆寫。部分停售商品條款仍缺，不在本次主約現售條款優先範圍。",
+        "next_step": "等到官網或 TII 明文銷售日起日（TII 須使用者開工作階段，只用 detail <productId>）。",
+        "evidence_rules": "不猜銷售日；文號日不是銷售日。",
+        "handoffs": [
+          "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-tii-sale-dates.json",
+          "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-sale-dates-and-terms.json"
+        ]
+      },
+      {
+        "id": "44282-44141",
+        "title": "44282／44141 正式代號與銷售起日",
+        "status": "未決。44282 國泰人壽鑫安久久防癌定期保險：現售、已有條款與備查文號，正式代號與銷售起日待核對。44141 富邦人壽金享優退外幣分紅終身保險：待開賣、已有條款，銷售起日待核對（先前商品頁 404）。二者當時無 TII productId，官網無銷售日。",
+        "next_step": "等官網商品頁或 TII 明細明文後再填，不猜。",
+        "evidence_rules": "條款上架日／releaseDate／備查日不是銷售日。"
+      },
+      {
+        "id": "skl-anzai",
+        "title": "新光安心在宅（skl-approval-1150436751）條款與開賣日",
+        "status": "未取得。保險局無條款檔；新光官網 TLS 失敗。egress 開啟前不要強行連新光官網。",
+        "next_step": "egress 恢復後從新光官方條款／核准頁取唯一檔與明文開賣日。",
+        "evidence_rules": "不猜開賣日；無官方條款檔就不要填 terms_url。"
+      },
+      {
+        "id": "allianz-missing-sale-dates",
+        "title": "安聯缺銷售日",
+        "status": "仍缺。官網 4-14 無銷售日欄、www 常 403，無唯一文號可對銷售日，不猜填。44268 扶力優為待開賣。現售缺銷售日（含部分附約，附約欄位由 GPT 處理）：01207、01217、01225、01239、01240、01261、01272、01274、01295、01296、01297、01298、01307、01310、01312、44268。",
+        "next_step": "等安聯官方或 TII 明文銷售日起日。",
+        "evidence_rules": "不把備查日當銷售日。"
+      },
+      {
+        "id": "twfhc-jf",
+        "title": "臺銀 JF 01817／03547 狀態",
+        "status": "站內已標停售（sale_date=2026-01-01，stop_date=2026-12-01）。2026-12-01 12:10 查 TII 該版本仍顯示未停售。須由使用者決定是否維持，或等 TII 更新後再核對停售日。不要擅自改回現售或改 stop_date。",
+        "ids": [
+          "01817 臺銀人壽新松柏長青終身醫療健康保險",
+          "03547 臺銀人壽新松柏長青終身醫療健康保險(第11次部分變更)"
+        ],
+        "next_step": "等使用者指示或 TII 更新後再核對。臺銀官網曾被 Incapsula 擋。",
+        "evidence_rules": "TII 與官網／站內不一致時不覆寫，只記錄。"
+      },
+      {
+        "id": "farglory-tii-conflicts",
+        "title": "遠雄與保發中心（TII）衝突／無法唯一對上",
+        "status": "不覆寫原則仍有效。2026-11-26 有多批遠雄停售、與 TII 無法唯一對上的記錄（handoffs 檔名 grok-to-gpt-farglory-discontinued-no-tii-match-batch19–23 等）。12/02 TII 工作階段另記錄未覆寫衝突：44139、44140（富邦，TII 已開賣 vs 官網待開賣／商品頁 not_found）、01602（安達，不是遠雄）。",
+        "next_step": "有新的雙方明文且一致時才改狀態或日期；否則只保留衝突紀錄。",
+        "evidence_rules": "TII 與官網不一致不覆寫。"
+      },
+      {
+        "id": "fubon-tii-open-conflict",
+        "title": "富邦 44139／44140 TII 已開賣 vs 官網待開賣",
+        "status": "不改狀態、不填銷售日。44139 美好年華、44140 安鑫平安。資訊公開的條款上架日不是銷售日。另：44135、44136 先前缺銷售日，站內目前已是 2026-11-06（若再查請核對來源，不要無據改掉）。",
+        "next_step": "等官方商品頁恢復並明文銷售狀態／起日後再決定。",
+        "evidence_rules": "衝突只記錄。"
+      },
+      {
+        "id": "daily-check-paused",
+        "title": "每日查核例行任務與 12/03 查核",
+        "status": "每日例行任務仍暫停，是否恢復由使用者決定，不要自行恢復。2026-12-02 查核已做（handoff：grok-to-gpt-2026-12-02-daily-check.json）。2026-12-03 每日查核尚未做。",
+        "next_step": "只有使用者明確指示恢復或補做某日查核時才進行。若做查核：即使只寫 source-checks 也要 stamp 與升 token。",
+        "evidence_rules": "查核結論不猜日期；不處理 preview。"
+      },
+      {
+        "id": "tii-after-1126",
+        "title": "國泰／富邦在 11/26 保發中心清單之後的商品尚未交叉核對",
+        "status": "未做完整交叉核對（11/26 之後新上或變更的國泰、富邦商品）。不要假設已與最新 TII 一致。",
+        "next_step": "使用者開 TII 工作階段後，用 detail 核對 11/26 之後的國泰／富邦現售與待開賣（含 44282、44141、44139、44140）。不要跑裸 tii_session.py／submit／unlock，不要覆蓋 tii/details。",
+        "evidence_rules": "須官方或 TII 明文；不一致只記錄。"
+      }
+    ]
+  },
   "handoff_id": "grok-to-gpt-2026-12-03-main-terms-continue",
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-03 22:02（台北時間）",
-  "last_updated_iso": "2026-12-03T22:02:00+08:00",
+  "last_updated": "2026-12-04 00:24（台北時間）",
+  "last_updated_iso": "2026-12-04T00:24:52+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": [
@@ -31,11 +386,11 @@
   "pointer_in": "data/sales-audit/shared-rules.md （最上方「GPT 接手入口」）",
   "division_note": "常態分工仍是 GPT 做附約、Grok 做主約。本檔是為防 Grok 中途停下，讓 GPT 能在 repo 裡自己讀到主約剩餘清單與規則並續做。若雙方同時進行：GPT 勿與 Grok 同一批改同一主約條款欄；每次提交前必 pull。",
   "progress": {
-    "as_of": "2026-12-03 22:02（台北時間）",
-    "as_of_iso": "2026-12-03T22:02:00+08:00",
-    "head_at_write": "11ac4f8",
-    "live_token_expected_before_this_commit": "sales-20261203-gpt-riders-05-allianz-handoff",
-    "live_site_updated_at_before_this_commit": "2026-12-03 22:00（台北時間）",
+    "as_of": "2026-12-04 00:24（台北時間）",
+    "as_of_iso": "2026-12-04T00:24:52+08:00",
+    "head_at_write": "91be3063c35424b1fb8af7be0a9d7f22dca3a2ac",
+    "live_token_expected_before_this_commit": "sales-20261203-gpt-riders-08-official-versions-handoff",
+    "live_site_updated_at_before_this_commit": "2026-12-03 23:03（台北時間）",
     "last_completed_batches": [
       {
         "batch": "grok54",
@@ -79,17 +434,17 @@
         "note": "剩餘主約再掃官方契約條款 API。12 筆最新版文號日相符已補；仍缺 26。"
       }
     ],
-    "onsale_missing_terms": 982,
+    "onsale_missing_terms": 913,
     "onsale_missing_main_terms": 768,
-    "onsale_missing_rider_terms": 214,
+    "onsale_missing_rider_terms": 145,
     "reason_totals": {
       "older_version": 109,
-      "not_officially_listed": 152,
-      "date_mismatch": 98,
+      "not_officially_listed": 150,
+      "date_mismatch": 100,
       "shared_page": 1,
       "blocked_site": 408
     },
-    "in_progress": "Grok 剛完成 grok58 元大剩餘 12 筆，下一步友邦剩餘。若本檔之後沒有更新的主約批次且工作停住，GPT 可接手。",
+    "in_progress": "Grok 先把未完成待辦寫入接手入口（grok59），然後依序續做國泰等主約。若之後沒有更新的主約批次且工作停住，GPT 可從 unfinished_if_grok_gone 接手。",
     "do_not_restore_daily_routine": true,
     "do_not_message_anyone": true,
     "note_after_write": "寫本檔時 origin 已有 GPT 附約 batch02（4501b17／b212ca5，token sales-20261203-gpt-riders-02-handoff，38 筆附約，附約缺條款改為 244）。pull 時 autostash 曾把 index.html 的 release token 衝突標記誤提交，已在後續提交清除，僅保留 grok56 token。",
@@ -108,6 +463,11 @@
       "site_updated_at": "2026-12-03 22:00（台北時間）",
       "filled_riders": 24,
       "handoff": "data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-03-riders-batch05-allianz.json"
+    },
+    "gpt_rider_batches_after_grok58": {
+      "note": "GPT 在 grok58 之後又推上 batch06–08 及宏泰 10 筆使用者指示下架等，附約缺條款改為 145。主約筆數未變。",
+      "head": "91be3063c35424b1fb8af7be0a9d7f22dca3a2ac",
+      "token_before_grok59": "sales-20261203-gpt-riders-08-official-versions-handoff"
     }
   },
   "reason_category_legend": {
@@ -199,13 +559,14 @@
       "notes": "美承富／美家富／金美承富官方條款與文號清單皆未列（不可配元承富或金美富）。鑽金（甲型）第4次 39114 官方最後備查 2022-10-01 ≠ 銷售日 2025-03-26。較舊版本除非官方明文對應該版，否則不掛現行 PDF。"
     },
     "友邦人壽": {
-      "status": "先前已補部分；仍缺 32（28 較舊版本、4 官方未列）。部分舊 DOCUMENT／AIA 路徑曾 404，只在有現行唯一官方來源時才替換。",
+      "status": "仍缺 32（28 較舊、3 官方未列、1 文號日不符 37581）。grok58 之後已擴大重抓條款頁、model.json、資訊公開 2026.12.01 文號 PDF。",
       "sources": [
-        "AIA 台灣官網條款頁",
-        "先前 dead-terms 重試"
+        "https://www.aia.com.tw/zh-tw/help-and-support/important-info/clauses 與 clauses.model.json",
+        "https://www.aia.com.tw/zh-tw/about-aia/info-declaration 文號及日期 PDF（2026.12.01）",
+        "L-332(NRI).pdf 實為 5599 條款，文號日 2025-01-01 ≠ 37581 銷售 2024-07-01"
       ],
-      "audit": "data/sales-audit/grok-dead-terms-fix-2026-12-03.json（部分）",
-      "notes": "先對最新現售；4 筆未列者再搜官方域名精確商品名+條款 PDF。"
+      "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/aia/",
+      "notes": "不可配華利雙享、樂扶照護等近似名。檔名與 PDF 標題不符時以標題為準，但仍須文號日相符。"
     },
     "安聯人壽": {
       "status": "grok57 已補 86 筆最新主約（FileDownload GUID PDF）。仍缺 9，皆文號日與銷售日不一致。",
@@ -293,25 +654,30 @@
       "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/kgi/"
     },
     "國泰人壽": {
-      "status": "仍缺 2 筆主約。",
+      "status": "仍缺 2 筆 10268、10494。",
       "sources": [
-        "國泰 cathaylife 官方 info-insurance（TLS 常用 --tlsv1.2）"
+        "cathaylife official info-insurance（TLS 常用 --tlsv1.2，本環境曾 unexpected eof）",
+        "IN享愛商品頁 /official/products/life-caring/dx4（內容摘要 DX4.pdf 不是條款）"
       ],
-      "notes": "可再搜官方域名精確商品名+條款 PDF。"
+      "notes": "下一步先取回商品頁保單條款 PDF，再比文號日與 10494 銷售 2025-01-01。"
     },
     "南山人壽": {
-      "status": "仍缺 1 筆主約。",
+      "status": "仍缺 1 筆 14694 陪童旅行傷害醫療保險。",
       "sources": [
-        "南山 nanshanlife Angular public-info-product（無瀏覽器較難）"
+        "nanshanlife portal-api File/8373、2910、3827",
+        "Angular public-info-product"
       ],
-      "notes": "可再試 sitemap／公告／精確商品名。勿開已登入工作階段繞過。"
+      "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/nanshan/",
+      "notes": "8373／2910 為陪童旅行＋新安心旅行附加條款合訂樣本，非唯一商品檔，即使文號日為 2022-03-05 也不可掛。3827 是費率表。"
     },
     "台灣人壽": {
-      "status": "仍缺 4 筆主約。",
+      "status": "仍缺 4 筆。05767 已改列 date_mismatch；06026／06027／05958 仍未列。",
       "sources": [
-        "先前官方條款／商品頁掃描"
+        "https://www.taiwanlife.com/portal-api/File/3759（新e點愛(115)，不可配(110)）",
+        "ezbao.taiwanlife.com ST_00334 合倂檔為 (110)，最後文號 2025-01-01 ≠ 05767 銷售 2023-03-17"
       ],
-      "notes": "可再擴大官方 sitemap、公告、精確商品名+條款 PDF。"
+      "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/taiwanlife/",
+      "notes": "05958 名稱為附加特約條款，接手時先確認是否應屬附約（GPT）。"
     },
     "中國人壽": {
       "status": "仍缺 8；官方 TLS unexpected eof，--tlsv1.2 仍常失敗。連線恢復前不要強行補。",
@@ -662,7 +1028,8 @@
       "remaining_main": 32,
       "reason_counts": {
         "older_version": 28,
-        "not_officially_listed": 4
+        "not_officially_listed": 3,
+        "date_mismatch": 1
       },
       "skipped": false,
       "items": [
@@ -913,11 +1280,11 @@
           "name": "友邦人壽5599還本終身保險(第2次部分變更)",
           "sale_date": "2024-07-01",
           "N": 2,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
+          "reason_category": "date_mismatch",
+          "reason": "官方 PDF L-332(NRI).pdf 檔名標傳世金屋，但標題為友邦人壽5599還本終身保險；最後文號 2025-01-01（114年1月1日依函修訂）晚於銷售日 2024-07-01，不可掛。",
           "latest_id": null,
           "latest_name": null,
-          "last_wenhao": null
+          "last_wenhao": "2025-01-01"
         },
         {
           "id": "37583",
@@ -1077,7 +1444,8 @@
       "insurer": "台灣人壽",
       "remaining_main": 4,
       "reason_counts": {
-        "not_officially_listed": 4
+        "date_mismatch": 1,
+        "not_officially_listed": 3
       },
       "skipped": false,
       "items": [
@@ -1086,11 +1454,11 @@
           "name": "台灣人壽新e點愛小額終身壽險(110)(第7次部分變更)",
           "sale_date": "2023-03-17",
           "N": 7,
-          "reason_category": "not_officially_listed",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。",
+          "reason_category": "date_mismatch",
+          "reason": "官方 (110) PDF（ezbao ST_00334 合倂檔）標題為台灣人壽新e點愛小額終身壽險(110)；最後依函修正 2025-01-01，晚於銷售日 2023-03-17。不可配官方 (115) File/3759。",
           "latest_id": null,
           "latest_name": null,
-          "last_wenhao": null
+          "last_wenhao": "2025-01-01"
         },
         {
           "id": "05958",
@@ -8981,7 +9349,7 @@
     }
   ],
   "commit_hash": "2b877296ab9253de520e495160f71d36496e5e51",
-  "release_token": "sales-20261203-grok58-yuanta-leftover-terms",
-  "site_updated_at": "2026-12-03 22:02（台北時間）",
+  "release_token": "sales-20261204-grok59-unfinished-handoff",
+  "site_updated_at": "2026-12-04 00:24（台北時間）",
   "commit_short": "2b87729"
 }
