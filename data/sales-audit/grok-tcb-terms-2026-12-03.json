@@ -1,0 +1,986 @@
+{
+  "title": "2026-12-03 合作金庫人壽現售官方契約條款補件",
+  "timezone": "Asia/Taipei",
+  "audited_at": "2026-12-03T17:12:58+08:00",
+  "site_updated_at": "2026-12-03 17:12（台北時間）",
+  "release_token": "sales-20261203-grok47-tcb-terms",
+  "commit_hash": null,
+  "company": [
+    "合作金庫人壽",
+    "合作金庫人壽"
+  ],
+  "scope": "現售且目錄尚無條款的合庫商品（含異體字公司名）。僅變更條款四欄。不改 status 或銷售日。不用保發中心網址當新 terms_url。不用共用 JV_Info_1_20260427.pdf。",
+  "sources": [
+    "https://my.tcb-life.com.tw/products-provision/life",
+    "https://my.tcb-life.com.tw/products-provision/health",
+    "https://my.tcb-life.com.tw/products-provision/accident",
+    "https://my.tcb-life.com.tw/products-provision/UL",
+    "https://my.tcb-life.com.tw/products-provision/mortgage",
+    "https://my.tcb-life.com.tw/products-provision/riders-and-endorsements",
+    "https://my.tcb-life.com.tw/api/component/byCustomUrl",
+    "https://my.tcb-life.com.tw/sitemap.xml"
+  ],
+  "matching_rules": [
+    "官方條款審閱專區 title 對目錄底名（剝離第N次部分/部份變更；全半形、破折號、甲、乙、丙型↔甲型、乙型、丙型、合作金庫/合作金庫異體字）。",
+    "部分變更：僅當官方檔名日期唯一等於該筆銷售日，且同銷售日無其他現售同底名時才填。",
+    "無後綴現行商品：核實 200/PDF 後可填官方現行條款。若僅因破折號異體字而與已列條款的雙生筆重複，且雙生筆條款是共用 JV_Info 或保發中心網址，仍可為缺條款的那筆填唯一官方商品 PDF。不填有部分變更後綴的雙生筆。",
+    "備查日不是銷售日。不把較新或無版本日期的現行 PDF 掛到較舊部分變更。"
+  ],
+  "filled_count": 25,
+  "filled": [
+    {
+      "id": "33123",
+      "name": "合作金庫人壽網路投保傷害保險(第6次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/9672cd50-90da-4408-882a-f797e4b4356e/Provision-EPA_20241001.pdf",
+      "official_title": "合作金庫人壽網路投保傷害保險",
+      "docName": "Provision-EPA_20241001.pdf",
+      "official_dates": [
+        "2024-10-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2024-10-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33124",
+      "name": "合作金庫人壽鑫住院醫療日額健康保險(第1次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/1a84ab18-499e-4d81-a1b7-c17bd30ad6d2/Provision-IHI02_20241001.pdf",
+      "official_title": "合作金庫人壽鑫住院醫療日額健康保險",
+      "docName": "Provision-IHI02_20241001.pdf",
+      "official_dates": [
+        "2024-10-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2024-10-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33127",
+      "name": "合作金庫人壽住院醫療日額健康保險(甲、乙、丙型)(第9次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/1c2c4d49-cd22-4515-a49f-5fca5d4b7d70/Provision-IHI_20241001.pdf",
+      "official_title": "合作金庫人壽住院醫療日額健康保險（甲型、乙型、丙型）",
+      "docName": "Provision-IHI_20241001.pdf",
+      "official_dates": [
+        "2024-10-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE typography 甲、乙、丙型 ↔ 甲型、乙型、丙型",
+      "sale_date": "2024-10-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33131",
+      "name": "合作金庫人壽新傷害保險(第10次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/76e473d9-595c-4e28-8ca7-9afc0fe85dd4/Provision-NIPA_20241001.pdf",
+      "official_title": "合作金庫人壽新傷害保險",
+      "docName": "Provision-NIPA_20241001.pdf",
+      "official_dates": [
+        "2024-10-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2024-10-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33132",
+      "name": "合作金庫人壽一年定期癌症健康保險（甲型、乙型）(第8次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/028f83d4-5cc0-46c6-b303-8661aa251507/Provision-ICI_20241001.pdf",
+      "official_title": "合作金庫人壽一年定期癌症健康保險（甲型、乙型）",
+      "docName": "Provision-ICI_20241001.pdf",
+      "official_dates": [
+        "2024-10-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2024-10-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33150",
+      "name": "合作金庫人壽金富通定期壽險（5年期）(第1次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/7e1a38d9-5c76-4a9c-87f9-f59139abe8f5/Provision-FTL1_20250101.pdf",
+      "official_title": "合作金庫人壽金富通定期壽險（5年期）",
+      "docName": "Provision-FTL1_20250101.pdf",
+      "official_dates": [
+        "2025-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2025-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33154",
+      "name": "合作金庫人壽有保安康防癌保險(第3次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/3d57245e-b7fc-402a-895b-a185d556c405/Provision-RPCB_20250101.pdf",
+      "official_title": "合作金庫人壽有保安康防癌保險",
+      "docName": "Provision-RPCB_20250101.pdf",
+      "official_dates": [
+        "2025-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2025-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33155",
+      "name": "合作金庫人壽新超優退保險(第8次部份變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/735682ee-63b6-4328-a514-66bbf8bee804/Provision-RPAB_20250101.pdf",
+      "official_title": "合作金庫人壽新超優退保險",
+      "docName": "Provision-RPAB_20250101.pdf",
+      "official_dates": [
+        "2025-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2025-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33157",
+      "name": "合作金庫人壽網路投保一年定期壽險(第6次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/cb3fa2a1-cbc8-4740-943e-65b14a8b5c7d/Provision-ETL_20250101.pdf",
+      "official_title": "合作金庫人壽網路投保一年定期壽險",
+      "docName": "Provision-ETL_20250101.pdf",
+      "official_dates": [
+        "2025-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2025-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33160",
+      "name": "合作金庫人壽加倍守護123定期保險(第1次部份變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/59ccbc2f-8a06-49d2-9190-9903b7b404ef/Provision-TLPA_20250101.pdf",
+      "official_title": "合作金庫人壽加倍守護123定期保險",
+      "docName": "Provision-TLPA_20250101.pdf",
+      "official_dates": [
+        "2025-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2025-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33163",
+      "name": "合作金庫人壽金富通定期壽險（20年期及70歲滿期）(第1次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/2aebeb31-49fc-4712-a6b6-daa34cdcf3c9/Provision-FTL2_20250101.pdf",
+      "official_title": "合作金庫人壽金富通定期壽險（20年期及70歲滿期）",
+      "docName": "Provision-FTL2_20250101.pdf",
+      "official_dates": [
+        "2025-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2025-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33172",
+      "name": "合作金庫人壽一年定期壽險(第11次部份變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/19419960-3691-405d-83da-60193fb3eeb3/Provision-NTL_20250101.pdf",
+      "official_title": "合作金庫人壽一年定期壽險",
+      "docName": "Provision-NTL_20250101.pdf",
+      "official_dates": [
+        "2025-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2025-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33174",
+      "name": "合作金庫人壽合家幸福定期壽險(第4次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/69c22296-6a4f-4734-afc2-fc96197a42a9/Provision-IXL02_20250101.pdf",
+      "official_title": "合作金庫人壽合家幸福定期壽險",
+      "docName": "Provision-IXL02_20250101.pdf",
+      "official_dates": [
+        "2025-01-01"
+      ],
+      "reason": "FILL_MULTI_DATE",
+      "sale_date": "2025-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33185",
+      "name": "合作金庫人壽美好安心美元養老保險-定期給付型",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/75110df5-ab36-465d-aea4-c78ba1e36fd8/商品條款_合作金庫人壽美好安心美元養老保險_UEI2.pdf",
+      "official_title": "合作金庫人壽美好安心美元養老保險-定期給付型",
+      "docName": "商品條款_合作金庫人壽美好安心美元養老保險_UEI2.pdf",
+      "official_dates": [],
+      "reason": "FILL_UNIQUE_CURRENT typography-duplicate unsuffixed twin only has shared JV_Info",
+      "sale_date": "2025-06-09",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33187",
+      "name": "合作金庫人壽真美傳家美元利率變動型終身壽險－定期給付型",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/cf510c49-fc76-4eef-986f-9aa9a39a91ca/商品條款_合作金庫人壽真美傳家美元利率變動型終身壽險－定期給付型_UISL8.pdf",
+      "official_title": "合作金庫人壽真美傳家美元利率變動型終身壽險－定期給付型",
+      "docName": "商品條款_合作金庫人壽真美傳家美元利率變動型終身壽險－定期給付型_UISL8.pdf",
+      "official_dates": [],
+      "reason": "FILL_UNIQUE_CURRENT typography-duplicate unsuffixed twin only has shared JV_Info",
+      "sale_date": "2025-11-14",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33189",
+      "name": "合作金庫人壽關鍵守護定期健康保險(第1次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/8c1dd0e2-f916-4a26-91dc-b1290060734f/THSMD_合作金庫人壽關鍵守護定期健康保險_橫式條款_1141128.pdf",
+      "official_title": "合作金庫人壽關鍵守護定期健康保險",
+      "docName": "THSMD_合作金庫人壽關鍵守護定期健康保險_橫式條款_1141128.pdf",
+      "official_dates": [
+        "2025-11-28"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2025-11-28",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33192",
+      "name": "合作金庫人壽輕鬆守護小額終身壽險(第3次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/57dbe09a-ebaa-4085-b698-316ac4b93cc3/SAWL_20260101.pdf",
+      "official_title": "合作金庫人壽輕鬆守護小額終身壽險",
+      "docName": "SAWL_20260101.pdf",
+      "official_dates": [
+        "2026-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2026-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33194",
+      "name": "合作金庫人壽新住院醫療日額暨門診給付健康保險附約(第5次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/c8fc5eac-6cdc-4ce8-96b3-0c8aa1669a7b/NIHO_20260101.pdf",
+      "official_title": "合作金庫人壽新住院醫療日額暨門診給付健康保險附約",
+      "docName": "NIHO_20260101.pdf",
+      "official_dates": [
+        "2026-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2026-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33195",
+      "name": "合作金庫人壽住院醫療日額暨門診給付健康保險附約(第10次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/800837dc-b71f-49a0-b4ba-e47267123403/IHO_20260101.pdf",
+      "official_title": "合作金庫人壽住院醫療日額暨門診給付健康保險附約",
+      "docName": "IHO_20260101.pdf",
+      "official_dates": [
+        "2026-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2026-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33199",
+      "name": "合作金庫人壽一年定期特定傷病健康保險附約(乙型)(第6次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/8c86d442-013d-460b-b674-bf2b62ee0902/DDR_20260101.pdf.pdf",
+      "official_title": "合作金庫人壽一年定期特定傷病健康保險附約（乙型）",
+      "docName": "DDR_20260101.pdf.pdf",
+      "official_dates": [
+        "2026-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2026-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33200",
+      "name": "合作金庫人壽一年定期重大疾病健康保險附約(乙型)(第5次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/7cc05acd-62c4-4f2a-9b50-581d9739d616/DDRB_20260101.pdf",
+      "official_title": "合作金庫人壽一年定期重大疾病健康保險附約（乙型）",
+      "docName": "DDRB_20260101.pdf",
+      "official_dates": [
+        "2026-01-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2026-01-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33203",
+      "name": "合作金庫人壽全心守護特定傷病還本定期保險",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/a6f15af6-c697-4be0-9b56-1fa1c3a86afe/Provision_ROPSI.pdf",
+      "official_title": "合作金庫人壽全心守護特定傷病還本定期保險",
+      "docName": "Provision_ROPSI.pdf",
+      "official_dates": [],
+      "reason": "FILL_UNIQUE_CURRENT typography-duplicate unsuffixed twin has TII terms only",
+      "sale_date": "2026-07-01",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33211",
+      "name": "合作金庫人壽新美利安心美元養老保險-定期給付型",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/f9ba44ea-8b82-4118-a1ce-844079cbbd47/UEI4_合作金庫人壽新美利安心美元養老保險-定期給付型_橫式條款_20260817.pdf",
+      "official_title": "合作金庫人壽新美利安心美元養老保險-定期給付型",
+      "docName": "UEI4_合作金庫人壽新美利安心美元養老保險-定期給付型_橫式條款_20260817.pdf",
+      "official_dates": [
+        "2026-08-17"
+      ],
+      "reason": "FILL_UNIQUE_CURRENT typography-duplicate unsuffixed, official date=sale; twin only has shared JV_Info",
+      "sale_date": "2026-08-17",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "33212",
+      "name": "合作金庫人壽合利多旺利率變動型終身壽險－定期給付型",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/a84a86bd-eba2-40fa-8b68-13c812d440a2/NISL5 _合作金庫人壽合利多旺利率變動型終身壽險－定期給付型_橫式條款_20260918.pdf",
+      "official_title": "合作金庫人壽合利多旺利率變動型終身壽險-定期給付型",
+      "docName": "NISL5 _合作金庫人壽合利多旺利率變動型終身壽險－定期給付型_橫式條款_20260918.pdf",
+      "official_dates": [
+        "2026-09-18"
+      ],
+      "reason": "FILL_UNIQUE_CURRENT typography-duplicate unsuffixed, official date=sale; twin only has shared JV_Info",
+      "sale_date": "2026-09-18",
+      "http": "200 application/pdf"
+    },
+    {
+      "id": "44193",
+      "name": "合作金庫人壽旅行平安保險(第10次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/9f3931a2-ed37-464b-a977-6444273f2f28/Provision-TADD_20240701.pdf",
+      "official_title": "合作金庫人壽旅行平安保險",
+      "docName": "Provision-TADD_20240701.pdf",
+      "official_dates": [
+        "2024-07-01"
+      ],
+      "reason": "FILL_UNIQUE_PARTIAL_DATE",
+      "sale_date": "2024-07-01",
+      "http": "200 application/pdf"
+    }
+  ],
+  "still_missing_after": 38,
+  "remaining_partial_no_unique_date": [
+    {
+      "id": "33138",
+      "name": "合作金庫人壽龍合100外幣變額萬能壽險(第1次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_龍合100_XL0039.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33139",
+      "name": "合作金庫人壽福貴人生變額萬能壽險(一)(第9次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "19_UL0031_合作金庫人壽福貴人生變額萬能壽險(一)_橫式條款.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33140",
+      "name": "合作金庫人壽福貴人生外幣變額萬能壽險(第9次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_福貴人生_XL0030.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33141",
+      "name": "合作金庫人壽合益圓滿外幣變額年金保險(乙型)(第1次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_合益圓滿_XA0038.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33142",
+      "name": "合作金庫人壽福貴人生變額萬能壽險(第9次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_福貴人生_UL0030.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33143",
+      "name": "合作金庫人壽福貴人生外幣變額萬能壽險(一)(第9次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "20_XL0031_合作金庫人壽福貴人生外幣變額萬能壽險(一)_橫式條款.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33145",
+      "name": "合作金庫人壽享鑽100外幣變額萬能壽險(第7次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_享鑽100_XL0032.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33147",
+      "name": "合作金庫人壽享鑽100變額萬能壽險(第7次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_享鑽100_UL0032.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33152",
+      "name": "合作金庫人壽樂活人生外幣變額年金保險(乙型)(第5次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_樂活人生_XA0037.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33153",
+      "name": "合作金庫人壽美利年年美元利率變動型還本終身保險–定期給付型(第1次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_合作金庫人壽美利年年美元利率變動型還本終身保險_UISL4.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33167",
+      "name": "合作金庫人壽享鑽100變額年金保險(第6次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_享鑽100_UA0032.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33169",
+      "name": "合作金庫人壽合益圓滿外幣變額萬能壽險(第1次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_合益圓滿_XL0038.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33170",
+      "name": "合作金庫人壽享鑽100外幣變額年金保險(乙型)(第6次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_享鑽100_XA0032.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33173",
+      "name": "合作金庫人壽福貴人生外幣變額年金保險(乙型)(第9次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_福貴人生_XA0030.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33176",
+      "name": "合作金庫人壽樂活人生外幣變額萬能壽險(第5次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_樂活人生_XL0037.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33183",
+      "name": "合作金庫人壽超鑽小金庫變額年金保險(第5次部分變更)",
+      "sale_date": "2025-02-27",
+      "official_docs": [
+        "UA0029_Provision.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33186",
+      "name": "合作金庫人壽美利安心美元養老保險-定期給付型(第1次部分變更)",
+      "sale_date": "2025-10-01",
+      "official_docs": [
+        "商品條款_合作金庫人壽美利安心美元養老保險_UEI1.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33190",
+      "name": "合作金庫人壽金富通小額終身壽險(第2次部分變更)",
+      "sale_date": "2026-01-01",
+      "official_docs": [
+        "Provision-FSAWL_20250101.pdf"
+      ],
+      "official_dates": [
+        [
+          "2025-01-01"
+        ]
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33191",
+      "name": "合作金庫人壽一年期幸福保倍傷害保險附約(第2次部分變更)",
+      "sale_date": "2026-01-01",
+      "official_docs": [
+        "NIPR2_20240118.pdf"
+      ],
+      "official_dates": [
+        [
+          "2024-01-18"
+        ]
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33193",
+      "name": "合作金庫人壽網路投保醫療健康保險附約(第6次部分變更)",
+      "sale_date": "2026-01-01",
+      "official_docs": [
+        "Provision-EHR_20241001.pdf"
+      ],
+      "official_dates": [
+        [
+          "2024-10-01"
+        ]
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33196",
+      "name": "合作金庫人壽新傷害保險附約(第9次部分變更)",
+      "sale_date": "2026-01-01",
+      "official_docs": [
+        "JV_NIPR.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33197",
+      "name": "合作金庫人壽金富通小額傷害保險附約(第1次部分變更)",
+      "sale_date": "2026-01-01",
+      "official_docs": [
+        "Provision-FPAR_20240701.pdf"
+      ],
+      "official_dates": [
+        [
+          "2024-07-01"
+        ]
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33198",
+      "name": "合作金庫人壽網路投保傷害保險附約(第6次部分變更)",
+      "sale_date": "2026-01-01",
+      "official_docs": [
+        "JV_EPR.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33201",
+      "name": "合作金庫人壽一年定期癌症健康保險附約（甲型、乙型）(第5次部分變更)",
+      "sale_date": "2026-01-01",
+      "official_docs": [
+        "JV_RCA.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33204",
+      "name": "合作金庫人壽樂活人生變額年金保險(第6次部分變更)",
+      "sale_date": "2026-08-03",
+      "official_docs": [
+        "商品條款_樂活人生_UA0037.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33205",
+      "name": "合作金庫人壽合益圓滿變額年金保險(第2次部分變更)",
+      "sale_date": "2026-08-03",
+      "official_docs": [
+        "商品條款_合益圓滿_UA0038.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33206",
+      "name": "合作金庫人壽龍合100變額年金保險(第2次部分變更)",
+      "sale_date": "2026-08-03",
+      "official_docs": [
+        "商品條款_龍合100_UA0039.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33208",
+      "name": "合作金庫人壽樂活人生變額萬能壽險(第6次部分變更)",
+      "sale_date": "2026-08-03",
+      "official_docs": [
+        "商品條款_樂活人生_UL0037.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33209",
+      "name": "合作金庫人壽合益圓滿變額萬能壽險(第2次部分變更)",
+      "sale_date": "2026-08-03",
+      "official_docs": [
+        "商品條款_合益圓滿_UL0038.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "33210",
+      "name": "合作金庫人壽龍合100變額萬能壽險(第2次部分變更)",
+      "sale_date": "2026-08-03",
+      "official_docs": [
+        "商品條款_龍合100_UL0039.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "44194",
+      "name": "合作金庫人壽福貴人生變額年金保險(第6次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_福貴人生_UA0030.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    },
+    {
+      "id": "44195",
+      "name": "合作金庫人壽龍合100外幣變額年金保險(乙型)(第1次部分變更)",
+      "sale_date": "2025-01-01",
+      "official_docs": [
+        "商品條款_龍合100_XA0039.pdf"
+      ],
+      "official_dates": [
+        []
+      ],
+      "reason": "官方條款審閱有對應底名但檔名日期無法唯一對應該次部分變更（無日期或日期≠銷售日），不把現行 PDF 掛到較舊部分變更"
+    }
+  ],
+  "remaining_multi_version": [
+    {
+      "id": "33115",
+      "name": "合作金庫人壽合家幸福定期壽險(第3次部分變更)",
+      "sale_date": "2024-03-01",
+      "reason": "同底名另有現售版本（多為無後綴與部分變更成對，或較舊第3次 vs 第4次）",
+      "official_docs": [
+        "Provision-IXL02_20250101.pdf"
+      ],
+      "official_dates": [
+        [
+          "2025-01-01"
+        ]
+      ]
+    },
+    {
+      "id": "33125",
+      "name": "合作金庫人壽一年定期重大疾病健康保險(甲型)(第9次部份變更)",
+      "sale_date": "2024-10-01",
+      "reason": "同底名另有現售版本（多為無後綴與部分變更成對，或較舊第3次 vs 第4次）",
+      "official_docs": [
+        "Provision-IDD02_20241001.pdf"
+      ],
+      "official_dates": [
+        [
+          "2024-10-01"
+        ]
+      ]
+    },
+    {
+      "id": "33146",
+      "name": "合作金庫人壽馨健康醫靠終身健康保險(第5次部分變更)",
+      "sale_date": "2025-01-01",
+      "reason": "同底名另有現售版本（多為無後綴與部分變更成對，或較舊第3次 vs 第4次）",
+      "official_docs": [
+        "Provision-IHAB_20250101.pdf"
+      ],
+      "official_dates": [
+        [
+          "2025-01-01"
+        ]
+      ]
+    },
+    {
+      "id": "33181",
+      "name": "合作金庫人壽海外突發疾病醫療健康保險附約(二)(第6次部分變更)",
+      "sale_date": "2025-02-25",
+      "reason": "同底名另有現售版本（多為無後綴與部分變更成對，或較舊第3次 vs 第4次）",
+      "official_docs": [
+        "Provision-TEMRA_20250225.pdf"
+      ],
+      "official_dates": [
+        [
+          "2025-02-25"
+        ]
+      ]
+    },
+    {
+      "id": "33182",
+      "name": "合作金庫人壽海外突發疾病醫療健康保險附約(第8次部分變更)",
+      "sale_date": "2025-02-25",
+      "reason": "同底名另有現售版本（多為無後綴與部分變更成對，或較舊第3次 vs 第4次）",
+      "official_docs": [
+        "Provision-TEMR_20250225.pdf"
+      ],
+      "official_dates": [
+        [
+          "2025-02-25"
+        ]
+      ]
+    },
+    {
+      "id": "33202",
+      "name": "合作金庫人壽真美豐華美元利率變動型終身壽險－定期給付型（第1次部分變更）",
+      "sale_date": "2026-02-26",
+      "reason": "同底名另有現售版本（多為無後綴與部分變更成對，或較舊第3次 vs 第4次）",
+      "official_docs": [
+        "商品條款_合作金庫人壽真美豐華美元利率變動型終身壽險－定期給付型_UISL9.pdf"
+      ],
+      "official_dates": [
+        []
+      ]
+    }
+  ],
+  "onsale_missing_terms_after": 1407,
+  "notes": [
+    "原缺 63（62+異體字合作金庫 1），填 25，剩 38。",
+    "44193 原已在 overlay（無條款），只新增條款四欄，保留其他欄位。",
+    "未改既有 38 筆共用 JV_Info 條款（本次只補缺條款）。"
+  ]
+}
