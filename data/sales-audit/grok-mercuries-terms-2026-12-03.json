@@ -1,0 +1,246 @@
+{
+  "title": "2026-12-03 三商美邦人壽（玉山人壽官網）現售官方契約條款補件",
+  "timezone": "Asia/Taipei",
+  "audited_at": "2026-12-03T17:06:20+08:00",
+  "site_updated_at": "2026-12-03 17:06（台北時間）",
+  "release_token": "sales-20261203-grok46-mercuries-terms",
+  "commit_hash": null,
+  "company": [
+    "三商美邦人壽"
+  ],
+  "official_brand": "玉山人壽（www.esunlife.com.tw；www.mli.com.tw 轉址）",
+  "scope": "現售且目錄尚無官方條款的三商美邦商品。僅變更 terms_url / terms_status / terms_source / terms_checked_at。不改 status、銷售日或其他欄位。",
+  "sources": [
+    "https://www.esunlife.com.tw/sites/portal/sitemap.portal.xml",
+    "https://www.esunlife.com.tw/sites/portal/insurance/productDescription?productId=…（122 頁條款下載）",
+    "https://www.esunlife.com.tw/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=…&ssbinary=true",
+    "https://www.esunlife.com.tw/aes/winj/{CODE}.pdf 與 https://www.mli.com.tw/aes/winj/{CODE}.pdf（後者 302 至前者）",
+    "資訊公開／保戶園地 publication 頁（表格與服務 PDF，非完整歷史條款庫）"
+  ],
+  "matching_rules": [
+    "官方域名且名稱+版本唯一對應後才填。",
+    "公司前綴 三商美邦人壽 ↔ 玉山人壽 可互換；全半形括號正規化。",
+    "僅剝離字母開頭計劃代號 (SYISAA)/(XFL) 等，保留 (104)/(107)/(109)/(甲型)/(乙型)。",
+    "catalog 名稱可為官方底名加上 (第N次部分變更)/(部份變更)。同底名若有兩筆以上現售，除非官方有版本特定唯一日期，否則全部不填。",
+    "不把較新版本現行 PDF 掛到較舊部分變更。官方現行 PDF 普遍有 115/12/01 玉山壽品字第1150000134號函備查（及常有 115/09/16 金管核准），故部分變更即使名稱唯一也不填。",
+    "備查日/核准日不是銷售日。無銷售日對應時，僅對無部分變更後綴、且同底名僅一筆現售的現行商品，在 200/PDF 核實後填官方現行條款下載。",
+    "官方條款下載若回 302/error HTML 或 winj 404，不填。"
+  ],
+  "filled_count": 4,
+  "filled": [
+    {
+      "id": "24255",
+      "name": "三商美邦人壽享優利美元利率變動型年金保險（甲型）",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.esunlife.com.tw/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1555087401220&ssbinary=true",
+      "official_name": "玉山人壽享優利美元利率變動型年金保險(甲型)",
+      "official_code": "SYISAA",
+      "sale_date": "2025-10-09",
+      "http": "200 application/pdf unique unsuffixed 現售"
+    },
+    {
+      "id": "24279",
+      "name": "三商美邦人壽祥富利利率變動型終身壽險(定期給付型)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.esunlife.com.tw/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1555089142385&ssbinary=true",
+      "official_name": "玉山人壽祥富利利率變動型終身壽險(定期給付型)",
+      "official_code": "XFL",
+      "sale_date": "2026-05-19",
+      "http": "200 application/pdf unique unsuffixed 現售"
+    },
+    {
+      "id": "24286",
+      "name": "三商美邦人壽盈聚美利美元利率變動型終身保險(定期給付型)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.esunlife.com.tw/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1555089142395&ssbinary=true",
+      "official_name": "玉山人壽盈聚美利美元利率變動型終身保險(定期給付型)",
+      "official_code": "YGML",
+      "sale_date": "2026-07-31",
+      "http": "200 application/pdf unique unsuffixed 現售"
+    },
+    {
+      "id": "24292",
+      "name": "三商美邦人壽美利安穩美元利率變動型終身保險(定期給付型)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.esunlife.com.tw/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1555087402853&ssbinary=true",
+      "official_name": "玉山人壽美利安穩美元利率變動型終身保險(定期給付型)",
+      "official_code": "MLAW",
+      "sale_date": "2026-09-01",
+      "http": "200 application/pdf unique unsuffixed 現售 (retry verified)"
+    }
+  ],
+  "skipped_unique_partial_with_later_filing": [
+    {
+      "id": "23649",
+      "name": "三商美邦人壽長鑫即期年金保險(第5次部分變更)",
+      "reason": "唯一現售但為較舊部分變更；官方現行 PDF 含 115/12/01 玉山壽品字備查，不掛新版條款",
+      "sale_date": "2020-07-01"
+    },
+    {
+      "id": "24135",
+      "name": "三商美邦人壽重大疾病終身健康保險附約(乙型)(107)(第9次部分變更)",
+      "reason": "同上，PDF 核實但有 115/12/01 備查",
+      "sale_date": "2024-08-23"
+    },
+    {
+      "id": "24192",
+      "name": "三商美邦人壽鑫真健康終身醫療健康保險(104)(第19次部分變更)",
+      "reason": "同上，PDF 核實但有 115/12/01 備查",
+      "sale_date": "2025-01-01"
+    }
+  ],
+  "skipped_official_discontinued_date_mismatch": [
+    {
+      "id": "24169",
+      "name": "三商美邦人壽增多利美元利率變動型增額終身壽險(定期給付型)",
+      "reason": "官方商品頁標（停售）；備查 113/11/21 ≠ 目錄銷售日 2024-11-01；不改 status，也不填條款",
+      "sale_date": "2024-11-01"
+    }
+  ],
+  "official_url_not_pdf": [
+    {
+      "id": "24140",
+      "code": "ADDR",
+      "reason": "官方條款下載 blob 回 error HTML；winj 未採用或無效",
+      "name": "三商美邦人壽個人傷害保險附約(第19次部分變更)",
+      "sale_date": "2024-08-23"
+    },
+    {
+      "id": "24147",
+      "code": "CWPR",
+      "reason": "blob 非 PDF",
+      "name": "三商美邦人壽安心豁免保險費附約(107)(第19次部分變更)",
+      "sale_date": "2024-08-23"
+    },
+    {
+      "id": "24213",
+      "code": "MFWL",
+      "reason": "blob 非 PDF",
+      "name": "三商美邦人壽美好人生外幣終身壽險(第17次部分變更)",
+      "sale_date": "2025-01-01"
+    },
+    {
+      "id": "24215",
+      "code": "ALTC",
+      "reason": "blob 非 PDF",
+      "name": "三商美邦人壽安心樂活長期照顧終身保險(109)(第11次部分變更)",
+      "sale_date": "2025-01-01"
+    },
+    {
+      "id": "24252",
+      "code": "YDL",
+      "reason": "現行唯一現售；blob 非 PDF，winj/YDL.pdf 404",
+      "name": "三商美邦人壽溢多利美元利率變動型增額終身壽險(定期給付型)",
+      "sale_date": "2025-09-02"
+    },
+    {
+      "id": "24266",
+      "code": "MCWPR",
+      "reason": "blob 非 PDF",
+      "name": "三商美邦人壽安心美元豁免保險費附約(104)(第9次部分變更)",
+      "sale_date": "2025-12-12"
+    },
+    {
+      "id": "24285",
+      "code": "YFML",
+      "reason": "現行唯一現售；blob 非 PDF，winj/YFML.pdf 404",
+      "name": "三商美邦人壽盈富美利美元利率變動型終身保險(定期給付型)",
+      "sale_date": "2026-07-31"
+    },
+    {
+      "id": "24289",
+      "code": "MLZA",
+      "reason": "現行唯一現售；blob 非 PDF，winj/MLZA.pdf 404",
+      "name": "三商美邦人壽美利智愛美元利率變動型終身保險(定期給付型)",
+      "sale_date": "2026-08-12"
+    }
+  ],
+  "remaining_multi_14": {
+    "reason": "同底名有兩筆以上現售，官方僅現行條款或皆無版本特定 PDF",
+    "ids": [
+      "22553",
+      "22619",
+      "22624",
+      "22643",
+      "22660",
+      "22662",
+      "22685",
+      "22707",
+      "23287",
+      "23288",
+      "23714",
+      "23715",
+      "24294",
+      "24295"
+    ],
+    "notes": "24294/24295 目錄 sale_date 為未銷售，但其 status 仍為現售；同底名已有第9次部分變更且已有條款，不把現行或他版 PDF 掛上。"
+  },
+  "remaining_unique_nohit_36": {
+    "reason": "玉山目前商品頁（122 頁條款下載）無名+版唯一對應；交叉查找資訊公開/保戶園地未得歷史條款檔。多為較舊部分變更或投資型。",
+    "ids": [
+      "22645",
+      "22682",
+      "22799",
+      "22815",
+      "22860",
+      "22861",
+      "22862",
+      "22983",
+      "22994",
+      "23215",
+      "23222",
+      "23229",
+      "23230",
+      "23353",
+      "23378",
+      "23706",
+      "23816",
+      "23910",
+      "23929",
+      "23937",
+      "23965",
+      "24075",
+      "24162",
+      "24163",
+      "24174",
+      "24177",
+      "24184",
+      "24195",
+      "24199",
+      "24212",
+      "24218",
+      "24220",
+      "24229",
+      "24231",
+      "24269",
+      "24271"
+    ]
+  },
+  "still_missing_after": 62,
+  "onsale_missing_terms_after": 1432,
+  "notes": [
+    "原缺 66，填 4，剩 62。",
+    "不使用保發中心網址作為新 terms_url。",
+    "未改 status。未使用 tii_session.py。"
+  ]
+}

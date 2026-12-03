@@ -1,0 +1,122 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-03-mercuries-terms",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-03T17:06:20+08:00",
+  "handoff_status": "pending",
+  "user_approved": true,
+  "user_messages": [
+    "pt286u",
+    "pt287u",
+    "pt288u",
+    "pt289u"
+  ],
+  "title": "2026-12-03 三商美邦人壽 4 筆現售官方契約條款 PDF（玉山人壽官網）",
+  "audit_path": "data/sales-audit/grok-mercuries-terms-2026-12-03.json",
+  "prior_batch": {
+    "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-farglory-terms.json",
+    "commit_hash": "90b7b21e5aad04bcd5e78dc42a4aa5835058d26b",
+    "note": "遠雄 7 筆；hash 補登 896513fe15962143530059940787df3e37b28edf"
+  },
+  "company": [
+    "三商美邦人壽"
+  ],
+  "product_ids_changed": [
+    "24255",
+    "24279",
+    "24286",
+    "24292"
+  ],
+  "fields_changed": [
+    "terms_url",
+    "terms_status",
+    "terms_source",
+    "terms_checked_at"
+  ],
+  "sources": [
+    "https://www.esunlife.com.tw/sites/portal/sitemap.portal.xml",
+    "https://www.esunlife.com.tw/sites/portal/insurance/productDescription",
+    "https://www.esunlife.com.tw/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&ssbinary=true"
+  ],
+  "filled": [
+    {
+      "id": "24255",
+      "name": "三商美邦人壽享優利美元利率變動型年金保險（甲型）",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.esunlife.com.tw/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1555087401220&ssbinary=true",
+      "official_name": "玉山人壽享優利美元利率變動型年金保險(甲型)",
+      "official_code": "SYISAA",
+      "sale_date": "2025-10-09",
+      "http": "200 application/pdf unique unsuffixed 現售"
+    },
+    {
+      "id": "24279",
+      "name": "三商美邦人壽祥富利利率變動型終身壽險(定期給付型)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.esunlife.com.tw/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1555089142385&ssbinary=true",
+      "official_name": "玉山人壽祥富利利率變動型終身壽險(定期給付型)",
+      "official_code": "XFL",
+      "sale_date": "2026-05-19",
+      "http": "200 application/pdf unique unsuffixed 現售"
+    },
+    {
+      "id": "24286",
+      "name": "三商美邦人壽盈聚美利美元利率變動型終身保險(定期給付型)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.esunlife.com.tw/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1555089142395&ssbinary=true",
+      "official_name": "玉山人壽盈聚美利美元利率變動型終身保險(定期給付型)",
+      "official_code": "YGML",
+      "sale_date": "2026-07-31",
+      "http": "200 application/pdf unique unsuffixed 現售"
+    },
+    {
+      "id": "24292",
+      "name": "三商美邦人壽美利安穩美元利率變動型終身保險(定期給付型)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.esunlife.com.tw/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1555087402853&ssbinary=true",
+      "official_name": "玉山人壽美利安穩美元利率變動型終身保險(定期給付型)",
+      "official_code": "MLAW",
+      "sale_date": "2026-09-01",
+      "http": "200 application/pdf unique unsuffixed 現售 (retry verified)"
+    }
+  ],
+  "site_change_count": 4,
+  "commit_hash": null,
+  "release_token": "sales-20261203-grok46-mercuries-terms",
+  "site_updated_at": "2026-12-03 17:06（台北時間）",
+  "pending": [
+    "三商美邦仍缺 62：14 筆同底名多現售無版本特定官方 PDF；3 筆唯一部分變更因官方現行 PDF 有較新 115/12/01 玉山備查未填；1 筆官方標停售且備查日不符（24169）；8 筆官方條款下載非 PDF（含 YDL/YFML/MLZA 現行商品）；36 筆官方現行商品頁無唯一對應。",
+    "遠雄仍缺 73：同底名已有現行官方條款，未填較舊部分變更。",
+    "富邦 89：交叉查找後仍無唯一可填條款，未提交商品變更。",
+    "全球仍缺 4：44152、44165 無對應版；44154、44171 官方銷售日不符。",
+    "合庫約 62、巴黎 46＋法商異體字 17 等待後續批次",
+    "32241 第一金、友邦 37597/37622/37611/37576 待重試",
+    "安達 136、安聯 123（共用頁不填）、第一金其餘、元大約 40、保誠 31、友邦其餘 33",
+    "國泰 3、南山 2、台灣 5、凱基 4、中國人壽 8、臺銀 0（本次統計無缺）",
+    "新光 323、宏泰 249：TLS 跳過"
+  ],
+  "action_required": "讀取本 handoff 與 audit。僅條款欄位變更。後續合庫、巴黎及其他可達公司。",
+  "count": 4,
+  "commit_short": null,
+  "onsale_missing_terms_after": 1432
+}
