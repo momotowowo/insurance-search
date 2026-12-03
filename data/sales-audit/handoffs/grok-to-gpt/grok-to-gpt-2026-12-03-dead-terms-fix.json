@@ -1,0 +1,112 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-03-dead-terms-fix",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-03T16:13:06+08:00",
+  "handoff_status": "pending",
+  "user_approved": true,
+  "user_messages": [
+    "pt286u",
+    "pt287u"
+  ],
+  "title": "2026-12-03 第一批：修復 6 筆現售失效條款連結（全球 1、第一金 5）",
+  "audit_path": "data/sales-audit/grok-dead-terms-fix-2026-12-03.json",
+  "shared_rules_path": "data/sales-audit/shared-rules.md",
+  "prior_handoffs_untouched": [
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-01-sync.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-daily-check.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-tii-live.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-sale-dates-and-terms.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-tii-sale-dates.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-terms-rider-audit.json"
+  ],
+  "captcha_needed": false,
+  "note": "依使用者「沒有條款的先補上」，本批只處理查核中 11 筆失效連結裡已取得官方 PDF 且名稱唯一對應者。未改狀態或銷售日。後續批次會再寫 handoff。",
+  "company": [
+    "全球人壽",
+    "第一金人壽"
+  ],
+  "filled": [
+    {
+      "id": "00254",
+      "name": "全球人壽新傷害醫療保險附約",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.transglobe.com.tw/transglobe_resource/leap_do/gallery/PD/1686035370742/XMB.pdf",
+      "source": "官方條款 PDF（http 改 https，HTTP 200，標題唯一對應）"
+    },
+    {
+      "id": "01802",
+      "name": "第一金人壽一年期傷害醫療住院日額保險附約(平安御守專案)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/1698",
+      "source": "官網契約條款專區標示 + HTTP 200 PDF"
+    },
+    {
+      "id": "01799",
+      "name": "第一金人壽大吉美元豁免保險費健康保險附約",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/10800",
+      "source": "官網契約條款專區標示 + HTTP 200 PDF"
+    },
+    {
+      "id": "01800",
+      "name": "第一金人壽大吉豁免保險費健康保險附約",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/10798",
+      "source": "官網契約條款專區標示 + HTTP 200 PDF"
+    },
+    {
+      "id": "01807",
+      "name": "第一金人壽順利美元豁免保險費保險附約",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/10799",
+      "source": "官網契約條款專區標示 + HTTP 200 PDF"
+    },
+    {
+      "id": "01808",
+      "name": "第一金人壽順利豁免保險費保險附約",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/10797",
+      "source": "官網契約條款專區標示 + HTTP 200 PDF"
+    }
+  ],
+  "site_change_count": 6,
+  "pending": [
+    "32241 第一金「第十四次部分變更」：官方條款頁未列此版名，1698 已指定給 01802 平安御守專案",
+    "友邦 37597、37622、37611、37576：舊 PDF 404，現行官網條款頁未列名",
+    "其餘缺條款（含安達 136、安聯 123、元大 122、第一金其餘約 121、富邦等）待後續批次",
+    "新光 323、宏泰 249：本機 TLS 無法抓官網，先跳過並列為被擋"
+  ],
+  "action_required": "請知悉本批已修復的 6 筆條款網址與 5 筆仍待補的失效連結。商品狀態與銷售日未改。先前 pending handoff 請一併讀取、勿改。每日例行任務仍暫停。",
+  "count": 6
+}

@@ -1,0 +1,125 @@
+{
+  "title": "2026-12-03 現售失效條款連結修復（第一批）",
+  "timezone": "Asia/Taipei",
+  "applied_at": "2026-12-03T16:13:06+08:00",
+  "release_token": "sales-20261203-grok42-dead-terms-fix",
+  "site_updated_at": "2026-12-03 16:13（台北時間）",
+  "scope": "terms-rider-audit-2026-12-03 所列 11 筆失效條款連結",
+  "filled": [
+    {
+      "id": "00254",
+      "field": "terms_url",
+      "value": "https://www.transglobe.com.tw/transglobe_resource/leap_do/gallery/PD/1686035370742/XMB.pdf",
+      "also": [
+        "terms_status=已核實條款",
+        "terms_source=官網",
+        "terms_checked_at=2026-12-03"
+      ],
+      "source": "全球人壽官方條款 PDF（同一路徑由 http 改 https）。HTTP 200 application/pdf；首頁標題為「全球人壽新傷害醫療保險附約」，與站內名稱唯一對應。",
+      "status_unchanged": true,
+      "sale_date_unchanged": true
+    },
+    {
+      "id": "01802",
+      "field": "terms_url",
+      "value": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/1698",
+      "also": [
+        "terms_status=已核實條款",
+        "terms_source=官網",
+        "terms_checked_at=2026-12-03"
+      ],
+      "source": "第一金人壽契約條款專區將 file/DOCUMENT/1698 標為「第一金人壽一年期傷害醫療住院日額保險附約(平安御守專案)」。HTTP 200 application/pdf。",
+      "status_unchanged": true,
+      "sale_date_unchanged": true
+    },
+    {
+      "id": "01799",
+      "field": "terms_url",
+      "value": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/10800",
+      "also": [
+        "terms_status=已核實條款",
+        "terms_source=官網",
+        "terms_checked_at=2026-12-03"
+      ],
+      "source": "第一金人壽契約條款專區將 file/DOCUMENT/10800 標為「第一金人壽大吉美元豁免保險費健康保險附約」；PDF 標題相同。HTTP 200 application/pdf。",
+      "status_unchanged": true,
+      "sale_date_unchanged": true
+    },
+    {
+      "id": "01800",
+      "field": "terms_url",
+      "value": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/10798",
+      "also": [
+        "terms_status=已核實條款",
+        "terms_source=官網",
+        "terms_checked_at=2026-12-03"
+      ],
+      "source": "第一金人壽契約條款專區將 file/DOCUMENT/10798 標為「第一金人壽大吉豁免保險費健康保險附約」；PDF 標題相同。HTTP 200 application/pdf。",
+      "status_unchanged": true,
+      "sale_date_unchanged": true
+    },
+    {
+      "id": "01807",
+      "field": "terms_url",
+      "value": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/10799",
+      "also": [
+        "terms_status=已核實條款",
+        "terms_source=官網",
+        "terms_checked_at=2026-12-03"
+      ],
+      "source": "第一金人壽契約條款專區將 file/DOCUMENT/10799 標為「第一金人壽順利美元豁免保險費保險附約」；PDF 標題相同。HTTP 200 application/pdf。",
+      "status_unchanged": true,
+      "sale_date_unchanged": true
+    },
+    {
+      "id": "01808",
+      "field": "terms_url",
+      "value": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/10797",
+      "also": [
+        "terms_status=已核實條款",
+        "terms_source=官網",
+        "terms_checked_at=2026-12-03"
+      ],
+      "source": "第一金人壽契約條款專區將 file/DOCUMENT/10797 標為「第一金人壽順利豁免保險費保險附約」；PDF 標題相同。HTTP 200 application/pdf。",
+      "status_unchanged": true,
+      "sale_date_unchanged": true
+    }
+  ],
+  "filled_count": 6,
+  "not_filled": [
+    {
+      "id": "32241",
+      "name": "第一金人壽一年期傷害醫療住院日額保險附約(第十四次部分變更)",
+      "reason": "官方契約條款專區將 file/DOCUMENT/1698 標為「…(平安御守專案)」，對應 01802；頁面未列出「第十四次部分變更」，不得把同一 PDF 填給 32241。"
+    },
+    {
+      "id": "37597",
+      "name": "友邦人壽增利High利率變動型終身壽險(第4次部分變更)",
+      "reason": "舊條款 PDF 路徑已 404；現行官網「保險商品契約條款」頁未列出此商品名稱，沒有可唯一對應的新官方 PDF。"
+    },
+    {
+      "id": "37622",
+      "name": "友邦人壽新世代美元利率變動型終身壽險(第2次部分變更)",
+      "reason": "同上，舊路徑 404，現行條款頁未列名。"
+    },
+    {
+      "id": "37611",
+      "name": "友邦人壽樂退699美元利率變動型還本終身保險(第5次部分變更)",
+      "reason": "同上，舊路徑 404，現行條款頁未列名。"
+    },
+    {
+      "id": "37576",
+      "name": "友邦人壽欣友相傳美元利率變動型終身壽險(第1次部分變更)",
+      "reason": "同上，舊路徑 404，現行條款頁未列名。"
+    }
+  ],
+  "product_fields_not_changed": [
+    "status",
+    "sale_date",
+    "stop_date"
+  ],
+  "notes": [
+    "未使用 tii_session.py。",
+    "新光、宏泰因 TLS 無法從本機抓官網，本批未處理缺條款。"
+  ]
+}
