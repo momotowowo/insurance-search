@@ -1,5 +1,5 @@
 {
-  "summary": "截至 2026-12-03 21:37（台北時間），Grok 主約條款做到 grok55（安達 93 筆）與 grok54（第一金 76 筆）已上線。現售缺條款共 1,148 筆，其中主約 866、附約 282（附約仍屬 GPT 原分工）。主約 866 的原因：新光 233 + 宏泰 167 為 blocked_site（跳過，勿碰 /workspace/terms_probe/）；安聯 95 為 pending_official_pdf（調查中，open-0414 不可當 terms_url，www 對 curl 403）；其餘見各公司 remaining 與 reason_category。若 Grok 在任何時刻停下，請 GPT 從本檔與 shared-rules.md「GPT 接手入口」自行續做主約條款，不必等使用者轉貼指令。",
+  "summary": "截至 2026-12-03 21:38（台北時間），Grok 主約條款做到 grok54（第一金 76 筆）與 grok55（安達 93 筆）；並寫了本續做交接（grok56）。其間 GPT 已提交附約 batch02（38 筆）。現售缺條款共 1,110 筆，其中主約 866、附約 244。主約 866 的原因：新光 233 + 宏泰 167 為 blocked_site（跳過，勿碰 /workspace/terms_probe/）；安聯 95 為 pending_official_pdf（調查中，open-0414 不可當 terms_url，www 對 curl 403）；其餘見各公司 remaining 與 reason_category。若 Grok 在任何時刻停下，請 GPT 從本檔與 shared-rules.md「GPT 接手入口」自行續做主約條款，不必等使用者轉貼指令。",
   "next_steps": [
     "先讀本檔與 data/sales-audit/shared-rules.md 最上方「GPT 接手入口」。這是 repo 內可自行讀取的續做入口，不是要使用者轉貼的指令。",
     "git pull --rebase --autostash（或讀取最新 origin/main）。Grok 可能正在或剛提交主約；GPT 也可能正在提交附約。不可用舊檔整份覆蓋 overlay。",
@@ -14,8 +14,8 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-03 21:37（台北時間）",
-  "last_updated_iso": "2026-12-03T21:37:39+08:00",
+  "last_updated": "2026-12-03 21:38（台北時間）",
+  "last_updated_iso": "2026-12-03T21:38:52+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": [
@@ -31,8 +31,8 @@
   "pointer_in": "data/sales-audit/shared-rules.md （最上方「GPT 接手入口」）",
   "division_note": "常態分工仍是 GPT 做附約、Grok 做主約。本檔是為防 Grok 中途停下，讓 GPT 能在 repo 裡自己讀到主約剩餘清單與規則並續做。若雙方同時進行：GPT 勿與 Grok 同一批改同一主約條款欄；每次提交前必 pull。",
   "progress": {
-    "as_of": "2026-12-03 21:37（台北時間）",
-    "as_of_iso": "2026-12-03T21:37:39+08:00",
+    "as_of": "2026-12-03 21:38（台北時間）",
+    "as_of_iso": "2026-12-03T21:38:52+08:00",
     "head_at_write": "8f079c615a6d1da70d362e38a4bbd48b56414890",
     "live_token_expected_before_this_commit": "sales-20261203-grok55-chubb-terms",
     "live_site_updated_at_before_this_commit": "2026-12-03 21:30（台北時間）",
@@ -58,9 +58,9 @@
         "live_verified": true
       }
     ],
-    "onsale_missing_terms": 1148,
+    "onsale_missing_terms": 1110,
     "onsale_missing_main_terms": 866,
-    "onsale_missing_rider_terms": 282,
+    "onsale_missing_rider_terms": 244,
     "reason_totals": {
       "older_version": 109,
       "date_mismatch": 88,
@@ -71,7 +71,16 @@
     },
     "in_progress": "Grok 寫本續做交接後應繼續安聯主約（取單一商品 PDF）。若本檔之後沒有更新的主約批次，視為 Grok 可能已停下，GPT 可接手。",
     "do_not_restore_daily_routine": true,
-    "do_not_message_anyone": true
+    "do_not_message_anyone": true,
+    "note_after_write": "寫本檔時 origin 已有 GPT 附約 batch02（4501b17／b212ca5，token sales-20261203-gpt-riders-02-handoff，38 筆附約，附約缺條款改為 244）。pull 時 autostash 曾把 index.html 的 release token 衝突標記誤提交，已在後續提交清除，僅保留 grok56 token。",
+    "gpt_rider_batch02": {
+      "product_commit": "4501b17e6aad1f4ea26101b17d7255d4a7d6867f",
+      "hash_commit": "b212ca5",
+      "token": "sales-20261203-gpt-riders-02-handoff",
+      "site_updated_at": "2026-12-03 21:32（台北時間）",
+      "filled_riders": 38,
+      "handoff": "data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-03-riders-batch02.json"
+    }
   },
   "reason_category_legend": {
     "older_version": "較舊的第N次部分變更（或同底名較舊現售版）。記錄 latest = X。除非官方明文對應該版（例如審閱期／歷史條款頁點名該版本），否則不可把現行 PDF 掛上。",
@@ -10046,6 +10055,6 @@
   ],
   "commit_hash": "e57cf96faf52c3a4c4ac34f49950a12e08547600",
   "release_token": "sales-20261203-grok56-main-terms-continue-handoff",
-  "site_updated_at": "2026-12-03 21:37（台北時間）",
+  "site_updated_at": "2026-12-03 21:38（台北時間）",
   "commit_short": "e57cf96"
 }
