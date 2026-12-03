@@ -1,0 +1,43 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-04-latest-only-terms-gaps",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-04 07:35（台北時間）",
+  "handoff_status": "ready_to_read",
+  "user_approved": true,
+  "user_decision_ids": [
+    "t294u",
+    "t296u",
+    "t297u",
+    "t298u",
+    "t300u",
+    "t301u",
+    "t304u"
+  ],
+  "user_messages": "t304u：只要有最新版的就行了，舊版的就不用理他。",
+  "title": "t304u：只計家族最新版缺條款；較舊第 N 次移出缺口（本批不改商品）",
+  "audit_path": "data/sales-audit/terms-gap-latest-only-2026-12-04.json",
+  "continuation_path": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-main-terms-continue.json",
+  "division_note": "Grok 只改主約條款四欄（本批未改商品）。GPT 做附約條款與主約的官方附約連結。兩邊都只補最新一版；舊版不列入缺口。",
+  "fields_changed": [],
+  "site_change_count": 0,
+  "latest_missing_main": 446,
+  "latest_missing_rider": 31,
+  "ignored_older_main": 279,
+  "ignored_older_rider": 79,
+  "reason_counts_main": {
+    "blocked_site": 297,
+    "not_officially_listed": 96,
+    "date_mismatch": 51,
+    "shared_page": 2
+  },
+  "reason_counts_rider": {
+    "blocked_site": 8,
+    "not_officially_listed": 23
+  },
+  "commit_hash": null,
+  "commit_short": null,
+  "release_token": "sales-20261204-grok62-latest-only-gaps",
+  "site_updated_at": "2026-12-04 07:35（台北時間）",
+  "action_required": "請讀 shared-rules.md「GPT 接手入口」與續做 JSON。附約也只補最新版；ignored_older_versions.rider 不要再當待辦。不要改 grok60 已填的 43 筆遠雄主約條款，除非有更新官方檔。"
+}
