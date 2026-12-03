@@ -1,21 +1,21 @@
 {
-  "summary": "截至 2026-12-03 21:38（台北時間），Grok 主約條款做到 grok54（第一金 76 筆）與 grok55（安達 93 筆）；並寫了本續做交接（grok56）。其間 GPT 已提交附約 batch02（38 筆）。現售缺條款共 1,110 筆，其中主約 866、附約 244。主約 866 的原因：新光 233 + 宏泰 167 為 blocked_site（跳過，勿碰 /workspace/terms_probe/）；安聯 95 為 pending_official_pdf（調查中，open-0414 不可當 terms_url，www 對 curl 403）；其餘見各公司 remaining 與 reason_category。若 Grok 在任何時刻停下，請 GPT 從本檔與 shared-rules.md「GPT 接手入口」自行續做主約條款，不必等使用者轉貼指令。",
+  "summary": "截至 2026-12-03 21:53（台北時間），Grok 主約最近一批是 grok57 安聯 86 筆（terms_url 為 es.allianz.com.tw FileDownload GUID，不是 open-0414.aspx）。此前 grok54 第一金 76、grok55 安達 93 已上線。現售缺條款共 1018 筆，其中主約 780、附約 238（附約仍屬 GPT）。安聯主約仍缺 9，皆 date_mismatch。下一優先：元大剩餘，再友邦、遠雄、三商、南山、國泰、台灣、凱基、保誠、富邦等。新光 233 + 宏泰 167 為 blocked_site，跳過。若 Grok 停下，請 GPT 從本檔與 shared-rules.md「GPT 接手入口」自行續做主約，不必等使用者轉貼指令。",
   "next_steps": [
-    "先讀本檔與 data/sales-audit/shared-rules.md 最上方「GPT 接手入口」。這是 repo 內可自行讀取的續做入口，不是要使用者轉貼的指令。",
-    "git pull --rebase --autostash（或讀取最新 origin/main）。Grok 可能正在或剛提交主約；GPT 也可能正在提交附約。不可用舊檔整份覆蓋 overlay。",
-    "若 Grok 已停止、要接手主約條款：只改現售主約的 terms_url、terms_status=已核實條款、terms_source=官網、terms_checked_at（當天台北日）。不改 status、銷售日、附約商品、data/riders/{slug} 與 manifest。",
-    "建議順序：安聯（先完成單一商品 PDF，不可把 open-0414.aspx 當 terms_url）→ 元大剩餘 → 友邦剩餘 → 南山、國泰、台灣、凱基、保誠、遠雄、三商美邦、合庫、巴黎、全球、富邦、第一金／安達剩餘、其他。跳過新光、宏泰；中國人壽在 TLS 恢復前不要強行補。",
-    "第二輪才處理 older_version：必須有官方明文點名該版本（審閱期／歷史條款頁等），否則維持不掛檔。",
-    "只在官方網域、名稱+版本唯一對上、HTTP 200 且檔案為 %PDF、最近公司備查或逕修／依函修正日等於銷售日（最新現售）時填入。允許的字形轉換見 shared-rules 與本檔 matching_rules。",
-    "每家公司單獨提交：先 pull，只改該批主約條款四欄，兩個 overlay 的 meta.site_updated_at 改為當下台北時間 YYYY-MM-DD HH:MM（台北時間），不要改 fetched_at，index.html release token 往上加，寫 audit 與 per-batch grok-to-gpt（或 gpt-to-grok）handoff，跑 /workspace/insurance-test-venv/bin/python /workspace/test_insurance_rules.py 與 test_company_official.py（忽略既有 test_new_products.py 失敗）。商品提交與 commit_hash 補登分兩次。不 force push。確認 GitHub Pages token 與標頭時間。",
-    "每一批之後必須更新本檔（本路徑，不要另開一份）的 summary、next_steps、progress、remaining 清單與 last_updated，並更新 shared-rules.md「GPT 接手入口」的時間與進度。再提交。"
+    "先讀本檔與 data/sales-audit/shared-rules.md 最上方「GPT 接手入口」。",
+    "git pull --rebase（工作區先提交或清理乾淨，避免 --autostash 把 index.html token 打出衝突標記）。不可用舊檔整份覆蓋 overlay。",
+    "若接手主約：只改現售主約條款四欄。不要改附約商品或附約連結。",
+    "建議順序：元大剩餘 → 友邦剩餘 → 遠雄、三商美邦、南山、國泰、台灣、凱基、保誠、富邦、第一金／安達／安聯剩餘、其他。跳過新光、宏泰；中國人壽 TLS 恢復前不要強行補。安聯剩餘 9 筆須另有文號日相符的官方檔才可填。",
+    "第二輪才處理 older_version：必須有官方明文點名該版本。",
+    "官方網域、名稱+版本唯一、200/%PDF、最近公司備查或依函修訂日等於銷售日。安聯不可把 open-0414.aspx 當 terms_url。",
+    "每家單獨提交；stamp 兩個 overlay、token 往上加、測試、push，確認 Pages 且 index.html 無衝突標記。",
+    "每一批之後更新本檔（同一路徑）與 shared-rules.md 接手入口的時間與進度，再提交。"
   ],
   "handoff_id": "grok-to-gpt-2026-12-03-main-terms-continue",
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-03 21:38（台北時間）",
-  "last_updated_iso": "2026-12-03T21:38:52+08:00",
+  "last_updated": "2026-12-03 21:53（台北時間）",
+  "last_updated_iso": "2026-12-03T21:53:40+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": [
@@ -31,8 +31,8 @@
   "pointer_in": "data/sales-audit/shared-rules.md （最上方「GPT 接手入口」）",
   "division_note": "常態分工仍是 GPT 做附約、Grok 做主約。本檔是為防 Grok 中途停下，讓 GPT 能在 repo 裡自己讀到主約剩餘清單與規則並續做。若雙方同時進行：GPT 勿與 Grok 同一批改同一主約條款欄；每次提交前必 pull。",
   "progress": {
-    "as_of": "2026-12-03 21:38（台北時間）",
-    "as_of_iso": "2026-12-03T21:38:52+08:00",
+    "as_of": "2026-12-03 21:53（台北時間）",
+    "as_of_iso": "2026-12-03T21:53:40+08:00",
     "head_at_write": "8f079c615a6d1da70d362e38a4bbd48b56414890",
     "live_token_expected_before_this_commit": "sales-20261203-grok55-chubb-terms",
     "live_site_updated_at_before_this_commit": "2026-12-03 21:30（台北時間）",
@@ -56,20 +56,27 @@
         "token": "sales-20261203-grok55-chubb-terms",
         "site_updated_at": "2026-12-03 21:30（台北時間）",
         "live_verified": true
+      },
+      {
+        "batch": "grok57",
+        "company": "安聯人壽",
+        "filled": 86,
+        "token": "sales-20261203-grok57-allianz-terms",
+        "site_updated_at": "2026-12-03 21:53（台北時間）",
+        "live_verified": false
       }
     ],
-    "onsale_missing_terms": 1110,
-    "onsale_missing_main_terms": 866,
-    "onsale_missing_rider_terms": 244,
+    "onsale_missing_terms": 1018,
+    "onsale_missing_main_terms": 780,
+    "onsale_missing_rider_terms": 238,
     "reason_totals": {
       "older_version": 109,
-      "date_mismatch": 88,
-      "blocked_site": 408,
       "not_officially_listed": 165,
       "shared_page": 1,
-      "pending_official_pdf": 95
+      "date_mismatch": 97,
+      "blocked_site": 408
     },
-    "in_progress": "Grok 寫本續做交接後應繼續安聯主約（取單一商品 PDF）。若本檔之後沒有更新的主約批次，視為 Grok 可能已停下，GPT 可接手。",
+    "in_progress": "Grok 剛完成 grok57 安聯 86 筆，下一步元大剩餘。若本檔之後沒有更新的主約批次且工作停住，GPT 可接手。",
     "do_not_restore_daily_routine": true,
     "do_not_message_anyone": true,
     "note_after_write": "寫本檔時 origin 已有 GPT 附約 batch02（4501b17／b212ca5，token sales-20261203-gpt-riders-02-handoff，38 筆附約，附約缺條款改為 244）。pull 時 autostash 曾把 index.html 的 release token 衝突標記誤提交，已在後續提交清除，僅保留 grok56 token。",
@@ -178,15 +185,16 @@
       "notes": "先對最新現售；4 筆未列者再搜官方域名精確商品名+條款 PDF。"
     },
     "安聯人壽": {
-      "status": "Grok 在 t296u 調查中途被改為先寫本交接。95 筆尚未補。",
+      "status": "grok57 已補 86 筆最新主約（FileDownload GUID PDF）。仍缺 9，皆文號日與銷售日不一致。",
       "sources": [
-        "https://es.allianz.com.tw/customer/companyInfo/publicInfo/open-0414.aspx （curl 200，約 230 列；「連結」為 ASP.NET __doPostBack，不得把此頁 URL 當作 terms_url）",
-        "https://www.allianz.com.tw/zh_TW/about-us/company/public-info.html （4-14 契約條款；curl 對 www 為 Cloudflare 403「Just a moment」；WebFetch 可讀文字但未帶出個別 PDF href）",
-        "https://www.allianz.com.tw/content/dam/onemarketing/aztw/allianzcomtw/zh_tw/download/… （已知批註／商品 PDF 路徑型；www 對 curl 常 403，可試 WebFetch）",
-        "https://www.allianz.com.tw/robots.txt （200，sitemap: https://www.allianz.com.tw/sitemap.xml 但 sitemap 對 curl 403）"
+        "https://es.allianz.com.tw/customer/companyInfo/publicInfo/open-0414.aspx （僅索引，不可當 terms_url）",
+        "https://es.allianz.com.tw/partner/FileDownload/FileDownload.aspx?GUID={guid}"
       ],
-      "mid_investigation": "已解析 open-0414 主約名稱（投資型壽險 39、投資型年金 32、傳統型主約 34）；PDF 實際位址尚未從 postback 或 www 商品專頁取出。下一步：用 WebFetch／其他官方商品專頁或 4-14 子頁取得「單一商品 PDF URL」（官方網域、唯一對上、200/PDF），不可把 open-0414.aspx 本身填入 terms_url。不要用 postback 當穩定 terms_url。",
-      "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/allianz/"
+      "url_pattern": "https://es.allianz.com.tw/partner/FileDownload/FileDownload.aspx?GUID={guid}",
+      "audit": "data/sales-audit/grok-allianz-terms-2026-12-03.json",
+      "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-allianz-terms.json",
+      "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/allianz/",
+      "notes": "www.allianz.com.tw 對 curl 仍為 Cloudflare 403。GUID 無 cookie 可下載；同一商品偶有不同 GUID 對到同一 PDF 雜湊。"
     },
     "富邦人壽": {
       "status": "官方 401 條款清單對最新缺檔主約 0 筆唯一命中；25 筆較舊版本、57 筆未列。無產品提交。",
@@ -305,1084 +313,29 @@
     "shared_rules": "data/sales-audit/shared-rules.md",
     "working_evidence_not_in_repo": "/workspace/terms-fill-20261203/（勿提交；勿碰 /workspace/terms_probe/）"
   },
-  "remaining_main_total": 866,
+  "remaining_main_total": 780,
   "remaining_by_company_counts": {
-    "新光人壽": 233,
-    "宏泰人壽": 167,
-    "安聯人壽": 95,
-    "富邦人壽": 82,
-    "三商美邦人壽": 46,
-    "遠雄人壽": 44,
-    "第一金人壽": 41,
     "元大人壽": 38,
     "友邦人壽": 32,
-    "安達國際人壽": 31,
-    "保誠人壽": 29,
-    "中國人壽": 8,
-    "台灣人壽": 4,
-    "合作金庫人壽": 4,
-    "全球人壽": 3,
-    "凱基人壽": 3,
-    "法國巴黎人壽": 3,
+    "南山人壽": 1,
     "國泰人壽": 2,
-    "南山人壽": 1
+    "台灣人壽": 4,
+    "凱基人壽": 3,
+    "保誠人壽": 29,
+    "遠雄人壽": 44,
+    "三商美邦人壽": 46,
+    "合作金庫人壽": 4,
+    "法國巴黎人壽": 3,
+    "全球人壽": 3,
+    "富邦人壽": 82,
+    "第一金人壽": 41,
+    "安達國際人壽": 31,
+    "安聯人壽": 9,
+    "中國人壽": 8,
+    "新光人壽": 233,
+    "宏泰人壽": 167
   },
   "remaining_mains_by_company": [
-    {
-      "insurer": "安聯人壽",
-      "remaining_main": 95,
-      "reason_counts": {
-        "pending_official_pdf": 95
-      },
-      "skipped": false,
-      "items": [
-        {
-          "id": "30209",
-          "name": "安聯人壽樂齡長青癌症定期健康保險(第1次部分變更)",
-          "sale_date": "2024-02-07",
-          "N": 1,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30287",
-          "name": "安聯人壽新薪滿意築定期壽險",
-          "sale_date": "2024-10-01",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30288",
-          "name": "安聯人壽新薪滿意築遞減型定期壽險",
-          "sale_date": "2024-10-01",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30290",
-          "name": "安聯人壽美利添益外幣利率變動型終身壽險(113)(定額給付型)(第2次部分變更)",
-          "sale_date": "2024-12-02",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30291",
-          "name": "安聯人壽美好得利外幣利率變動型終身壽險(定額給付型)",
-          "sale_date": "2024-12-30",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30296",
-          "name": "安聯人壽新吉星報喜外幣變額年金保險(112)(第9次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 9,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30297",
-          "name": "安聯人壽新大豐收外幣變額萬能壽險(112)(第7次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 7,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30299",
-          "name": "安聯人壽新美利享福外幣利率變動型終身壽險(定額給付型)(第7次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 7,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30300",
-          "name": "安聯人壽新大豐收外幣變額年金保險(112)(第8次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 8,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30302",
-          "name": "安聯人壽寶安康終身健康保險(第7次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 7,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30305",
-          "name": "安聯人壽新吉星高照外幣變額萬能壽險(112)(第5次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 5,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30306",
-          "name": "安聯人壽豐收人生外幣變額萬能壽險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30307",
-          "name": "安聯人壽國際優越外幣變額年金保險(112)(第6次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 6,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30308",
-          "name": "安聯人壽新豐沛人生變額萬能壽險(112)(第4次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 4,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30309",
-          "name": "安聯人壽寶安心手術終身健康保險(第4次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 4,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30310",
-          "name": "安聯人壽美利好鑽外幣利率變動型養老保險(定額給付型)(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30312",
-          "name": "安聯人壽新多福多利變額年金保險(112)(第6次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 6,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30314",
-          "name": "安聯人壽金龍來利率變動型養老保險(定額給付型)(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30316",
-          "name": "安聯人壽新吉星報喜外幣變額萬能壽險(112)(第9次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 9,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30317",
-          "name": "安聯人壽寶珍多重大疾病暨特定傷病健康保險(第3次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 3,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30319",
-          "name": "安聯人壽新雙瑞豐盈外幣變額年金保險(112)(第6次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 6,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30320",
-          "name": "安聯人壽新吉星高照變額萬能壽險(112)(第4次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 4,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30321",
-          "name": "安聯人壽精算家終身壽險(第14次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 14,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30323",
-          "name": "安聯人壽新雙瑞豐盈變額年金保險(112)(第5次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 5,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30324",
-          "name": "安聯人壽豐收得利變額年金保險(112)(第7次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 7,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30325",
-          "name": "安聯人壽寶滿滿重大傷病健康保險(第3次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 3,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30326",
-          "name": "安聯人壽美利高鑽外幣利率變動型養老保險(定額給付型)(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30327",
-          "name": "安聯人壽新豐沛人生外幣變額年金保險(112)(第6次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 6,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30328",
-          "name": "安聯人壽新多福多利外幣變額年金保險(112)(第7次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 7,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30330",
-          "name": "安聯人壽美年滿鑽外幣利率變動型養老保險(定額給付型)(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30331",
-          "name": "安聯人壽新豐沛人生變額年金保險(112)(第5次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 5,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30332",
-          "name": "安聯人壽豐收得利外幣變額年金保險(112)(第8次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 8,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30333",
-          "name": "安聯人壽豐收得利外幣變額萬能壽險(112)(第7次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 7,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30334",
-          "name": "安聯人壽美年永恆外幣利率變動型養老保險(定額給付型)(第3次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 3,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30335",
-          "name": "安聯人壽新六六大順外幣變額年金保險(112)(第7次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 7,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30337",
-          "name": "安聯人壽新多福多利外幣變額萬能壽險(112)(第6次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 6,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30340",
-          "name": "安聯人壽滿鑫人生外幣變額年金保險(第5次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 5,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30341",
-          "name": "安聯人壽智聯人生外幣變額年金保險(110)(第9次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 9,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30342",
-          "name": "安聯人壽好鑫人生外幣變額年金保險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30343",
-          "name": "安聯人壽新趨勢變額遞延年金保險(112)(第31次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 31,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30345",
-          "name": "安聯人壽鑫利多變額年金保險(112)(第11次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 11,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30346",
-          "name": "安聯人壽超贏家100外幣變額年金保險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30348",
-          "name": "安聯人壽吉利發發外幣變額年金保險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30349",
-          "name": "安聯人壽豐收得利變額萬能壽險(112)(第6次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 6,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30350",
-          "name": "安聯人壽新多福多利變額萬能壽險(112)(第5次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 5,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30351",
-          "name": "安聯人壽世界優越外幣變額萬能壽險(112)(第5次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 5,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30353",
-          "name": "安聯人壽新雙瑞豐盈變額萬能壽險(112)(第4次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 4,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30354",
-          "name": "安聯人壽新雙瑞豐盈外幣變額萬能壽險(112)(第5次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 5,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30356",
-          "name": "安聯人壽新六六大順外幣變額萬能壽險(112)(第6次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 6,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30358",
-          "name": "安聯人壽新豐沛人生外幣變額萬能壽險(112)(第5次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 5,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30359",
-          "name": "安聯人壽豐收人生變額萬能壽險(第1次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 1,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30361",
-          "name": "安聯人壽定期壽險(第17次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 17,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30362",
-          "name": "安聯人壽萬世福終身壽險(第19部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30363",
-          "name": "安聯人壽大守護不分紅定期壽險(110)(第17次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 17,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30364",
-          "name": "安聯人壽好鑫人生外幣變額萬能壽險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30365",
-          "name": "安聯人壽吉利發發外幣變額萬能壽險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30370",
-          "name": "安聯人壽星采可期外幣變額萬能壽險(112)(第3次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 3,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30371",
-          "name": "安聯人壽星采可期變額萬能壽險(112)(第3次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 3,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30372",
-          "name": "安聯人壽超贏家100外幣變額萬能壽險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30373",
-          "name": "安聯人壽好鑫人生變額萬能壽險(第2次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 2,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30377",
-          "name": "安聯人壽滿鑫人生外幣變額萬能壽險(第5次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 5,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30378",
-          "name": "安聯人壽滿鑫人生變額萬能壽險(第4次部分變更)",
-          "sale_date": "2025-01-01",
-          "N": 4,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30384",
-          "name": "安聯人壽富貴滿滿外幣變額萬能壽險(第3次部分變更)",
-          "sale_date": "2025-01-20",
-          "N": 3,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30385",
-          "name": "安聯人壽真享退變額年金保險",
-          "sale_date": "2025-02-14",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30386",
-          "name": "安聯人壽意起平安傷害暨兒童傷害失能保險",
-          "sale_date": "2025-03-31",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30387",
-          "name": "安聯人壽美利滿滿外幣利率變動型終身壽險(定額給付型)",
-          "sale_date": "2025-04-01",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30388",
-          "name": "安聯人壽安勝人生癌症定期健康保險",
-          "sale_date": "2025-05-15",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30391",
-          "name": "安聯人壽美利尊享外幣利率變動型終身壽險(定額給付型)",
-          "sale_date": "2025-11-17",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30392",
-          "name": "安聯人壽美利滙盈外幣利率變動型終身壽險(定額給付型)",
-          "sale_date": "2025-11-17",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30393",
-          "name": "安聯人壽鑫好得利外幣利率變動型終身壽險(定額給付型)",
-          "sale_date": "2025-12-17",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30394",
-          "name": "安聯人壽美利永存外幣利率變動型終身壽險(定額給付型)",
-          "sale_date": "2025-12-17",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30397",
-          "name": "安聯人壽10來旺外幣變額萬能壽險(112)(第8次部分變更)",
-          "sale_date": "2026-01-01",
-          "N": 8,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30399",
-          "name": "安聯人壽美利久久外幣利率變動型終身壽險(定額給付型)(第1次部分變更)",
-          "sale_date": "2026-03-01",
-          "N": 1,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30401",
-          "name": "安聯人壽珍愛馨癌症定期健康保險(第1次部分變更)",
-          "sale_date": "2026-04-23",
-          "N": 1,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30402",
-          "name": "安聯人壽富享寰宇外幣利率變動型終身壽險(定額給付型)",
-          "sale_date": "2026-05-01",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30403",
-          "name": "安聯人壽長青守護傷害保險",
-          "sale_date": "2026-05-15",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30404",
-          "name": "安聯人壽鈔創薪變額年金保險",
-          "sale_date": "2026-05-29",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30405",
-          "name": "安聯人壽滙紅享富外幣終身壽險(定額給付型)",
-          "sale_date": "2026-07-01",
-          "N": 0,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30406",
-          "name": "安聯人壽璀璨人生外幣變額萬能壽險(112)(第6次部分變更)",
-          "sale_date": "2026-08-03",
-          "N": 6,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30408",
-          "name": "安聯人壽新大豐收變額萬能壽險(112)(第7次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 7,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30409",
-          "name": "安聯人壽新吉星報喜變額萬能壽險(112)(第10次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 10,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30410",
-          "name": "安聯人壽璀璨人生變額萬能壽險(112)(第7次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 7,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30411",
-          "name": "安聯人壽超優越變額年金保險(112)(第6次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 6,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30412",
-          "name": "安聯人壽超贏家100變額萬能壽險(第4次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 4,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30413",
-          "name": "安聯人壽新大豐收變額年金保險(112)(第8次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 8,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30414",
-          "name": "安聯人壽富貴滿滿變額萬能壽險(第4次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 4,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30415",
-          "name": "安聯人壽新六六大順變額年金保險(112)(第8次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 8,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30416",
-          "name": "安聯人壽吉利發發變額萬能壽險(第3次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 3,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30417",
-          "name": "安聯人壽新吉星報喜變額年金保險(112)(第10次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 10,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30418",
-          "name": "安聯人壽10來旺變額萬能壽險(112)(第8次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 8,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30419",
-          "name": "安聯人壽新六六大順變額萬能壽險(112)(第7次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 7,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30420",
-          "name": "安聯人壽享樂多多變額萬能壽險(112)(第6次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 6,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30421",
-          "name": "安聯人壽金卓越變額萬能壽險(112)(第5次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 5,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30422",
-          "name": "安聯人壽吉利發發變額年金保險(第3次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 3,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        },
-        {
-          "id": "30423",
-          "name": "安聯人壽超贏家100變額年金保險(第4次部分變更)",
-          "sale_date": "2026-08-31",
-          "N": 4,
-          "reason_category": "pending_official_pdf",
-          "reason": "尚待從官方取得「可作為 terms_url 的單檔 PDF」。open-0414.aspx 為共享清單（連結為 ASP.NET postback，不得單獨當作 terms_url）；www.allianz.com.tw 對 curl 為 Cloudflare 403，WebFetch 可讀部分頁面。調查進行中，未完成核對。",
-          "latest_id": null,
-          "latest_name": null,
-          "last_wenhao": null
-        }
-      ]
-    },
     {
       "insurer": "元大人壽",
       "remaining_main": 38,
@@ -5531,6 +4484,88 @@
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
+        }
+      ]
+    },
+    {
+      "insurer": "安聯人壽",
+      "remaining_main": 9,
+      "reason_counts": {
+        "date_mismatch": 9
+      },
+      "skipped": false,
+      "items": [
+        {
+          "id": "30209",
+          "name": "安聯人壽樂齡長青癌症定期健康保險(第1次部分變更)",
+          "sale_date": "2024-02-07",
+          "reason_category": "date_mismatch",
+          "reason": "官方現行 PDF 最近公司備查或依函修訂日 2023-09-28 早於銷售日 2024-02-07，視為官方檔尚未涵蓋此部分變更，未掛檔。",
+          "last_wenhao": "2023-09-28"
+        },
+        {
+          "id": "30308",
+          "name": "安聯人壽新豐沛人生變額萬能壽險(112)(第4次部分變更)",
+          "sale_date": "2025-01-01",
+          "reason_category": "date_mismatch",
+          "reason": "官方現行 PDF 最近公司備查或依函修訂日 2026-10-30 晚於銷售日 2025-01-01，可能是更新版，不可掛到此第N次，未掛檔。",
+          "last_wenhao": "2026-10-30"
+        },
+        {
+          "id": "30327",
+          "name": "安聯人壽新豐沛人生外幣變額年金保險(112)(第6次部分變更)",
+          "sale_date": "2025-01-01",
+          "reason_category": "date_mismatch",
+          "reason": "官方現行 PDF 最近公司備查或依函修訂日 2026-10-30 晚於銷售日 2025-01-01，可能是更新版，不可掛到此第N次，未掛檔。",
+          "last_wenhao": "2026-10-30"
+        },
+        {
+          "id": "30331",
+          "name": "安聯人壽新豐沛人生變額年金保險(112)(第5次部分變更)",
+          "sale_date": "2025-01-01",
+          "reason_category": "date_mismatch",
+          "reason": "官方現行 PDF 最近公司備查或依函修訂日 2026-10-30 晚於銷售日 2025-01-01，可能是更新版，不可掛到此第N次，未掛檔。",
+          "last_wenhao": "2026-10-30"
+        },
+        {
+          "id": "30358",
+          "name": "安聯人壽新豐沛人生外幣變額萬能壽險(112)(第5次部分變更)",
+          "sale_date": "2025-01-01",
+          "reason_category": "date_mismatch",
+          "reason": "官方現行 PDF 最近公司備查或依函修訂日 2026-10-30 晚於銷售日 2025-01-01，可能是更新版，不可掛到此第N次，未掛檔。",
+          "last_wenhao": "2026-10-30"
+        },
+        {
+          "id": "30397",
+          "name": "安聯人壽10來旺外幣變額萬能壽險(112)(第8次部分變更)",
+          "sale_date": "2026-01-01",
+          "reason_category": "date_mismatch",
+          "reason": "官方現行 PDF 最近公司備查或依函修訂日 2025-01-01 早於銷售日 2026-01-01，視為官方檔尚未涵蓋此部分變更，未掛檔。",
+          "last_wenhao": "2025-01-01"
+        },
+        {
+          "id": "30399",
+          "name": "安聯人壽美利久久外幣利率變動型終身壽險(定額給付型)(第1次部分變更)",
+          "sale_date": "2026-03-01",
+          "reason_category": "date_mismatch",
+          "reason": "官方現行 PDF 最近公司備查或依函修訂日 2024-12-02 早於銷售日 2026-03-01，視為官方檔尚未涵蓋此部分變更，未掛檔。",
+          "last_wenhao": "2024-12-02"
+        },
+        {
+          "id": "30401",
+          "name": "安聯人壽珍愛馨癌症定期健康保險(第1次部分變更)",
+          "sale_date": "2026-04-23",
+          "reason_category": "date_mismatch",
+          "reason": "官方現行 PDF 最近公司備查或依函修訂日 2025-10-31 早於銷售日 2026-04-23，視為官方檔尚未涵蓋此部分變更，未掛檔。",
+          "last_wenhao": "2025-10-31"
+        },
+        {
+          "id": "30406",
+          "name": "安聯人壽璀璨人生外幣變額萬能壽險(112)(第6次部分變更)",
+          "sale_date": "2026-08-03",
+          "reason_category": "date_mismatch",
+          "reason": "官方現行 PDF 最近公司備查或依函修訂日 2024-01-01 早於銷售日 2026-08-03，視為官方檔尚未涵蓋此部分變更，未掛檔。",
+          "last_wenhao": "2024-01-01"
         }
       ]
     },
@@ -10054,7 +9089,7 @@
     }
   ],
   "commit_hash": "e57cf96faf52c3a4c4ac34f49950a12e08547600",
-  "release_token": "sales-20261203-grok56-main-terms-continue-handoff",
-  "site_updated_at": "2026-12-03 21:38（台北時間）",
+  "release_token": "sales-20261203-grok57-allianz-terms",
+  "site_updated_at": "2026-12-03 21:53（台北時間）",
   "commit_short": "e57cf96"
 }
