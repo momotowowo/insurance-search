@@ -363,7 +363,8 @@
         "next_step": "使用者開 TII 工作階段後，用 detail 核對 11/26 之後的國泰／富邦現售與待開賣（含 44282、44141、44139、44140）。不要跑裸 tii_session.py／submit／unlock，不要覆蓋 tii/details。",
         "evidence_rules": "須官方或 TII 明文；不一致只記錄。"
       }
-    ]
+    ],
+    "product_commit": "875b8a59e117f386b92b17ab6efeda01d7e008e2"
   },
   "handoff_id": "grok-to-gpt-2026-12-03-main-terms-continue",
   "from": "Grok",
@@ -432,6 +433,16 @@
         "product_commit": "2b877296ab9253de520e495160f71d36496e5e51",
         "hash_commit": "",
         "note": "剩餘主約再掃官方契約條款 API。12 筆最新版文號日相符已補；仍缺 26。"
+      },
+      {
+        "batch": "grok59",
+        "company": "(handoff only)",
+        "filled": 0,
+        "token": "sales-20261204-grok59-unfinished-handoff",
+        "site_updated_at": "2026-12-04 00:24（台北時間）",
+        "live_verified": false,
+        "product_commit": "875b8a59e117f386b92b17ab6efeda01d7e008e2",
+        "note": "把尚未完成待辦寫進 GPT 接手入口與 continuation unfinished_if_grok_gone；未改商品條款。"
       }
     ],
     "onsale_missing_terms": 913,
@@ -9348,8 +9359,8 @@
       ]
     }
   ],
-  "commit_hash": "2b877296ab9253de520e495160f71d36496e5e51",
+  "commit_hash": "875b8a59e117f386b92b17ab6efeda01d7e008e2",
   "release_token": "sales-20261204-grok59-unfinished-handoff",
   "site_updated_at": "2026-12-04 00:24（台北時間）",
-  "commit_short": "2b87729"
+  "commit_short": "875b8a5"
 }
