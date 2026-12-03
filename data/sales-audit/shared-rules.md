@@ -2,6 +2,28 @@
 
 本檔是 Grok 與 GPT 更新保險商品搜尋網站（https://momotowowo.github.io/insurance-search/ ，repo `momotowowo/insurance-search`，分支 `main`）時必須共同遵守的規則。提交前請先讀本檔。
 
+## 〇、GPT 接手入口（若 Grok 停下，從這裡續做主約條款）
+
+**不要等使用者轉貼指令。** 請直接讀 repo 裡這份續做交接（本檔只做入口，完整剩餘清單、已試來源、比對規則與提交步驟都在該 JSON，開頭有白話 `summary` 與 `next_steps`）：
+
+`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-main-terms-continue.json`
+
+### 若 Grok 停下，請依序做
+
+1. 讀上面那份 JSON 的 `summary`、`next_steps`、`matching_rules`、`commit_procedure`，以及各公司 `tried_per_company` 與 `remaining_mains_by_company`。
+2. `git pull --rebase`（或讀取最新 `origin/main`），不可用舊檔整份覆蓋。
+3. 只補現售**主約**條款四欄（`terms_url`、`terms_status`、`terms_source`、`terms_checked_at`）。不要改附約商品或附約連結，除非另依附約分工處理且不與主約同一組衝突欄位。
+4. 建議順序：安聯（必須拿到單一商品 PDF，不可把 `open-0414.aspx` 當 `terms_url`）→ 元大剩餘 → 友邦剩餘 → 南山／國泰／台灣／凱基／保誠／遠雄／三商美邦／合庫／巴黎／全球／富邦／其他剩餘。**跳過新光、宏泰**（也不要碰 `/workspace/terms_probe/`）。中國人壽在 TLS 恢復前不要強行補。
+5. 較舊「第 N 次」只有在官方明文點名該版本時才可掛檔。
+6. 每家單獨提交；兩個 overlay 的 `meta.site_updated_at` 改為當下台北時間，不要改 `fetched_at`，`index.html` release token 往上加；測試後 push，確認 Pages。
+7. **每一批之後更新上述續做 JSON**（同一路徑，更新 `summary`／`next_steps`／`progress`／剩餘清單／`last_updated`）以及本節的時間與進度，再提交。
+
+### 目前進度（請每批改這一段）
+
+- 更新時間：2026-12-03 21:37（台北時間）
+- 續做檔最後狀態：Grok 已完成 grok54 第一金 76 筆、grok55 安達 93 筆（均已上線）。現售缺條款 1,148（主約 866、附約 282）。下一優先：安聯 95 筆主約（取單一商品 PDF）。新光 233 + 宏泰 167 跳過。
+- 本交接提交 token：`sales-20261203-grok56-main-terms-continue-handoff`
+
 ## 一、發布與提交（既有規則，摘要）
 
 - 提交前先讀取最新 `main`（`git pull origin main`）。只修改自己查核的商品，不能用舊檔整份覆蓋。
