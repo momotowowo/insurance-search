@@ -1,27 +1,27 @@
 {
-  "summary": "截至 2026-12-04 06:04（台北時間），Grok 主約最新一批是 grok60 遠雄剩餘：43 筆已掛官方現售條款 PDF（termsLink UUID、最後公司備查／修正日＝銷售日）。遠雄現售主約只剩 26666 新躉繳即期年金（官方 NJD 最後備查 2020-09-28 ≠ 2026-01-01）。同批也寫入：凱基 3 與保誠 29 再查均 0 填（保誠 pdd_info5-1.pdf 與 grok49 檔案雜湊相同）；國泰 10494 改列 date_mismatch。現售缺條款共 835 筆（主約 725、附約 110；附約屬 GPT，已含其 batch09 等）。下一優先主約：三商美邦 46 → 富邦 82 → 安聯剩餘 9 → 其他剩餘 → 較舊第 N 次第二輪。跳過新光 233、宏泰 167、中國人壽 8（egress／TLS）。完整未完清單見本檔 unfinished_if_grok_gone 與 remaining_mains_by_company。",
+  "summary": "截至 2026-12-04 06:12（台北時間），Grok 主約可唯一掛檔的部分已做到無法再唯一配對為止。最近產品批是 grok60 遠雄 43 筆已上線。其後再查：凱基 3、保誠 29、三商美邦 46、富邦 82 最新未列、安聯剩餘 9、以及約 109 筆較舊第 N 次第二輪，皆 0 筆可唯一填（三商 blob 仍不穩或未列；富邦 401 筆清單仍無這 57 個底名且本輪 TLS 不穩；安聯 9 仍文號日不符；較舊版在已查的官方清單都沒有明文「第N次」品名）。現售缺條款共 835 筆（主約 725、附約 110；附約屬 GPT，已含 batch10）。跳過新光 233、宏泰 167、中國人壽 8（egress／TLS）。完整未完清單見 unfinished_if_grok_gone 與 remaining_mains_by_company。",
   "next_steps": [
-    "先讀本檔 unfinished_if_grok_gone、summary、matching_rules、commit_procedure，以及 data/sales-audit/shared-rules.md 最上方「GPT 接手入口」的同名小節。",
+    "先讀本檔 unfinished_if_grok_gone、summary、matching_rules、commit_procedure，以及 data/sales-audit/shared-rules.md 最上方「GPT 接手入口」。",
     "git pull --rebase（工作區先提交或清理乾淨，避免 --autostash 把 index.html token 打出衝突標記）。不可用舊檔整份覆蓋 overlay。",
     "若接手主約：只改現售主約條款四欄。不要改附約商品或附約連結。",
-    "建議順序：三商美邦 46 → 富邦 82 → 安聯剩餘 9（不可把 open-0414.aspx 當 terms_url）→ 第一金／安達／元大／友邦／南山／合庫／巴黎／全球／國泰／台灣／凱基／保誠剩餘 → 遠雄僅剩 26666（文號日不符）。跳過新光、宏泰；中國人壽在 TLS／egress 恢復前不要強行補。",
-    "第二輪才處理 older_version：必須有官方明文點名該版本。",
-    "銷售日、狀態衝突、臺銀 JF、每日查核等見 unfinished_if_grok_gone，不要猜填；每日例行任務仍暫停。",
+    "目前已查過、尚無可唯一配對的剩餘主約：三商美邦 46、富邦 82、安聯 9、保誠 29、凱基 3、國泰 2、台灣 4、第一金 41、安達 31、元大 26、友邦 32、南山 1、合庫 4、巴黎 3、全球 3、遠雄 1（26666 文號日不符）。只有出現新的官方唯一檔且文號日＝銷售日時才再填。",
+    "較舊第 N 次約 109 筆：必須有官方明文點名該版本才可掛。已查的富邦／遠雄／元大現行清單沒有「第N次」品名。",
+    "跳過新光、宏泰；中國人壽在 TLS／egress 恢復前不要強行補。每日例行任務仍暫停。",
     "每家單獨提交；stamp 兩個 overlay、token 往上加、測試、push，確認 Pages 且 index.html 無衝突標記。",
     "每一批之後更新本檔（同一路徑，含 unfinished_if_grok_gone）與 shared-rules.md 接手入口，再提交。"
   ],
   "unfinished_if_grok_gone": {
     "title": "Grok 尚未完成／若 Grok 消失由 GPT 接手",
-    "as_of": "2026-12-04 06:04（台北時間）",
-    "as_of_iso": "2026-12-04T06:04:13+08:00",
-    "head_at_write": "944186eefc840c77f4f3da8b5f17c36cac38a4fc",
-    "intro": "Grok 若消失，請從這裡接手主約條款。最新進度：grok60 已補遠雄 43 筆，遠雄只剩 26666。下一優先：三商美邦 46。跳過新光／宏泰／中國人壽。附約屬 GPT。",
+    "as_of": "2026-12-04 06:12（台北時間）",
+    "as_of_iso": "2026-12-04T06:12:24+08:00",
+    "head_at_write": "9836f1adcf6fd022f0cfd3117b3cad9e6b5aa75d",
+    "intro": "Grok 若消失，請從這裡接手。主約可唯一掛檔的部分 grok 已做到無法再唯一配對（最近產品批 grok60 遠雄 43）。剩餘主約須等新的官方唯一檔。下一可做的是附約（屬 GPT）或等官網／egress 更新。跳過新光／宏泰／中國人壽。",
     "id_lists": "現售缺條款主約的完整 id／品名／原因分類，見本檔 remaining_mains_by_company（按公司）。不要用過期筆數（遠雄不是 73，也已不是 44；目前只剩 1 筆 26666）。",
     "current_counts": {
       "onsale_missing_terms": 835,
       "onsale_missing_main_terms": 725,
       "onsale_missing_rider_terms": 110,
-      "note": "附約 110 屬 GPT（已含 batch05–10 等）。主約 725 為 2026-12-04 06:04（台北時間） 對最新 origin/main（d274803 之後、本批 grok60 已填 43 筆遠雄）重算，與 remaining_mains_by_company 一致。"
+      "note": "附約 110 屬 GPT（已含 batch05–10）。主約 725 為 2026-12-04 06:12（台北時間） 對 origin/main（9836f1a／grok60 之後）重算；本批 grok61 不改商品條款。與 remaining_mains_by_company 一致。"
     },
     "division": "Grok 只改現售主約條款四欄。GPT 只改附約商品與附約連結。提交前 pull，不可整份覆蓋 overlay。跳過新光／宏泰主約與 /workspace/terms_probe/。中國人壽、國泰官網 TLS 不穩時不要強行補。",
     "evidence_rules_common": [
@@ -38,9 +38,9 @@
       {
         "id": "main-terms-priority",
         "title": "現售主約缺條款（優先續做）",
-        "status": "進行中；grok60 遠雄剩餘 43 筆已上線（遠雄只剩 26666）。下一優先：三商美邦 → 富邦 → 安聯剩餘 → 其他剩餘 → 較舊第 N 次第二輪。",
-        "counts": "主約仍缺 725。完整 id 清單：本檔 remaining_mains_by_company。",
-        "next_step": "按建議順序對最新現售版做官方站擴大搜尋；每家單獨提交並更新本檔與 shared-rules 接手入口。",
+        "status": "主約可唯一配對的部分暫時做完（grok60 遠雄 43 已上線）。剩餘 725 筆尚無新的官方唯一檔。",
+        "counts": "主約仍缺 725。完整 id：本檔 remaining_mains_by_company。",
+        "next_step": "只有官方出現新的唯一條款 PDF 且最後公司文號日＝銷售日時才再填。不要重掛已判定 date_mismatch／shared_page／較舊第 N 次的檔。",
         "evidence_rules": "見 evidence_rules_common。"
       },
       {
@@ -148,26 +148,26 @@
       {
         "id": "mercuries-46",
         "title": "三商美邦人壽（玉山人壽）主約條款 46 筆",
-        "status": "grok46 無後綴 4 筆、grok53 最新第 N 次 7 筆已補。仍缺 46：10 較舊版本、36 文號日不符或官網現行清單／blob 不穩。",
+        "status": "2026-12-04 再查仍 0 筆可唯一填。36 筆最新版改列 not_officially_listed（先前誤列 date_mismatch，其實沒有已核對文號日）；10 筆較舊。",
         "counts": "46。完整 id：remaining_mains_by_company「三商美邦人壽」。",
-        "tried": "esunlife Satellite blobs ＋ winj。blobs 無 session cookie 與商品頁 Referer 時會 302 到錯誤頁；部分舊 blob id 已失效。winj 常 404。允許公司前綴字形：三商美邦人壽↔玉山人壽。",
-        "next_step": "從現行商品頁重新取「條款下載」URL（不要沿用會 302 的舊 blob）；文號日須等於銷售日。較舊 10 筆留第二輪。",
+        "tried": "現行約 122 個官方商品頁＋info-publication。24169 增多利頁面標（停售），blob 1555088973561 帶 session＋Referer 仍 error。不可配金增多利／鑫增多利。",
+        "next_step": "等官方商品頁或可穩定下載的唯一條款 PDF 出現。較舊 10 筆須官方明文點名該版本。",
         "evidence_rules": "不要掛只會 302 的 URL。字形互換可配，名稱仍須唯一。",
         "audit": "data/sales-audit/grok-mercuries-latest-terms-2026-12-03.json"
       },
       {
         "id": "fubon-82",
         "title": "富邦人壽主約條款 82 筆",
-        "status": "第一輪 0 筆唯一可填。仍缺 82：57 官方未列、25 較舊版本。",
+        "status": "2026-12-04 再用 401 筆官方條款清單字形比對，57 筆最新版仍 0 命中；25 筆較舊。本輪 fubon.com/life TLS 不穩，未重抓新清單。",
         "counts": "82。完整 id：remaining_mains_by_company「富邦人壽」。",
-        "tried": "官方條款清單（曾 401 或 0 筆唯一底名命中）。",
-        "next_step": "改從各商品頁／資訊公開／條款專區擴大搜尋 57 筆最新未列者。25 筆較舊留第二輪。",
+        "tried": "official_clauses.json 401 筆；清單品名無「第N次」。",
+        "next_step": "TLS 穩定後重抓官方條款清單／商品頁；有唯一品名＋文號日＝銷售日才填。",
         "evidence_rules": "官方 fubon.com 網域；唯一名稱＋文號日＝銷售日。"
       },
       {
         "id": "allianz-95",
         "title": "安聯人壽主約條款：原 95 筆缺口的狀態",
-        "status": "grok57 已補 86 筆最新版（terms_url 為 https://es.allianz.com.tw/partner/FileDownload/FileDownload.aspx?GUID={guid}，cookieless 200／PDF。同一文件可能有多個 GUID、SHA-256 相同）。不可把 open-0414.aspx 當 terms_url。仍缺 9 筆，皆 date_mismatch；原 95 筆中 0 筆 official nohit（含萬世福「第19部分變更」缺「次」的字形已修正）、0 筆較舊版。",
+        "status": "grok57 已補 86。剩餘 9 於 2026-12-04 主約續查中仍為 date_mismatch，沒有新的文號日相符官方檔，不改掛。",
         "ids_remaining_9": [
           {
             "id": "30209",
@@ -225,7 +225,7 @@
           }
         ],
         "tried": "open-0414.aspx 只當索引，postback 取 FileDownload GUID。解析須含安總字與安總商字；依函修訂取「依」前面的日期。www.allianz.com.tw 對 curl 常 Cloudflare 403。證據：/workspace/terms-fill-20261203/allianz/。",
-        "next_step": "這 9 筆只有再出現文號日剛好等於各筆銷售日的官方檔才可填。不要重寫已掛 GUID 的 86 筆，也不要用 open-0414.aspx。",
+        "next_step": "只有文號日剛好相等的新官方 FileDownload PDF 才可再填。不可把 open-0414.aspx 當 terms_url。",
         "evidence_rules": "禁止共用條款頁。文號日必須相等。",
         "audit": "data/sales-audit/grok-allianz-terms-2026-12-03.json",
         "product_commit": "636c480c19d562c6f69c1dfbcb947e67ad93f3a3",
@@ -265,8 +265,8 @@
       {
         "id": "older-version-second-pass",
         "title": "較舊第 N 次第二輪",
-        "status": "尚未開始。目前主約較舊版本約 109 筆（見 progress.reason_totals.older_version 與各公司 items）。",
-        "next_step": "只在官方審閱期／歷史條款／文號頁明文點名該第 N 次或該銷售日時才可掛檔。否則維持 older version, latest = X。",
+        "status": "已用目前可及的官方清單做第二輪檢查：富邦 401 筆、遠雄現售 252 筆、元大契約條款 dump 均無「第N次」品名，109 筆較舊版 0 填。",
+        "next_step": "必須有官方明文點名該版本（例如條款標題或目錄寫第 N 次部分變更）才可掛；否則維持 older version, latest = X。",
         "evidence_rules": "禁止把現行最新 PDF 掛到較舊現售部分變更。"
       },
       {
@@ -364,14 +364,14 @@
         "evidence_rules": "須官方或 TII 明文；不一致只記錄。"
       }
     ],
-    "product_commit": "944186eefc840c77f4f3da8b5f17c36cac38a4fc"
+    "product_commit": null
   },
   "handoff_id": "grok-to-gpt-2026-12-03-main-terms-continue",
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-04 06:04（台北時間）",
-  "last_updated_iso": "2026-12-04T06:04:13+08:00",
+  "last_updated": "2026-12-04 06:12（台北時間）",
+  "last_updated_iso": "2026-12-04T06:12:24+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": [
@@ -387,11 +387,11 @@
   "pointer_in": "data/sales-audit/shared-rules.md （最上方「GPT 接手入口」）",
   "division_note": "常態分工仍是 GPT 做附約、Grok 做主約。本檔是為防 Grok 中途停下，讓 GPT 能在 repo 裡自己讀到主約剩餘清單與規則並續做。若雙方同時進行：GPT 勿與 Grok 同一批改同一主約條款欄；每次提交前必 pull。",
   "progress": {
-    "as_of": "2026-12-04 06:04（台北時間）",
-    "as_of_iso": "2026-12-04T06:04:13+08:00",
-    "head_at_write": "944186eefc840c77f4f3da8b5f17c36cac38a4fc",
-    "live_token_expected_before_this_commit": "sales-20261204-gpt09-official-riders-handoff",
-    "live_site_updated_at_before_this_commit": "2026-12-04 05:55（台北時間）",
+    "as_of": "2026-12-04 06:12（台北時間）",
+    "as_of_iso": "2026-12-04T06:12:24+08:00",
+    "head_at_write": "9836f1adcf6fd022f0cfd3117b3cad9e6b5aa75d",
+    "live_token_expected_before_this_commit": "sales-20261204-grok60-farglory-terms",
+    "live_site_updated_at_before_this_commit": "2026-12-04 06:04（台北時間）",
     "last_completed_batches": [
       {
         "batch": "grok54",
@@ -455,6 +455,17 @@
         "site_updated_at": "2026-12-04 06:04（台北時間）",
         "live_verified": false,
         "note": "43 筆最新現售主約，官方現售條款 PDF 名稱唯一且最後公司文號日＝銷售日。26666 官方檔過期未掛。"
+      },
+      {
+        "batch": "grok61",
+        "company": "notes-only（三商／富邦／安聯／較舊第二輪 0 填）",
+        "filled": 0,
+        "product_commit": null,
+        "hash_commit": null,
+        "token": "sales-20261204-grok61-main-terms-notes",
+        "site_updated_at": "2026-12-04 06:12（台北時間）",
+        "live_verified": false,
+        "note": "無可唯一配對的新官方條款；更新接手入口與已試來源。三商 36 筆由誤列的 date_mismatch 改回 not_officially_listed。"
       }
     ],
     "onsale_missing_terms": 913,
@@ -604,23 +615,23 @@
       "notes": "www.allianz.com.tw 對 curl 仍為 Cloudflare 403。GUID 無 cookie 可下載；同一商品偶有不同 GUID 對到同一 PDF 雜湊。"
     },
     "富邦人壽": {
-      "status": "官方 401 條款清單對最新缺檔主約 0 筆唯一命中；25 筆較舊版本、57 筆未列。無產品提交。",
+      "status": "t301u／2026-12-04 用先前官方 401 筆條款清單再做字形正規化比對，57 筆最新現售主約仍 0 命中；清單品名沒有「第N次」後綴（較舊 25 筆第二輪也無明文版本可掛）。本輪 www.fubon.com/life TLS 常 unexpected eof，未能重抓一份更新的條款清單。",
       "sources": [
-        "富邦人壽官方條款／公開資訊頁（401）",
-        "/workspace/terms-fill-20261203/fubon/official_clauses.json、still_missing.json"
+        "https://www.fubon.com/life/api/v1/files/{fileId}/open/...",
+        "/workspace/terms-fill-20261203/fubon/official_clauses.json（401 筆）"
       ],
-      "notes": "可再試官方 sitemap、公告 DM、精確商品名+條款 PDF。"
+      "notes": "「401」是官方條款清單筆數，不是 HTTP 401。等 TLS 穩定後再重抓清單；有新的唯一品名＋文號日＝銷售日才可填。"
     },
     "三商美邦人壽": {
-      "status": "grok46／grok53 已補未後綴與最新版（含玉山更名後 Satellite blob「條款下載」）；仍缺 46（10 較舊、其餘先前多為文號或未在現行清單）。",
+      "status": "t301u／2026-12-04 再查仍 0 筆可唯一填。現行約 122 個官方商品頁未列剩餘 36 筆最新現售底名（10 筆較舊留第二輪）。24169 增多利雖有商品頁且品名唯一，但頁面標（停售），條款 blob 1555088973561 帶 session＋Referer 仍導向 error 頁，不可掛。不可把金增多利／鑫增多利配 增多利。",
       "sources": [
-        "玉山／三商 esunlife 商品頁「條款下載」Satellite blobs（需商品頁 Referer + JSESSIONID，否則 blob 常 302 到錯誤頁）",
-        "winj 路徑不少 404，勿用過期 official_terms.json blob id"
+        "https://www.esunlife.com.tw/sites/portal/about/info-publication",
+        "https://www.esunlife.com.tw/sites/portal/insurance/productDescription",
+        "Satellite blob（需 session＋商品頁 Referer，否則常 302 到錯誤頁）"
       ],
       "audit": "data/sales-audit/grok-mercuries-latest-terms-2026-12-03.json",
-      "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-mercuries-latest-terms.json",
       "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/mercuries/",
-      "notes": "三商美邦人壽↔玉山人壽 為允許的公司前綴字形轉換。115/12/01 玉山壽品字第1150000134號是更名備查，不是更新的部分變更。"
+      "notes": "三商美邦人壽↔玉山人壽 為允許的公司前綴字形轉換。115/12/01 更名備查不是更新的部分變更。"
     },
     "遠雄人壽": {
       "status": "grok45 已補 7；grok60 再補 43（全為各底名最新現售，官方現售主約名稱唯一，PDF 最後公司備查／修正日等於銷售日）。仍缺 1：26666 新躉繳利率變動型即期年金保險(第4次部分變更)，官方 NJD 最後備查 2020-09-28 ≠ 銷售 2026-01-01（date_mismatch）。先前列為 not_officially_listed／MULTI，是因為官方品名用全形括號、全形「ｅ／Ａ」等，正規化後即可唯一對上；不是較舊第 N 次。",
@@ -1921,7 +1932,7 @@
       "remaining_main": 46,
       "reason_counts": {
         "older_version": 10,
-        "date_mismatch": 36
+        "not_officially_listed": 36
       },
       "skipped": false,
       "items": [
@@ -1974,8 +1985,8 @@
           "name": "三商美邦人壽真安心綜合照護保險(第1次部分變更)",
           "sale_date": "2011-07-01",
           "N": 1,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -1996,8 +2007,8 @@
           "name": "三商美邦人壽新金富鑫終身保險(第10次部分變更)",
           "sale_date": "2011-07-01",
           "N": 10,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2007,8 +2018,8 @@
           "name": "三商美邦人壽婦女與嬰兒保險(第8次部分變更)",
           "sale_date": "2011-07-01",
           "N": 8,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2029,8 +2040,8 @@
           "name": "三商美邦人壽新珍愛女人終身保險(第13次部分變更)",
           "sale_date": "2011-12-30",
           "N": 13,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2040,8 +2051,8 @@
           "name": "三商美邦人壽珍愛寶貝婦嬰保險",
           "sale_date": "2013-01-10",
           "N": 0,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2051,8 +2062,8 @@
           "name": "三商美邦人壽新守健康手術醫療終身健康保險(第5次部分變更)",
           "sale_date": "2013-03-01",
           "N": 5,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2062,8 +2073,8 @@
           "name": "三商美邦人壽安心人生還本保險(第1次部分變更)",
           "sale_date": "2013-12-16",
           "N": 1,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2073,8 +2084,8 @@
           "name": "三商美邦人壽安穩人生還本保險(第1次部分變更)",
           "sale_date": "2013-12-16",
           "N": 1,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2084,8 +2095,8 @@
           "name": "三商美邦人壽安享人生還本保險(第1次部分變更)",
           "sale_date": "2013-12-16",
           "N": 1,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2095,8 +2106,8 @@
           "name": "三商美邦人壽真美滿美元利率變動型終身壽險",
           "sale_date": "2015-08-04",
           "N": 0,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2106,8 +2117,8 @@
           "name": "三商美邦人壽金利High利率變動型養老保險(第2次部分變更)",
           "sale_date": "2015-08-04",
           "N": 2,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2117,8 +2128,8 @@
           "name": "三商美邦人壽三寶人生多重重大傷病終身健康保險(第2次部分變更)",
           "sale_date": "2017-01-01",
           "N": 2,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2128,8 +2139,8 @@
           "name": "三商美邦人壽重大疾病美元終身健康保險(104)(第4次部分變更)",
           "sale_date": "2017-01-01",
           "N": 4,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2139,8 +2150,8 @@
           "name": "三商美邦人壽三安人生多重重大傷病終身健康保險(第2次部分變更)",
           "sale_date": "2017-01-01",
           "N": 2,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2150,8 +2161,8 @@
           "name": "三商美邦人壽真安康防癌保險(第7次部分變更)",
           "sale_date": "2017-01-01",
           "N": 7,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2183,8 +2194,8 @@
           "name": "三商美邦人壽世紀豐收外幣變額壽險(第4次部分變更)",
           "sale_date": "2018-09-14",
           "N": 4,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2194,8 +2205,8 @@
           "name": "三商美邦人壽世紀豐收變額壽險(第4次部分變更)",
           "sale_date": "2018-09-14",
           "N": 4,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2205,8 +2216,8 @@
           "name": "三商美邦人壽世紀富利外幣變額萬能壽險(第3次部分變更)",
           "sale_date": "2021-01-01",
           "N": 3,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2216,8 +2227,8 @@
           "name": "三商美邦人壽鑫世紀優利變額萬能終身壽險(第16次部分變更)",
           "sale_date": "2021-01-01",
           "N": 16,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2227,8 +2238,8 @@
           "name": "三商美邦人壽鑫世紀經典變額萬能終身壽險(第16次部分變更)",
           "sale_date": "2021-01-01",
           "N": 16,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2238,8 +2249,8 @@
           "name": "三商美邦人壽增如意利率變動型年金保險(A型)(第3次部分變更)",
           "sale_date": "2022-04-01",
           "N": 3,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2249,8 +2260,8 @@
           "name": "三商美邦人壽金世紀多利變額年金保險",
           "sale_date": "2024-09-13",
           "N": 0,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2260,8 +2271,8 @@
           "name": "三商美邦人壽金世紀多利外幣變額年金保險",
           "sale_date": "2024-09-13",
           "N": 0,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2271,8 +2282,8 @@
           "name": "三商美邦人壽增多利美元利率變動型增額終身壽險(定期給付型)",
           "sale_date": "2024-11-01",
           "N": 0,
-          "reason_category": "date_mismatch",
-          "reason": "官方商品頁標示停售或備查日與銷售日無法作為銷售證據；本批只處理條款且無已核對現行條款 PDF。",
+          "reason_category": "not_officially_listed",
+          "reason": "官方商品頁（productId=1515041629889）品名唯一為「三商美邦人壽增多利美元利率變動型增額終身壽險(定期給付型)(ZDL)」，頁面標示（停售）。條款下載 blobwhere=1555088973561 即使帶官網 session 與商品頁 Referer，仍 302 到 error/default.html，無法核實為 PDF。不可把「金增多利／鑫增多利」配過來。本批不改狀態。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2282,8 +2293,8 @@
           "name": "三商美邦人壽金世紀安穩外幣變額年金保險(第1次部分變更)",
           "sale_date": "2025-01-01",
           "N": 1,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2293,8 +2304,8 @@
           "name": "三商美邦人壽金世紀安穩變額年金保險(第1次部分變更)",
           "sale_date": "2025-01-01",
           "N": 1,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2304,8 +2315,8 @@
           "name": "三商美邦人壽世紀富利外幣變額年金保險(第6次部分變更)",
           "sale_date": "2025-01-01",
           "N": 6,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2315,8 +2326,8 @@
           "name": "三商美邦人壽世紀富利變額年金保險(第5次部分變更)",
           "sale_date": "2025-01-01",
           "N": 5,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2326,8 +2337,8 @@
           "name": "三商美邦人壽世紀得利外幣變額年金保險(第7次部分變更)",
           "sale_date": "2025-01-01",
           "N": 7,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2337,8 +2348,8 @@
           "name": "三商美邦人壽世紀得利變額年金保險(第8次部分變更)",
           "sale_date": "2025-01-01",
           "N": 8,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2348,8 +2359,8 @@
           "name": "三商美邦人壽世紀穩健外幣變額年金保險(第8次部分變更)",
           "sale_date": "2025-01-01",
           "N": 8,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2359,8 +2370,8 @@
           "name": "三商美邦人壽世紀穩健變額年金保險(第8次部分變更)",
           "sale_date": "2025-01-01",
           "N": 8,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2370,8 +2381,8 @@
           "name": "三商美邦人壽金世紀富利變額萬能壽險(第4次部分變更)",
           "sale_date": "2025-01-01",
           "N": 4,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2381,8 +2392,8 @@
           "name": "三商美邦人壽金世紀富利外幣變額萬能壽險(第4次部分變更)",
           "sale_date": "2025-01-01",
           "N": 4,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2392,8 +2403,8 @@
           "name": "三商美邦人壽金世紀優利外幣變額萬能終身壽險(第6次部分變更)",
           "sale_date": "2026-01-01",
           "N": 6,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -2403,8 +2414,8 @@
           "name": "三商美邦人壽金世紀優利變額萬能終身壽險(第5次部分變更)",
           "sale_date": "2026-01-01",
           "N": 5,
-          "reason_category": "date_mismatch",
-          "reason": "最新現售（或同底名唯一現售），官方資訊公開／商品頁條款清單未列此底名，或官方條款檔無法穩定下載為 PDF，未填。",
+          "reason_category": "not_officially_listed",
+          "reason": "2026-12-04 再查玉山／三商現行 122 個官方商品頁，未列此底名；資訊公開頁為殼層不含品名。先前歸在 date_mismatch 但其實沒有已核對的官方條款文號日（last_wenhao 為空）。",
           "latest_id": null,
           "latest_name": null,
           "last_wenhao": null
@@ -8902,8 +8913,8 @@
       ]
     }
   ],
-  "commit_hash": "944186eefc840c77f4f3da8b5f17c36cac38a4fc",
-  "release_token": "sales-20261204-grok60-farglory-terms",
-  "site_updated_at": "2026-12-04 06:04（台北時間）",
-  "commit_short": "944186e"
+  "commit_hash": null,
+  "release_token": "sales-20261204-grok61-main-terms-notes",
+  "site_updated_at": "2026-12-04 06:12（台北時間）",
+  "commit_short": null
 }
