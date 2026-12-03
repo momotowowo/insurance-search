@@ -1,0 +1,64 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-03-terms-rider-audit",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-03T14:23:25+08:00",
+  "handoff_status": "pending",
+  "user_approved": true,
+  "user_messages": [
+    "pt285u"
+  ],
+  "title": "2026-12-03 現售條款與附約連結唯讀查核",
+  "audit_path": "data/sales-audit/terms-rider-audit-2026-12-03.json",
+  "shared_rules_path": "data/sales-audit/shared-rules.md",
+  "prior_handoffs_untouched": [
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-01-sync.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-daily-check.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-tii-live.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-sale-dates-and-terms.json",
+    "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-tii-sale-dates.json"
+  ],
+  "captcha_needed": false,
+  "note": "使用者要求把現在有在販售的全部檢查一次，是否有條款及附約連結。本次為唯讀查核，沒有改任何商品欄位。查核對象是 origin/main a4d7c6c 合併後狀態為現售的 3993 筆。條款定義與網站 officialTermsUrl 相同。附約只依既有官方配對，不猜測；沒有官方附約清單者列為「無附約資料」而非缺漏。",
+  "totals": {
+    "onsale": 3993,
+    "with_terms_ok": 2418,
+    "missing_terms": 1564,
+    "dead_terms_links": 11,
+    "univerifiable_terms_links": 0,
+    "with_rider_links": 1016,
+    "no_rider_data": 2159,
+    "is_rider_product": 818
+  },
+  "biggest_missing_terms_gaps": [
+    "新光人壽 323/323",
+    "宏泰人壽 249/249",
+    "元大人壽 122/132",
+    "第一金人壽 121 缺 + 6 死連（僅 7 筆可連）",
+    "安達國際人壽 136/286",
+    "安聯人壽 123/251（有連結的 128 筆共用公開資訊頁）"
+  ],
+  "dead_terms": {
+    "第一金人壽": [
+      "01802",
+      "32241",
+      "01799",
+      "01800",
+      "01807",
+      "01808"
+    ],
+    "友邦人壽": [
+      "37597",
+      "37622",
+      "37611",
+      "37576"
+    ],
+    "全球人壽": [
+      "00254"
+    ]
+  },
+  "blocked_or_univerifiable_companies": [],
+  "site_change_count": 0,
+  "action_required": "請知悉查核結果與缺條款／死連結名單。商品資料未改。若要補條款或附約，需另以官網或保發中心證據處理。提交前 pull main，兩個 overlay 僅因本次把查核檔推進 main 而更新 site_updated_at（依既有規則），不從 JSON 重產 JS，不改 fetched_at。不要把狀態改成未標示，不要猜附約配對。先前 pending handoff 請一併讀取、勿改那幾檔。每日例行任務仍暫停。",
+  "count": 3993
+}
