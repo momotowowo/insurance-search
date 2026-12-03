@@ -446,7 +446,7 @@
     function loadScript(src) {
       return new Promise((resolve,reject) => {
         const script=document.createElement('script');
-        const release = 'sales-20261203-grok53-mercuries-latest-terms';
+        const release = 'sales-20261203-gpt-riders-01';
         script.src=src+(src.includes('?') ? '&' : '?')+'v='+release; script.onload=resolve;
         script.onerror=()=>reject(new Error('資料檔無法開啟，請確認壓縮檔已完整解壓縮。'));
         document.head.appendChild(script);
@@ -645,7 +645,7 @@
           main_key: e.k,
           main_site_product_id: e.id,
           source: '保發中心',
-          source_label: sl,
+          source_label: e.sl || sl,
           verified_at: e.vd ? `${e.vd}T00:00:00+08:00` : '',
           verified_date: e.vd || '',
           riders: (e.r || []).map(expandCompactLink),
@@ -658,7 +658,7 @@
       for (const [tid, e] of Object.entries(shard.rt || {})) {
         const entry = {
           source: 'official_tii',
-          source_label: sl,
+          source_label: e.sl || sl,
           verified_at: e.vd ? `${e.vd}T00:00:00+08:00` : '',
           verified_date: e.vd || '',
           rider_name: e.n,
