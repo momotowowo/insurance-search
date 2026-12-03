@@ -1,0 +1,98 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-03-pca-terms",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-03T17:42:28+08:00",
+  "handoff_status": "pending",
+  "user_approved": true,
+  "user_messages": [
+    "pt286u",
+    "pt287u",
+    "pt288u",
+    "pt289u",
+    "pt291u",
+    "pt292u"
+  ],
+  "title": "2026-12-03 保誠人壽 2 筆現售官方契約條款 PDF（含 1 筆附約；先對第N次最新版）",
+  "audit_path": "data/sales-audit/grok-pca-terms-2026-12-03.json",
+  "prior_batch": {
+    "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-cardif-terms.json",
+    "commit_hash": "1b2e182d4f12498afeb27db0662ba3419903f50b",
+    "note": "巴黎 16 筆；hash 補登 4254d8f3b62db279c196b00e1bd80ca496210452"
+  },
+  "company": [
+    "保誠人壽"
+  ],
+  "product_ids_changed": [
+    "07705",
+    "07686"
+  ],
+  "fields_changed": [
+    "terms_url",
+    "terms_status",
+    "terms_source",
+    "terms_checked_at"
+  ],
+  "sources": [
+    "https://www.pcalife.com.tw/zh/public-info/",
+    "https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/public-info/pdd_info5-1.pdf",
+    "https://www.pcalife.com.tw/zh/sitemap.xml"
+  ],
+  "filled": [
+    {
+      "id": "07705",
+      "name": "保誠人壽e保天天一年定期住院日額醫療健康保險(第1次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/galleries/pdf/pdd/provision/health/ahintb3.pdf",
+      "official_name": "保誠人壽e保天天一年定期住院日額醫療健康保險",
+      "official_dates": [
+        "2024-01-29",
+        "2024-09-30"
+      ],
+      "sale_date": "2024-09-30",
+      "reason": "LATEST 第1次部分變更；官方商品名稱＋文號及條款列此商品，最近一次修正日=銷售日 2024-09-30；200/PDF 標題相符。同底名 00017 無後綴已有同一官方 PDF。",
+      "http": "200 application/pdf",
+      "is_rider": false
+    },
+    {
+      "id": "07686",
+      "name": "保誠人壽一年定期意外傷害帳戶型保險附約(第17次部分變更)",
+      "fields": [
+        "terms_url",
+        "terms_status",
+        "terms_source",
+        "terms_checked_at"
+      ],
+      "terms_url": "https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/galleries/pdf/pdd/provision/unit-linked/dupar.pdf",
+      "official_name": "保誠人壽一年定期意外傷害帳戶型保險附約",
+      "official_dates": [
+        "2004-02-03",
+        "2024-09-30"
+      ],
+      "sale_date": "2024-09-30",
+      "reason": "LATEST 第17次（同底名唯一現售）；官方條款 PDF 標題唯一對應，最近一次修正日=銷售日 2024-09-30；200/PDF。本品為附約。",
+      "http": "200 application/pdf",
+      "is_rider": true
+    }
+  ],
+  "site_change_count": 2,
+  "commit_hash": null,
+  "release_token": "sales-20261203-grok49-pca-terms",
+  "site_updated_at": "2026-12-03 17:42（台北時間）",
+  "pending": [
+    "保誠仍缺 29：官方 115/10/30 商品名稱文號及條款清單未列（07825 與「新超美利29」「超美利(115)」名稱不完全相符）。",
+    "依 t292u 將回頭檢查合庫／巴黎／三商美邦等「最新第N次仍缺條款」者。",
+    "現售缺條款總數 1389，其中附約 287（新光＋宏泰 TLS 跳過 172）。",
+    "現售主約附約連結補件尚未開始。"
+  ],
+  "action_required": "讀取本 handoff 與 audit。僅條款欄位變更。後續合庫／巴黎等最新第N次重檢，以及現售附約條款與主約附約連結。",
+  "count": 2,
+  "commit_short": null,
+  "onsale_missing_terms_after": 1389,
+  "onsale_missing_rider_terms_after": 287
+}
