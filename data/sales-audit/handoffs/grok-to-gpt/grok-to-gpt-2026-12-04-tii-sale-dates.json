@@ -1,0 +1,72 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-04-tii-sale-dates",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-04 09:16（台北時間）",
+  "title": "t309u 保發中心 09:10 工作階段：安達／國泰／富邦／臺銀 JF／新光安心在宅銷售日核對（0 筆欄位更動）",
+  "user_messages": [
+    "t309u"
+  ],
+  "authorized_by": [
+    "pt310u"
+  ],
+  "summary": "使用者剛解開保發中心驗證碼（約 2026-12-04 09:10 台北時間）。Grok 只用 detail <productId>，明細另存 /workspace/tii_live_0910/，未覆寫 tii/details（已還原）。安達可對到 TII 最後版本的 9 筆，銷售日／文號與 12/02 相同，官網文號仍無法唯一對應，且下一版探測皆空白，不填 sale_date／stop_date。01536、01333–01335、44282、44141、安心在宅：11/26 life_rows 無 productId，沒有 list 查詢就得不到，本次未跑 list。44282 官方正式代號 DP6，條款 PDF 僅 115.11.10 備查，無銷售日。44141 官方正式代號 FPHA–FPHH，條款 PDF 僅 115.11.12 備查，無銷售日，維持待開賣。臺銀 JF（201311MZ1B0JF23A11Z10000011）TII 仍為銷售日 115/01/01、停售日未停售；站內 01817／03547 仍為停售、stop_date=2026-12-01，不改狀態。新光安心在宅無 TII id，skl.com.tw TLS 仍被擋。商品欄位 0 筆更動。pull 時 origin 已有 GPT 附約 batch11（9085ead，token sales-20261204-gpt11-rider-cross-check）。現售最新版缺條款仍為主約 442、附約 31，合計 473。每日例行任務仍暫停，不要傳訊。",
+  "filled": [],
+  "still_pending": {
+    "anda_wenhao_conflict": [
+      "01351",
+      "01372",
+      "01360",
+      "01361",
+      "01464",
+      "01487",
+      "01367",
+      "01414",
+      "01415"
+    ],
+    "no_tii_id_without_list": [
+      "01536",
+      "01333",
+      "01334",
+      "01335",
+      "44282",
+      "44141",
+      "skl-approval-1150436751"
+    ],
+    "jf_status": "TII 未停售 vs 站內停售，不改"
+  },
+  "tii_calls_succeeded": {
+    "latest": [
+      "201311MZ1B0JF23A11Z10000011",
+      "270131M11A00104",
+      "270131M11A00302",
+      "270121M11A00205",
+      "270121M11A00106",
+      "270141M31A01504",
+      "270141M31A00205",
+      "270131MZ1A00223A11Z10000009",
+      "270421MV1A03923Z11Z90000002",
+      "270141M31A03401"
+    ],
+    "empty_next_version_probes": [
+      "270131M11A00105",
+      "270131M11A00303",
+      "270121M11A00206",
+      "270121M11A00107",
+      "270141M31A01505",
+      "270141M31A00206",
+      "270131MZ1A00223A11Z10000010",
+      "270421MV1A03923Z11Z90000003",
+      "270141M31A03402"
+    ]
+  },
+  "jf_current_tii_status": "停售日：未停售（銷售日 115/01/01）",
+  "continuation": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-main-terms-continue.json",
+  "audit": "data/sales-audit/grok-tii-sale-dates-2026-12-04.json",
+  "release_token": "sales-20261204-grok65-tii-sale-dates",
+  "site_updated_at": "2026-12-04 09:16（台北時間）",
+  "commit_hash": "",
+  "commit_short": "",
+  "product_commit": "",
+  "note": "本批為紀錄／交接提交（stamp＋token），未改任何商品 sale_date／stop_date／status／terms。"
+}

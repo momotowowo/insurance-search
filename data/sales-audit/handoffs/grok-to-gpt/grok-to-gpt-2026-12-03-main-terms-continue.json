@@ -1,5 +1,5 @@
 {
-  "summary": "截至 2026-12-04 08:47（台北時間），使用者 t307u 核准將合庫兩筆 caveat 直接補上：grok64 已掛 33202、33190（terms_source／terms_note 寫明例外與但書）。現售最新版缺條款改為主約 442、附約 31（屬 GPT），合計 473。合庫仍缺 33186（官方最後備查 2026-10-01 晚於銷售 2025-10-01，未掛）。t306u 其餘官方未列／文號日不符組的擴大搜尋繼續（富邦、保誠、三商、安達、安聯等）。跳過新光／宏泰／中國人壽。每日例行任務仍暫停。",
+  "summary": "截至 2026-12-04 09:16（台北時間），t309u 保發中心工作階段已用 detail 核對安達／臺銀 JF 等（明細在 /workspace/tii_live_0910/，未覆寫 tii/details）。銷售日欄位 0 筆更動：安達 9 筆 TII 最後版文號仍與官網無法唯一對應；01536、OIU、44282、44141、安心在宅沒有 list 查詢就得不到 TII productId。44282 官方正式代號 DP6（條款僅 115.11.10 備查，非銷售日）；44141 官方正式代號 FPHA–FPHH（條款僅 115.11.12 備查，非銷售日）。臺銀 JF TII 仍為未停售，站內 01817／03547 維持停售不改。t307u 合庫 33202、33190 例外已掛。現售最新版缺條款仍為主約 442、附約 31（屬 GPT），合計 473。pull 時 origin 已有 GPT 附約 batch11（9085ead）。t306u 其餘 A/B 擴大搜尋繼續。跳過新光／宏泰／中國人壽。每日例行任務仍暫停。",
   "next_steps": [
     "先讀本檔 unfinished_if_grok_gone、summary、matching_rules（含 t304u 只補最新版）、commit_procedure，以及 data/sales-audit/shared-rules.md「GPT 接手入口」。",
     "git pull --rebase（工作區先提交或清理乾淨，避免 --autostash 把 index.html token 打出衝突標記）。不可用舊檔整份覆蓋 overlay。",
@@ -12,10 +12,10 @@
   ],
   "unfinished_if_grok_gone": {
     "title": "Grok 尚未完成／若 Grok 消失由 GPT 接手",
-    "as_of": "2026-12-04 08:47（台北時間）",
-    "as_of_iso": "2026-12-04T08:47:50+08:00",
-    "head_at_write": "ea13fc02b28be14ab587d7893ad7a6598d47ec0d",
-    "intro": "Grok 若消失，請從這裡接手。t304u：只補最新一版。t307u 已依使用者核准把合庫 33202、33190 例外掛上（見 terms_note）。目前現售最新版缺條款：主約 442、附約 31。t306u 其餘 A/B 擴大搜尋未完成（富邦、保誠、三商、安達、安聯等）。跳過新光／宏泰／中國人壽。",
+    "as_of": "2026-12-04 09:16（台北時間）",
+    "as_of_iso": "2026-12-04T09:16:00+08:00",
+    "head_at_write": "9085ead8023bed238c0940a8bba6cf19d1e1b4f0",
+    "intro": "Grok 若消失，請從這裡接手。t304u：只補最新一版。t307u 已依使用者核准把合庫 33202、33190 例外掛上。t309u 已用 09:10 保發中心工作階段核對銷售日，0 筆欄位更動（見 grok-to-gpt-2026-12-04-tii-sale-dates.json）。目前現售最新版缺條款：主約 442、附約 31。t306u 其餘 A/B 擴大搜尋未完成（富邦、保誠、三商、安達、安聯等）。跳過新光／宏泰／中國人壽。",
     "id_lists": "現售且為家族最新版、仍缺條款的主約 id／品名／原因，見本檔 remaining_mains_by_company。附約最新版缺口見 remaining_riders_by_company 與 data/sales-audit/terms-gap-latest-only-2026-12-04.json。較舊版已移到 ignored_older_versions，不再列入缺口。",
     "current_counts": {
       "latest_missing_main_terms": 442,
@@ -281,7 +281,7 @@
       {
         "id": "chubb-sale-dates",
         "title": "安達銷售日仍缺（先前未決）",
-        "status": "銷售日仍空，不要猜填。01536 美樂利為現售、已有條款，但無 TII productId，官網只有備查日（備查日不是銷售日）。其餘多為停售。01333–01335 為安達 OIU，無 TII productId。01602 富貴大贏家現售：TII 第6次文號與官網不一致，不填銷售日、不把 01602 對到第6次（已記 status_note）。",
+        "status": "t309u（2026-12-04 09:10 工作階段）已對可找到的最後版本再跑 detail，下一版探測皆空白。銷售日仍空，不要猜填。01351、01372、01360、01361、01464、01487、01367、01414、01415：TII 銷售日／文號與 12/02 相同，官網文號仍無法唯一對應，不填。01536 美樂利為現售、已有條款，11/26 life_rows 仍無安達／中泰「美樂利」productId（沒有 list 查詢就得不到），官網只有備查日。01333–01335 為安達 OIU，同樣無 TII productId。01602 富貴大贏家現售：TII 第6次文號與官網不一致，不填銷售日、不把 01602 對到第6次（已記 status_note）。",
         "ids": [
           "01536",
           "01351",
@@ -298,9 +298,10 @@
           "01335"
         ],
         "related": "01602 文號衝突只記錄不覆寫。部分停售商品條款仍缺，不在本次主約現售條款優先範圍。",
-        "next_step": "等到官網或 TII 明文銷售日起日（TII 須使用者開工作階段，只用 detail <productId>）。",
+        "next_step": "須官網明文銷售日起日，或 TII 出現與官網文號唯一對應的新版本（TII 須使用者再開工作階段；無 id 者需要 list 查詢授權）。只用 detail <productId>，不要覆寫 tii/details。",
         "evidence_rules": "不猜銷售日；文號日不是銷售日。",
         "handoffs": [
+          "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-04-tii-sale-dates.json",
           "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-tii-sale-dates.json",
           "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-sale-dates-and-terms.json"
         ]
@@ -308,15 +309,15 @@
       {
         "id": "44282-44141",
         "title": "44282／44141 正式代號與銷售起日",
-        "status": "未決。44282 國泰人壽鑫安久久防癌定期保險：現售、已有條款與備查文號，正式代號與銷售起日待核對。44141 富邦人壽金享優退外幣分紅終身保險：待開賣、已有條款，銷售起日待核對（先前商品頁 404）。二者當時無 TII productId，官網無銷售日。",
-        "next_step": "等官網商品頁或 TII 明細明文後再填，不猜。",
+        "status": "銷售日起日仍未決，不猜。t309u：11/26 life_rows 仍無二者 productId，沒有 list 查詢就得不到，本次未跑 list。44282 國泰人壽鑫安久久防癌定期保險：現售、已有條款；2026-12-04 官方 DP6.pdf（https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/products/health-illness/DP6.pdf）正式代號 DP6，僅 115.11.10 國壽字第 1150110001 號函備查，全文無銷售日。44141 富邦人壽金享優退外幣分紅終身保險：待開賣、已有條款；2026-12-04 官方 FPHA_H1151112 PDF（https://www.fubon.com/life/cms/publish/407/20261112/template/20261112_80e1ef4e83224582827cd67c89c61d2a.pdf）正式代號 FPHA–FPHH，僅 115.11.12 富壽商精字第 1150004321 號函備查，全文無銷售日。不可配元大鑫安久久意外還本或遠雄美滿金享優。",
+        "next_step": "等官網商品頁明文開賣日，或使用者授權 list 查詢後再跑 TII detail。不猜。",
         "evidence_rules": "條款上架日／releaseDate／備查日不是銷售日。"
       },
       {
         "id": "skl-anzai",
         "title": "新光安心在宅（skl-approval-1150436751）條款與開賣日",
-        "status": "未取得。保險局無條款檔；新光官網 TLS 失敗。egress 開啟前不要強行連新光官網。",
-        "next_step": "egress 恢復後從新光官方條款／核准頁取唯一檔與明文開賣日。",
+        "status": "未取得。t309u：11/26 life_rows 無此商品，沒有 list 查詢就得不到 TII productId。保險局無條款檔；新光官網 skl.com.tw TLS 仍失敗。egress 開啟前不要強行連新光官網。不可配國泰宅心安／南山好安定。",
+        "next_step": "egress 恢復後從新光官方條款／核准頁取唯一檔與明文開賣日；TII 須 list 查詢授權才可能找到 productId。",
         "evidence_rules": "不猜開賣日；無官方條款檔就不要填 terms_url。"
       },
       {
@@ -329,12 +330,12 @@
       {
         "id": "twfhc-jf",
         "title": "臺銀 JF 01817／03547 狀態",
-        "status": "站內已標停售（sale_date=2026-01-01，stop_date=2026-12-01）。2026-12-01 12:10 查 TII 該版本仍顯示未停售。須由使用者決定是否維持，或等 TII 更新後再核對停售日。不要擅自改回現售或改 stop_date。",
+        "status": "站內已標停售（sale_date=2026-01-01，stop_date=2026-12-01）。t309u 於 2026-12-04 09:12 左右再查 TII productId 201311MZ1B0JF23A11Z10000011（臺銀人壽新松柏長青終身醫療健康保險(第11次部分變更)）：銷售日 115/01/01，停售日仍為未停售，文號 壽險精字第1040540001號函備查,金管保壽字第1150431279號（備查日 115/09/21 不是銷售日）。須由使用者決定是否維持，或等 TII 更新後再核對停售日。不要擅自改回現售或改 stop_date。",
         "ids": [
           "01817 臺銀人壽新松柏長青終身醫療健康保險",
           "03547 臺銀人壽新松柏長青終身醫療健康保險(第11次部分變更)"
         ],
-        "next_step": "等使用者指示或 TII 更新後再核對。臺銀官網曾被 Incapsula 擋。",
+        "next_step": "等使用者指示或 TII 改顯示停售後再核對（須 TII＋官方雙方皆停售才改狀態）。臺銀官網曾被 Incapsula 擋。",
         "evidence_rules": "TII 與官網／站內不一致時不覆寫，只記錄。"
       },
       {
@@ -361,8 +362,8 @@
       {
         "id": "tii-after-1126",
         "title": "國泰／富邦在 11/26 保發中心清單之後的商品尚未交叉核對",
-        "status": "未做完整交叉核對（11/26 之後新上或變更的國泰、富邦商品）。不要假設已與最新 TII 一致。",
-        "next_step": "使用者開 TII 工作階段後，用 detail 核對 11/26 之後的國泰／富邦現售與待開賣（含 44282、44141、44139、44140）。不要跑裸 tii_session.py／submit／unlock，不要覆蓋 tii/details。",
+        "status": "未做完整交叉核對（11/26 之後新上或變更的國泰、富邦商品）。t309u 工作階段僅能 detail 已知 id；life_rows 仍為 2026-11-26 13:12 版本，44282／44141 仍無 productId。44139／44140 本次未重抓。不要假設已與最新 TII 一致。",
+        "next_step": "若要核對 11/26 之後新商品，須使用者授權 list 查詢（本次僅准 detail）。不要跑裸 tii_session.py／submit／unlock，不要覆蓋 tii/details。",
         "evidence_rules": "須官方或 TII 明文；不一致只記錄。"
       }
     ],
@@ -372,8 +373,8 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-04 08:47（台北時間）",
-  "last_updated_iso": "2026-12-04T08:47:50+08:00",
+  "last_updated": "2026-12-04 09:16（台北時間）",
+  "last_updated_iso": "2026-12-04T09:16:00+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": "t304u：只要有最新版的就行了，舊版的就不用理他。",
@@ -382,11 +383,11 @@
   "pointer_in": "data/sales-audit/shared-rules.md （最上方「GPT 接手入口」）",
   "division_note": "常態分工仍是 GPT 做附約、Grok 做主約。本檔是為防 Grok 中途停下，讓 GPT 能在 repo 裡自己讀到主約剩餘清單與規則並續做。若雙方同時進行：GPT 勿與 Grok 同一批改同一主約條款欄；每次提交前必 pull。",
   "progress": {
-    "as_of": "2026-12-04 08:47（台北時間）",
-    "as_of_iso": "2026-12-04T08:47:50+08:00",
-    "head_at_write": "ea13fc02b28be14ab587d7893ad7a6598d47ec0d",
-    "live_token_expected_before_this_commit": "sales-20261204-grok63-firstlife-terms",
-    "live_site_updated_at_before_this_commit": "2026-12-04 08:35（台北時間）",
+    "as_of": "2026-12-04 09:16（台北時間）",
+    "as_of_iso": "2026-12-04T09:16:00+08:00",
+    "head_at_write": "9085ead8023bed238c0940a8bba6cf19d1e1b4f0",
+    "live_token_expected_before_this_commit": "sales-20261204-gpt11-rider-cross-check",
+    "live_site_updated_at_before_this_commit": "2026-12-04 08:50（台北時間）",
     "last_completed_batches": [
       {
         "batch": "grok54",
@@ -507,6 +508,27 @@
           "33190"
         ],
         "note": "t307u 使用者核准例外。33202 官方備查日早於銷售日；33190 採用主約＋附約合訂本（逕修日＝銷售日）。terms_note 已寫明。"
+      },
+      {
+        "batch": "gpt11",
+        "company": "附約交叉核對（GPT）",
+        "filled": 0,
+        "product_commit": "9085ead8023bed238c0940a8bba6cf19d1e1b4f0",
+        "token": "sales-20261204-gpt11-rider-cross-check",
+        "site_updated_at": "2026-12-04 08:50（台北時間）",
+        "note": "紀錄 45 筆附約缺口交叉核對；未改條款欄位。"
+      },
+      {
+        "batch": "grok65",
+        "company": "notes-only（t309u TII 銷售日）",
+        "filled": 0,
+        "product_fields_changed": 0,
+        "token": "sales-20261204-grok65-tii-sale-dates",
+        "site_updated_at": "2026-12-04 09:16（台北時間）",
+        "live_verified": false,
+        "product_commit": "",
+        "hash_commit": "",
+        "note": "detail 10 筆最後版＋9 筆下一版空白探測。安達文號衝突不填；無 productId 者不臆造。JF TII 仍未停售。44282 代號 DP6、44141 代號 FPHA–FPHH，皆無官方銷售日。"
       }
     ],
     "onsale_missing_terms": 913,
@@ -519,7 +541,7 @@
       "shared_page": 1,
       "blocked_site": 408
     },
-    "in_progress": "Grok 先把未完成待辦寫入接手入口（grok59），然後依序續做國泰等主約。若之後沒有更新的主約批次且工作停住，GPT 可從 unfinished_if_grok_gone 接手。",
+    "in_progress": "t309u TII 銷售日核對已完成紀錄（0 填）。t306u 其餘最新版主約條款擴大搜尋（富邦、保誠、三商、安達、安聯等）仍待續。每日例行任務仍暫停。",
     "do_not_restore_daily_routine": true,
     "do_not_message_anyone": true,
     "note_after_write": "寫本檔時 origin 已有 GPT 附約 batch02（4501b17／b212ca5，token sales-20261203-gpt-riders-02-handoff，38 筆附約，附約缺條款改為 244）。pull 時 autostash 曾把 index.html 的 release token 衝突標記誤提交，已在後續提交清除，僅保留 grok56 token。",
@@ -543,6 +565,12 @@
       "note": "GPT 在 grok58 之後又推上 batch06–08 及宏泰 10 筆使用者指示下架等，附約缺條款改為 145。主約筆數未變。",
       "head": "91be3063c35424b1fb8af7be0a9d7f22dca3a2ac",
       "token_before_grok59": "sales-20261203-gpt-riders-08-official-versions-handoff"
+    },
+    "gpt_rider_batch11": {
+      "commit": "9085ead8023bed238c0940a8bba6cf19d1e1b4f0",
+      "token": "sales-20261204-gpt11-rider-cross-check",
+      "site_updated_at": "2026-12-04 08:50（台北時間）",
+      "note": "附約 45 筆缺口與 TII／保險局交叉核對紀錄；overlay 僅 stamp，條款欄位未改。附約最新版缺口仍為 31。"
     }
   },
   "reason_category_legend": {
@@ -8949,10 +8977,10 @@
       ]
     }
   ],
-  "commit_hash": "ea13fc02b28be14ab587d7893ad7a6598d47ec0d",
-  "release_token": "sales-20261204-grok64-tcb-approved-terms",
-  "site_updated_at": "2026-12-04 08:47（台北時間）",
-  "commit_short": "ea13fc0",
+  "commit_hash": "",
+  "release_token": "sales-20261204-grok65-tii-sale-dates",
+  "site_updated_at": "2026-12-04 09:16（台北時間）",
+  "commit_short": "",
   "ignored_older_versions": {
     "rule": "t304u：較舊第 N 次不列入缺口。下列為現售且缺條款、但不是同底名家族最新版者。",
     "main_count": 279,
