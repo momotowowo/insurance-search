@@ -1,0 +1,74 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-04-gb11-tii-main-riders",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "updated_at": "2026-12-04 09:33（台北時間）",
+  "authorized_by": [
+    "pt316u"
+  ],
+  "title": "GB-11：現售主約的保發中心「附加保險」清單證據（Grok 只產證據，GPT 轉連結）",
+  "source": "保發中心 insprod.tii.org.tw DetailList.aspx 詳細頁「附加保險(依各公司現行核保規定辦理)」；2026-12-04 09:31 起使用者解鎖工作階段，只用 tii_session.py detail <productId>。",
+  "target_rule": "terms-rider-audit-2026-12-03.json 的 rider_class=無附約資料、合併目錄現售、站內 tii_url 有 productId、data/riders/{slug}.json mt 無 r；排除 GPT tcb batch01 已查版本。同一 productId 多個站內 id 合併為一筆（site_ids）。",
+  "evidence_format": "與 scripts/build_rider_shard.py build() 讀取的原始觀察清單相同：[{code,url,text,hasAdditional,rows:[{cells,links:[{name,url}]}],terms?}]，另附 site_ids、company（build 會忽略）。rows 為 [{cells:[\"無\"]}] 代表 TII 明載無附加保險（空清單）。",
+  "gpt_next_step": "用 scripts/build_rider_shard.py SLUG EVIDENCE_JSON 2026-12-04 把證據檔轉成 data/riders 主約→附約連結：只採主約頁明列的精確附約編號，兩端都須現售（停售日=未停售），不以名稱／家族／後續版本猜。注意 build_rider_shard.py 的 COMPANIES 目前只含 global/yuanta/tcb/aia/bot/post，其他公司需 GPT 先擴充；build 也會依 TII 停售日修正狀態並新增未見商品，請先人工檢視差異。Grok 不執行 build、不改 data/riders/{slug}.json/.js、不改附約連結。",
+  "companies": {
+    "三商美邦人壽": {
+      "slug": "mercuries",
+      "evidence": "data/riders/evidence/mercuries-tii-main-riders-2026-12-04-grok-0933.json",
+      "targets": 138,
+      "fetched_ok": 138,
+      "with_additional_list": 0,
+      "empty_list": 138,
+      "site_ids_covered": 138,
+      "not_fetched": [],
+      "empty_or_not_found": [],
+      "at": "2026-12-04 09:33（台北時間）"
+    },
+    "合作金庫人壽": {
+      "slug": "tcb",
+      "evidence": "data/riders/evidence/tcb-tii-main-riders-2026-12-04-grok-0933.json",
+      "targets": 14,
+      "fetched_ok": 14,
+      "with_additional_list": 10,
+      "empty_list": 4,
+      "site_ids_covered": 14,
+      "not_fetched": [],
+      "empty_or_not_found": [],
+      "at": "2026-12-04 09:33（台北時間）"
+    },
+    "中華郵政簡易壽險": {
+      "slug": "post",
+      "evidence": "data/riders/evidence/post-tii-main-riders-2026-12-04-grok-0933.json",
+      "targets": 3,
+      "fetched_ok": 3,
+      "with_additional_list": 0,
+      "empty_list": 3,
+      "site_ids_covered": 3,
+      "not_fetched": [],
+      "empty_or_not_found": [],
+      "at": "2026-12-04 09:33（台北時間）"
+    }
+  },
+  "not_yet_checked_companies_unique_tii": {
+    "富邦人壽": 254,
+    "第一金人壽": 105,
+    "安達國際人壽": 152,
+    "元大人壽": 80,
+    "友邦人壽": 44,
+    "臺銀人壽": 10,
+    "國泰人壽": 101,
+    "南山人壽": 79,
+    "安聯人壽": 55,
+    "全球人壽": 23,
+    "遠雄人壽": 41,
+    "法國巴黎人壽": 80,
+    "台灣人壽": 113,
+    "新光人壽": 161,
+    "凱基人壽": 88,
+    "宏泰人壽": 82,
+    "保誠人壽": 117
+  },
+  "release_token": "sales-20261204-grok66-gb11-tii-main-riders",
+  "site_updated_at": "2026-12-04 09:33（台北時間）",
+  "commit_hash": "(見 git log：本檔最後一次提交)"
+}
