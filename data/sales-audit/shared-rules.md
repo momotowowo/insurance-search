@@ -18,7 +18,7 @@
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 
-- 更新時間：2026-12-04 09:42（台北時間）。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-04-gb11-tii-main-riders.json`。
+- 更新時間：2026-12-04 09:45（台北時間）。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-04-gb11-tii-main-riders.json`。
 - 三商美邦人壽（mercuries）：主約 138/138 筆 TII 版本已查，有附加保險清單 0、空清單（TII 載「無」）138；證據 `data/riders/evidence/mercuries-tii-main-riders-2026-12-04-grok-0933.json`
 - 合作金庫人壽（tcb）：主約 14/14 筆 TII 版本已查，有附加保險清單 10、空清單（TII 載「無」）4；證據 `data/riders/evidence/tcb-tii-main-riders-2026-12-04-grok-0933.json`
 - 中華郵政簡易壽險（post）：主約 3/3 筆 TII 版本已查，有附加保險清單 0、空清單（TII 載「無」）3；證據 `data/riders/evidence/post-tii-main-riders-2026-12-04-grok-0933.json`
@@ -28,7 +28,10 @@
 - 元大人壽（yuanta）：主約 80/80 筆 TII 版本已查，有附加保險清單 56、空清單（TII 載「無」）24；證據 `data/riders/evidence/yuanta-tii-main-riders-2026-12-04-grok-0942.json`
 - 友邦人壽（aia）：主約 44/44 筆 TII 版本已查，有附加保險清單 0、空清單（TII 載「無」）44；證據 `data/riders/evidence/aia-tii-main-riders-2026-12-04-grok-0942.json`
 - 臺銀人壽（bot）：主約 10/10 筆 TII 版本已查，有附加保險清單 4、空清單（TII 載「無」）6；證據 `data/riders/evidence/bot-tii-main-riders-2026-12-04-grok-0942.json`
-- 尚未查（session 失效或時間不足）：國泰人壽 101、南山人壽 79、安聯人壽 55、全球人壽 23、遠雄人壽 41、法國巴黎人壽 80、台灣人壽 113、新光人壽 161、凱基人壽 88、宏泰人壽 82、保誠人壽 117。
+- 國泰人壽（cathay）：主約 101/101 筆 TII 版本已查，有附加保險清單 3、空清單（TII 載「無」）98；證據 `data/riders/evidence/cathay-tii-main-riders-2026-12-04-grok-0945.json`
+- 南山人壽（nanshan）：主約 79/79 筆 TII 版本已查，有附加保險清單 36、空清單（TII 載「無」）43；證據 `data/riders/evidence/nanshan-tii-main-riders-2026-12-04-grok-0945.json`
+- 安聯人壽（allianz）：主約 55/55 筆 TII 版本已查，有附加保險清單 43、空清單（TII 載「無」）12；證據 `data/riders/evidence/allianz-tii-main-riders-2026-12-04-grok-0945.json`
+- 尚未查（session 失效或時間不足）：全球人壽 23、遠雄人壽 41、法國巴黎人壽 80、台灣人壽 113、新光人壽 161、凱基人壽 88、宏泰人壽 82、保誠人壽 117。
 - **GPT 下一步**：用 `scripts/build_rider_shard.py SLUG EVIDENCE_JSON 2026-12-04` 把上述證據檔轉成 `data/riders` 主約→附約連結。兩端皆須現售、只採主約頁明列的精確附約編號，不可猜名稱／家族／後續版本。build 腳本 COMPANIES 目前只含 6 家，其他公司要先擴充；build 會改狀態／新增商品，先人工檢視。Grok 不跑 build、不改 data/riders/{slug}.json/.js、不改附約連結。
 <!-- GB11 END -->
 
