@@ -8,6 +8,13 @@
 
 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-main-terms-continue.json`
 
+### 主約可附加附約接手入口（與主約條款分開）
+
+- 本項以保發中心商品明細的「附加保險」清單為準，不用官網推測。驗證由使用者親自輸入及送出。
+- 從 2026-12-03 審計的「無附約資料」出發，先對最新 main 的 shard 和現售狀態；主約只核對同底名最新現售版，附約以頁面上的精確代號為準，兩端須現售；不以近似名稱、版本或附約反推。
+- 本批查合庫 56 個主約版本，新增 0 筆；3 個主約鏈到已停售版本，不替換為現售版。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch01.json`。
+- 使用 `scripts/build_rider_shard.py` 時先隔離執行，僅合併核准的附約索引差異，不以局部證據覆蓋公司完整索引，也不接受腳本的商品新增或狀態變更。更新戳與 release token 仍依共同規則。
+
 ### 若 Grok 停下，請依序做
 
 1. 讀上面那份 JSON 的 `summary`、`next_steps`、`matching_rules`、`commit_procedure`，以及各公司 `tried_per_company` 與 `remaining_mains_by_company`。
