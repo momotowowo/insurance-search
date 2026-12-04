@@ -36,7 +36,8 @@
 - 法國巴黎人壽（bnp）：主約 80/80 筆 TII 版本已查，有附加保險清單 50、空清單（TII 載「無」）30；證據 `data/riders/evidence/bnp-tii-main-riders-2026-12-04-grok-0948.json`
 - 台灣人壽（taiwanlife）：主約 113/113 筆 TII 版本已查，有附加保險清單 56、空清單（TII 載「無」）57；證據 `data/riders/evidence/taiwanlife-tii-main-riders-2026-12-04-grok-0950.json`
 - 凱基人壽（kgi）：主約 88/88 筆 TII 版本已查，有附加保險清單 19、空清單（TII 載「無」）69；證據 `data/riders/evidence/kgi-tii-main-riders-2026-12-04-grok-0952.json`
-- 尚未查（session 失效或時間不足）：新光人壽 161、宏泰人壽 82、保誠人壽 117。
+- 保誠人壽（pca）：主約 117/117 筆 TII 版本已查，有附加保險清單 84、空清單（TII 載「無」）33；證據 `data/riders/evidence/pca-tii-main-riders-2026-12-04-grok-0952.json`
+- 尚未查（session 失效或時間不足）：新光人壽 161、宏泰人壽 82。
 - **GPT 下一步**：用 `scripts/build_rider_shard.py SLUG EVIDENCE_JSON 2026-12-04` 把上述證據檔轉成 `data/riders` 主約→附約連結。兩端皆須現售、只採主約頁明列的精確附約編號，不可猜名稱／家族／後續版本。build 腳本 COMPANIES 目前只含 6 家，其他公司要先擴充；build 會改狀態／新增商品，先人工檢視。Grok 不跑 build、不改 data/riders/{slug}.json/.js、不改附約連結。
 <!-- GB11 END -->
 
