@@ -1,5 +1,6 @@
 window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "products": [
+    {"id":"44286","name":"安達人壽重大燒燙傷附加條款(第70次部分變更)","insurer":"安達國際人壽","original_insurer":"安達國際人壽","current_insurer":"安達國際人壽","sector":"人身保險","category":"附約","contract_type":"附約","status":"現售","sale_date":"2026-04-10","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=256211AZ1A00321A11Z10000070","terms_url":"https://life.chubb.com/tw-zh/products/riders/riders-major-burns.html","terms_status":"已補","terms_source":"https://life.chubb.com/tw-zh/products/riders/riders-major-burns.html","terms_checked_at":"2026-12-04","source":"官網+保發中心","source_name":"安達人壽官網及保發中心商品詳細頁","source_url":"https://life.chubb.com/tw-zh/products/riders/riders-major-burns.html","rider_source_checked_at":"2026-12-04"},
     {"id":"44284","name":"國泰人壽安護一年期保險費豁免附約(第1次部分變更)","insurer":"國泰人壽","original_insurer":"國泰人壽","current_insurer":"國泰人壽","sector":"人身保險","category":"附約","status":"現售","sale_date":"2024-10-01","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=204341RZ1AX9321A11Z10000001","code":"X93","contract_type":"附約","source":"官網+保發中心","source_name":"國泰人壽商品頁及保發中心商品詳細頁","source_url":"https://www.cathaylife.com.tw/official/products/health-illness/x93","rider_source_checked_at":"2026-12-04"},
     {"id":"44285","name":"國泰人壽自由配一年定期意外住院日額傷害保險附約(第4次部分變更)","insurer":"國泰人壽","original_insurer":"國泰人壽","current_insurer":"國泰人壽","sector":"人身保險","category":"附約","status":"現售","sale_date":"2024-08-29","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=204211RZ1ACFJ21A11Z10000004","code":"CFJ","contract_type":"附約","source":"官網+保發中心","source_name":"國泰人壽商品頁及保發中心商品詳細頁","source_url":"https://www.cathaylife.com.tw/official/products/accident/cfn","rider_source_checked_at":"2026-12-04"},
     {
@@ -35075,7 +35076,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-12-04 19:03（台北時間）",
+    "site_updated_at": "2026-12-04 19:49（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
     "count": 44197,
     "stats": {

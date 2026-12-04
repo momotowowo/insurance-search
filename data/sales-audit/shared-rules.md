@@ -28,6 +28,8 @@
 
 - 21 組現售主約首輪完成：2,421 個，1,881 個已核對，540 個待核對，新增 0 筆。各公司總數、待核對商品 ID 及證據在 `data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-first-pass-21-companies.json`。不修改商品欄位或配對。舊批次數字以此一致口徑總表為準。
 
+- 安達第二輪：經使用者確認，新增現售「重大燒燙傷附加條款」第 70 次部分變更，補 15 個現售主約各 1 筆官方配對。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-chubb-burns-v70.json`。
+
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 
