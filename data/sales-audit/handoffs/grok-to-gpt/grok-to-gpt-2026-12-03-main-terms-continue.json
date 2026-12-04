@@ -1,5 +1,5 @@
 {
-  "summary": "截至 2026-12-04 08:35（台北時間），t306u 已開始處理最新版主約缺口中的 96「官方未列」與 51「文號日不符」。本批 grok63 補第一金 2 筆（32352、32349：官方 DOCUMENT/5837、5838 最後公司備查日 2026-07-01＝銷售日）。第一金仍缺 17（15 官方未列、2 文號日不符且官方檔對上較舊無後綴版）。現售最新版缺條款改為主約 444、附約 31（屬 GPT），合計 475。較舊第 N 次仍不列入缺口。t306u 其餘公司官方來源擴大搜尋仍進行中。跳過新光／宏泰／中國人壽。每日例行任務仍暫停。",
+  "summary": "截至 2026-12-04 08:47（台北時間），使用者 t307u 核准將合庫兩筆 caveat 直接補上：grok64 已掛 33202、33190（terms_source／terms_note 寫明例外與但書）。現售最新版缺條款改為主約 442、附約 31（屬 GPT），合計 473。合庫仍缺 33186（官方最後備查 2026-10-01 晚於銷售 2025-10-01，未掛）。t306u 其餘官方未列／文號日不符組的擴大搜尋繼續（富邦、保誠、三商、安達、安聯等）。跳過新光／宏泰／中國人壽。每日例行任務仍暫停。",
   "next_steps": [
     "先讀本檔 unfinished_if_grok_gone、summary、matching_rules（含 t304u 只補最新版）、commit_procedure，以及 data/sales-audit/shared-rules.md「GPT 接手入口」。",
     "git pull --rebase（工作區先提交或清理乾淨，避免 --autostash 把 index.html token 打出衝突標記）。不可用舊檔整份覆蓋 overlay。",
@@ -12,18 +12,18 @@
   ],
   "unfinished_if_grok_gone": {
     "title": "Grok 尚未完成／若 Grok 消失由 GPT 接手",
-    "as_of": "2026-12-04 08:35（台北時間）",
-    "as_of_iso": "2026-12-04T08:35:16+08:00",
+    "as_of": "2026-12-04 08:47（台北時間）",
+    "as_of_iso": "2026-12-04T08:47:50+08:00",
     "head_at_write": "abe7a3b06ad34a0081475975d228ae4006856c0e",
-    "intro": "Grok 若消失，請從這裡接手。使用者 t304u：只要補最新一版條款，舊版不理（主約、附約相同）。t306u（96 官方未列＋51 文號日不符）進行中。grok63 已補第一金 32352、32349。目前現售最新版缺條款：主約 444、附約 31。較舊版已排除。不改已填的條款，除非有更新的官方檔。跳過新光／宏泰／中國人壽。",
+    "intro": "Grok 若消失，請從這裡接手。t304u：只補最新一版。t307u 已依使用者核准把合庫 33202、33190 例外掛上（見 terms_note）。目前現售最新版缺條款：主約 442、附約 31。t306u 其餘 A/B 擴大搜尋未完成（富邦、保誠、三商、安達、安聯等）。跳過新光／宏泰／中國人壽。",
     "id_lists": "現售且為家族最新版、仍缺條款的主約 id／品名／原因，見本檔 remaining_mains_by_company。附約最新版缺口見 remaining_riders_by_company 與 data/sales-audit/terms-gap-latest-only-2026-12-04.json。較舊版已移到 ignored_older_versions，不再列入缺口。",
     "current_counts": {
-      "latest_missing_main_terms": 444,
+      "latest_missing_main_terms": 442,
       "latest_missing_rider_terms": 31,
-      "latest_missing_terms_total": 475,
+      "latest_missing_terms_total": 473,
       "ignored_older_main": 279,
       "ignored_older_rider": 79,
-      "note": "t304u 之後只計最新版。t306u grok63 已補第一金 2 筆。附約 31 屬 GPT。數字為 2026-12-04 08:35（台北時間） 在 origin/main（8613fc2）之後扣除本批 2 筆。較舊版見 ignored_older_versions。"
+      "note": "t307u／grok64 已補合庫 2 筆例外。附約 31 屬 GPT。數字為 2026-12-04 08:47（台北時間） 自 444 再扣 2。"
     },
     "division": "Grok 只做主約最新版條款；GPT 做附約最新版條款與主約的官方附約連結。兩邊都套用 t304u：舊版不列入缺口。",
     "evidence_rules_common": [
@@ -40,8 +40,8 @@
       {
         "id": "main-terms-priority",
         "title": "現售主約缺條款（優先續做）",
-        "status": "進行中。t306u 擴大官方來源搜尋中。grok63 已補第一金 2 筆。最新版主約仍缺 444。較舊版不再列為待辦。",
-        "counts": "最新版主約仍缺 444。完整 id：本檔 remaining_mains_by_company。較舊版 279 筆見 ignored_older_versions.main。",
+        "status": "進行中。t306u 擴大官方來源搜尋中。grok63 已補第一金 2 筆；grok64 依 t307u 補合庫 2 筆例外。最新版主約仍缺 442。",
+        "counts": "最新版主約仍缺 442。完整 id：本檔 remaining_mains_by_company。",
         "next_step": "只對現售且為家族最新版者擴大官方搜尋。不要處理 ignored_older_versions。不要把最新版 PDF 掛到舊版。",
         "evidence_rules": "見 evidence_rules_common。"
       },
@@ -261,8 +261,8 @@
       {
         "id": "other-mains",
         "title": "其他剩餘最新版主約",
-        "status": "第一金最新版 17（grok63 已補 32352／32349；剩 15 官方未列、2 文號日不符且官方檔對上較舊無後綴版）。安達 20（多為官方未列、誤標 date_mismatch）。合庫 3 實為文號日問題（33186 官方最後備查 2026-10-01 晚於銷售；33202、33190 官方日早於銷售，candidate-with-caveat，未掛）。巴黎 1（42339）。全球 3（公開資訊承保範圍 PDF 有品名與 QTW／FDW／QDW 代號，但審閱期專區與商品頁無條款 PDF，不可把承保範圍摘要當條款）。凱基 3、國泰 2、遠雄 1（26666 官方 NJD 最後備查 2020-09-28 等於停售第3次 26332 的銷售日，不是第4次的檔，不可掛、非 caveat）、保誠 29、中國人壽 5（blocked）。",
-        "next_step": "續做 t306u：其餘官方未列與文號日不符組，擴大官方來源。合庫不要用共享 JV PDF，也不要把 小額終身壽險.pdf 合訂本（主約+附約）當 33190 唯一條款。"
+        "status": "合庫仍缺 33186（官方最後備查晚於銷售，未掛）。第一金 17、安達 20、巴黎 1、全球 3、凱基 3、國泰 2、遠雄 1、保誠 29、富邦 32、三商 21、安聯 9、中國人壽 5（blocked）。t307u 已把合庫 33202／33190 例外補上。",
+        "next_step": "續做 t306u：富邦、保誠、三商美邦、安達、安聯及其他剩餘官方未列／文號日不符。合庫不要用共享 JV PDF。"
       },
       {
         "id": "older-version-second-pass",
@@ -372,8 +372,8 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-04 08:35（台北時間）",
-  "last_updated_iso": "2026-12-04T08:35:16+08:00",
+  "last_updated": "2026-12-04 08:47（台北時間）",
+  "last_updated_iso": "2026-12-04T08:47:50+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": "t304u：只要有最新版的就行了，舊版的就不用理他。",
@@ -382,11 +382,11 @@
   "pointer_in": "data/sales-audit/shared-rules.md （最上方「GPT 接手入口」）",
   "division_note": "常態分工仍是 GPT 做附約、Grok 做主約。本檔是為防 Grok 中途停下，讓 GPT 能在 repo 裡自己讀到主約剩餘清單與規則並續做。若雙方同時進行：GPT 勿與 Grok 同一批改同一主約條款欄；每次提交前必 pull。",
   "progress": {
-    "as_of": "2026-12-04 08:35（台北時間）",
-    "as_of_iso": "2026-12-04T08:35:16+08:00",
+    "as_of": "2026-12-04 08:47（台北時間）",
+    "as_of_iso": "2026-12-04T08:47:50+08:00",
     "head_at_write": "abe7a3b06ad34a0081475975d228ae4006856c0e",
-    "live_token_expected_before_this_commit": "sales-20261204-grok62-latest-only-gaps",
-    "live_site_updated_at_before_this_commit": "2026-12-04 07:35（台北時間）",
+    "live_token_expected_before_this_commit": "sales-20261204-grok63-firstlife-terms",
+    "live_site_updated_at_before_this_commit": "2026-12-04 08:35（台北時間）",
     "last_completed_batches": [
       {
         "batch": "grok54",
@@ -492,6 +492,21 @@
           "32349"
         ],
         "note": "官方 DOCUMENT/5837、5838 最後公司備查日改與銷售日 2026-07-01 相符，已補。第一金仍缺 17。"
+      },
+      {
+        "batch": "grok64",
+        "company": "合作金庫人壽",
+        "filled": 2,
+        "token": "sales-20261204-grok64-tcb-approved-terms",
+        "site_updated_at": "2026-12-04 08:47（台北時間）",
+        "live_verified": false,
+        "product_commit": "",
+        "hash_commit": "",
+        "ids": [
+          "33202",
+          "33190"
+        ],
+        "note": "t307u 使用者核准例外。33202 官方備查日早於銷售日；33190 採用主約＋附約合訂本（逕修日＝銷售日）。terms_note 已寫明。"
       }
     ],
     "onsale_missing_terms": 913,
@@ -675,14 +690,16 @@
       "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/farglory/"
     },
     "合作金庫人壽": {
-      "status": "grok47／grok50 已補；仍缺 4（1 較舊 33115 latest=33174；其餘最新但文號／檔案日與銷售日不一致）。本清單若將部分列為 not_officially_listed，以 tcb audit 的文號說明為準。",
+      "status": "grok47／grok50 已補多數；t307u／grok64 依使用者核准例外補上 33202、33190。仍缺 1：33186（官方最後備查 2026-10-01 晚於銷售 2025-10-01）。絕對不要把共享 JV_Info_1_20260427.pdf 當條款。",
       "sources": [
         "合庫 my.tcb-life.com.tw SPA、/api/component/byCustomUrl",
         "官方文號清單"
       ],
-      "audit": "data/sales-audit/grok-tcb-latest-terms-2026-12-03.json",
+      "audit": "data/sales-audit/grok-tcb-user-approved-terms-2026-12-04.json",
       "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/tcb/",
-      "notes": "絕對不要把共享 JV_Info_1_20260427.pdf 當作新的 terms_url。允許合作金庫↔合作金庫。"
+      "notes": "絕對不要把共享 JV_Info_1_20260427.pdf 當作新的 terms_url。允許合作金庫↔合作金庫。",
+      "last_batch": "grok64",
+      "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-04-tcb-user-approved-terms.json"
     },
     "法國巴黎人壽": {
       "status": "grok48／grok52 已補；仍缺 3，皆較舊版本：41880 latest=42216、42235 latest=42358、42339 latest=42337。",
@@ -769,7 +786,7 @@
     "shared_rules": "data/sales-audit/shared-rules.md",
     "working_evidence_not_in_repo": "/workspace/terms-fill-20261203/（勿提交；勿碰 /workspace/terms_probe/）"
   },
-  "remaining_main_total": 444,
+  "remaining_main_total": 442,
   "remaining_by_company_counts": {
     "新光人壽": 216,
     "宏泰人壽": 76,
@@ -783,7 +800,7 @@
     "全球人壽": 3,
     "凱基人壽": 3,
     "台灣人壽": 3,
-    "合作金庫人壽": 3,
+    "合作金庫人壽": 1,
     "元大人壽": 2,
     "國泰人壽": 2,
     "南山人壽": 1,
@@ -8727,30 +8744,12 @@
     },
     {
       "insurer": "合作金庫人壽",
-      "remaining_main": 3,
+      "remaining_main": 1,
       "reason_counts": {
-        "not_officially_listed": 3
+        "date_mismatch": 1
       },
       "skipped": false,
       "items": [
-        {
-          "id": "33190",
-          "name": "合作金庫人壽金富通小額終身壽險(第2次部分變更)",
-          "insurer": "合作金庫人壽",
-          "kind": "主約",
-          "category": "未分類",
-          "status": "現售",
-          "sale_date": "2026-01-01",
-          "N": 2,
-          "base_name": "合作金庫人壽金富通小額終身壽險",
-          "reason_category": "not_officially_listed",
-          "latest_id": "33190",
-          "latest_name": "合作金庫人壽金富通小額終身壽險(第2次部分變更)",
-          "latest_status": "現售",
-          "latest_sale_date": "2026-01-01",
-          "latest_pick": "max_N",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。"
-        },
         {
           "id": "33186",
           "name": "合作金庫人壽美利安心美元養老保險-定期給付型(第1次部分變更)",
@@ -8761,31 +8760,13 @@
           "sale_date": "2025-10-01",
           "N": 1,
           "base_name": "合作金庫人壽美利安心美元養老保險-定期給付型",
-          "reason_category": "not_officially_listed",
+          "reason_category": "date_mismatch",
           "latest_id": "33186",
           "latest_name": "合作金庫人壽美利安心美元養老保險-定期給付型(第1次部分變更)",
           "latest_status": "現售",
           "latest_sale_date": "2025-10-01",
           "latest_pick": "max_N",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。"
-        },
-        {
-          "id": "33202",
-          "name": "合作金庫人壽真美豐華美元利率變動型終身壽險－定期給付型（第1次部分變更）",
-          "insurer": "合作金庫人壽",
-          "kind": "主約",
-          "category": "未分類",
-          "status": "現售",
-          "sale_date": "2026-02-26",
-          "N": 1,
-          "base_name": "合作金庫人壽真美豐華美元利率變動型終身壽險-定期給付型",
-          "reason_category": "not_officially_listed",
-          "latest_id": "33202",
-          "latest_name": "合作金庫人壽真美豐華美元利率變動型終身壽險－定期給付型（第1次部分變更）",
-          "latest_status": "現售",
-          "latest_sale_date": "2026-02-26",
-          "latest_pick": "max_N",
-          "reason": "至目前已查之官方條款／商品專區，未找到可唯一對上此最新現售主約且文號日與銷售日一致的條款 PDF；可再擴大官方站內搜尋。"
+          "reason": "官方 UEI1 條款 PDF 最後備查日 2026-10-01 晚於銷售日 2025-10-01，可能是更新版申報，未掛；不在 t307u 核准範圍。"
         }
       ]
     },
@@ -8969,8 +8950,8 @@
     }
   ],
   "commit_hash": "abe7a3b06ad34a0081475975d228ae4006856c0e",
-  "release_token": "sales-20261204-grok63-firstlife-terms",
-  "site_updated_at": "2026-12-04 08:35（台北時間）",
+  "release_token": "sales-20261204-grok64-tcb-approved-terms",
+  "site_updated_at": "2026-12-04 08:47（台北時間）",
   "commit_short": "abe7a3b",
   "ignored_older_versions": {
     "rule": "t304u：較舊第 N 次不列入缺口。下列為現售且缺條款、但不是同底名家族最新版者。",
@@ -17486,6 +17467,7 @@
     "t300u",
     "t301u",
     "t304u",
-    "t306u"
+    "t306u",
+    "t307u"
   ]
 }
