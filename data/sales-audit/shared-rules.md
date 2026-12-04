@@ -26,6 +26,8 @@
 - 台灣人壽全量首輪：178 個現售主約最新版；新增 0 筆，12 個主約待核對。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch07-taiwanlife.json`。
 - 回報口徑：含已有附約清單的現售主約；每家查完一輪即計完成，另列未解筆數。累計首輪 3 家（中華郵政、富邦、台灣人壽），其餘 18 家。未以本批修改主約條款、附約商品或連結。
 
+- 21 組現售主約首輪完成：2,421 個，1,881 個已核對，540 個待核對，新增 0 筆。各公司總數、待核對商品 ID 及證據在 `data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-first-pass-21-companies.json`。不修改商品欄位或配對。舊批次數字以此一致口徑總表為準。
+
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 

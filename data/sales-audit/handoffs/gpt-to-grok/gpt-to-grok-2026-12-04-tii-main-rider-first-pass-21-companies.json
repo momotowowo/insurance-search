@@ -1,0 +1,3910 @@
+{
+  "title": "21 組現售主約及可附加附約首輪總表",
+  "base_main": "3f4afc7b6dca1553a0045548549eec98a5b2aadc",
+  "updated_at": "2026-12-04 18:46（台北時間）",
+  "release_token": "sales-20261204-gpt-rider-first-pass-21",
+  "scope": "站內現售主約最新版，以保發中心商品代號去重。中國人壽舊名資料保留站內分類、與凱基分列；法國巴黎與合庫異體字合併。只有精確證據才補，不使用反向或官網推配對。這是首輪依保發中心明細、舊交接與官網的比對；未能取得、資料矛盾或未能判讀均留待查；可核實沒有現售可附加附約也計成功。",
+  "stats": {
+    "companies": 21,
+    "total": 2421,
+    "verified": 1881,
+    "unverified": 540,
+    "pairs_added": 0
+  },
+  "notes": [
+    "中華郵政金采人生官網確認銷售，未收錄站內，不計入 12 個，另追保發中心。",
+    "第一金先報 117，統一辨識中文『第 N 次部分變更』後，排除 11 個舊版，改 106；待核對改 14。",
+    "先前正式上線國泰 37 筆、安聯 20 筆、保誠 2 筆保留，不計入本批新配對。",
+    "本批未改任何商品欄位或主附約關係。"
+  ],
+  "companies": [
+    {
+      "company": "中華郵政簡易壽險",
+      "total": 12,
+      "verified": 12,
+      "unverified": 0,
+      "pairs_added": 0,
+      "pending": [
+        {
+          "name": "郵政簡易人壽金采人生終身保險",
+          "sale_date_from_official": "2026-11-25",
+          "source": "https://www.post.gov.tw/post/internet/Insurance/index.jsp?ID=4010102&IP_ID=920926C9-3FF9-400C-8C73-433C82B7E7AF&page_type=3",
+          "reason": "官方已列現售，但尚未對到 TII 精確主約明細；不猜配對；本批不動主約欄位。"
+        }
+      ],
+      "evidence": [
+        "data/riders/evidence/post-tii-main-riders-2026-12-04-grok-0933.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch45-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch51-2026-11-26.json",
+        "data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch05-post.json"
+      ],
+      "official_cross_check_reference": null
+    },
+    {
+      "company": "富邦人壽",
+      "total": 242,
+      "verified": 227,
+      "unverified": 15,
+      "pairs_added": 0,
+      "pending": {
+        "main_count": 15,
+        "unreadable": [
+          "18841",
+          "19307",
+          "19033",
+          "20216",
+          "44276"
+        ],
+        "rider_exact_version_not_resolved": [
+          "18976",
+          "21769",
+          "18257",
+          "18333",
+          "18381",
+          "21599",
+          "21593",
+          "21767",
+          "19578",
+          "21557"
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/fubon-tii-main-riders-2026-12-04-grok-0937.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch44-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch47-2026-11-26.json",
+        "data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch06-fubon.json"
+      ],
+      "official_cross_check_reference": "https://www.fubon.com/life/product/"
+    },
+    {
+      "company": "台灣人壽",
+      "total": 178,
+      "verified": 166,
+      "unverified": 12,
+      "pairs_added": 0,
+      "pending": {
+        "main_count": 12,
+        "no_exact_tii": [
+          "00880",
+          "00881",
+          "00882",
+          "00816",
+          "44259",
+          "00837"
+        ],
+        "unreadable": [
+          "06029",
+          "06028",
+          "00878"
+        ],
+        "missing_raw_evidence": [
+          "00905"
+        ],
+        "unresolved_pair": [
+          "05957",
+          "06049"
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/taiwanlife-tii-main-riders-2026-12-04-grok-0950.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch40-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch41-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch45-2026-11-26.json",
+        "data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch07-taiwanlife.json"
+      ],
+      "official_cross_check_reference": "https://www.taiwanlife.com/product-feature-protection-product/"
+    },
+    {
+      "company": "南山人壽",
+      "total": 126,
+      "verified": 74,
+      "unverified": 52,
+      "pairs_added": 0,
+      "pending": {
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "15030"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14943"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14935"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14910"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14931"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "15005"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14934"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14940"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "15047"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00520"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "15035"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00524"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00525"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00526"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14918"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14969"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14936"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14912"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "15031"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14972"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14929"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14945"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14916"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14944"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "15006"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14933"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14970"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00546"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14968"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00550"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14937"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14941"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14902"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "15012"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00639"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "15022"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "15026"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00599"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14911"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00572"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00573"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "14915"
+            ],
+            "targets": []
+          }
+        ],
+        "指定附約版次或現售狀態未核實": [
+          {
+            "ids": [
+              "14995"
+            ],
+            "targets": [
+              "206191AZ1A30123A11Z10000007"
+            ]
+          },
+          {
+            "ids": [
+              "14981"
+            ],
+            "targets": [
+              "206191AZ1A30123A11Z10000007"
+            ]
+          },
+          {
+            "ids": [
+              "00607"
+            ],
+            "targets": [
+              "206191AZ1A30123A11Z10000007"
+            ]
+          },
+          {
+            "ids": [
+              "15003"
+            ],
+            "targets": [
+              "206211RZ1A30821A11Z10000001"
+            ]
+          },
+          {
+            "ids": [
+              "00579"
+            ],
+            "targets": [
+              "206191AZ1A30123A11Z10000007"
+            ]
+          },
+          {
+            "ids": [
+              "14979"
+            ],
+            "targets": [
+              "206191AZ1A30123A11Z10000007"
+            ]
+          },
+          {
+            "ids": [
+              "14989"
+            ],
+            "targets": [
+              "206191AZ1A30123A11Z10000007"
+            ]
+          },
+          {
+            "ids": [
+              "14694"
+            ],
+            "targets": [
+              "206311AZ1A30621A11Z10000002"
+            ]
+          }
+        ],
+        "待查：無保發精確代號": [
+          {
+            "ids": [
+              "44133"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00642"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/nanshan-tii-main-riders-2026-12-04-grok-0945.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch40-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch53-2026-11-26.json",
+        "https://insprod.tii.org.tw/DetailList.aspx?productId=206121MZ1A30922B11Z10000000"
+      ],
+      "official_cross_check_reference": "https://www.nanshanlife.com.tw/nanshanlife/about-public-info-product/"
+    },
+    {
+      "company": "臺銀人壽",
+      "total": 46,
+      "verified": 46,
+      "unverified": 0,
+      "pairs_added": 0,
+      "pending": {},
+      "evidence": [
+        "data/riders/evidence/bot-tii-main-riders-2026-12-04-grok-0942.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch45-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch48-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch49-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.twfhclife.com.tw/wp-content/uploads/5-2.pdf"
+    },
+    {
+      "company": "友邦人壽",
+      "total": 40,
+      "verified": 39,
+      "unverified": 1,
+      "pairs_added": 0,
+      "pending": {
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "44241"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/aia-tii-main-riders-2026-12-04-grok-0942.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch53-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch54-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.aia.com.tw/zh-tw/help-and-support/important-info/clauses"
+    },
+    {
+      "company": "全球人壽",
+      "total": 75,
+      "verified": 51,
+      "unverified": 24,
+      "pairs_added": 0,
+      "pending": {
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "44171"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44152"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44154"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44179"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44157"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44177"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44183"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44164"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44180"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44173"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44174"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44176"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44150"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44156"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44155"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44175"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44178"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44158"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44151"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44181"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44172"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44182"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44153"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44170"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/global-tii-main-riders-2026-12-04-grok-0948.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch45-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch53-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.transglobe.com.tw/api/CommodityDownloadViewServlet?channel=br&source=mpos"
+    },
+    {
+      "company": "第一金人壽",
+      "total": 106,
+      "verified": 92,
+      "unverified": 14,
+      "pairs_added": 0,
+      "pending": {
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "32057"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "32012"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "32333"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "32334"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "32313"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "32315"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "32314"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "32332"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：主約銷售狀態差異": [
+          {
+            "ids": [
+              "32307"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "32347"
+            ],
+            "targets": []
+          }
+        ],
+        "指定附約版次或現售狀態未核實": [
+          {
+            "ids": [
+              "31763"
+            ],
+            "targets": [
+              "221211AZ1A00121A11Z10000038"
+            ]
+          },
+          {
+            "ids": [
+              "31767"
+            ],
+            "targets": [
+              "221211AZ1A00121A11Z10000038"
+            ]
+          },
+          {
+            "ids": [
+              "31757"
+            ],
+            "targets": [
+              "221211AZ1A00121A11Z10000038"
+            ]
+          },
+          {
+            "ids": [
+              "31760"
+            ],
+            "targets": [
+              "221211AZ1A00121A11Z10000038"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/firstlife-tii-main-riders-2026-12-04-grok-0940.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch51-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.firstlife.com.tw/FirstWeb/information/detail_201.html"
+    },
+    {
+      "company": "安達國際人壽",
+      "total": 161,
+      "verified": 127,
+      "unverified": 34,
+      "pairs_added": 0,
+      "pending": {
+        "指定附約版次或現售狀態未核實": [
+          {
+            "ids": [
+              "01546",
+              "36571"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36528",
+              "01549"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36768",
+              "01553"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36731",
+              "01557"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36563",
+              "01561"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36561",
+              "01563"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36739",
+              "01568"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36651",
+              "01570"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36542",
+              "01576"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36572",
+              "01578"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36741",
+              "01579"
+            ],
+            "targets": [
+              "256191AV1A00123Z11E90000001"
+            ]
+          },
+          {
+            "ids": [
+              "36755",
+              "01582"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36580",
+              "01584"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36745",
+              "01585"
+            ],
+            "targets": [
+              "256191AV1A00123Z11E90000001"
+            ]
+          },
+          {
+            "ids": [
+              "36759",
+              "01592"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36604",
+              "01594"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          },
+          {
+            "ids": [
+              "36645",
+              "01596"
+            ],
+            "targets": [
+              "256211AZ1A00321A11Z10000070"
+            ]
+          }
+        ],
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "36753",
+              "01548"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "36754",
+              "01551"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "36735",
+              "01564"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "36758",
+              "01566"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "36746",
+              "01573"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "36769",
+              "01574"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "36743",
+              "01580"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "36747",
+              "01586"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "36770",
+              "01598"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42444"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42446"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42441"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42445"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：明細缺少可判讀清單": [
+          {
+            "ids": [
+              "36771",
+              "01533"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42438"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：無保發精確代號": [
+          {
+            "ids": [
+              "01602"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01536"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/chubb-tii-main-riders-2026-12-04-grok-0940.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch43-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch51-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch55-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://life.chubb.com/tw-zh/customer/product-terms/download.html"
+    },
+    {
+      "company": "遠雄人壽",
+      "total": 96,
+      "verified": 35,
+      "unverified": 61,
+      "pairs_added": 0,
+      "pending": {
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "26664"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26663"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26625"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02717"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02719"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02729"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02720"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02722"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02724"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02725"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02726"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02727"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02728"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26648"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02733"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02736"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02737"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02738"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26637"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26638"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26662"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26622"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26659"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02654"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26595"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26628"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02703"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26606"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02661"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26613"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26610"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26592"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26650"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02749"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02753"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26639"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26632"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02755"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26611"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26636"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02676"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02680"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02684"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26617"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：無保發精確代號": [
+          {
+            "ids": [
+              "02721"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02723"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02658"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02751"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：主約銷售狀態差異": [
+          {
+            "ids": [
+              "26635"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "02701"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26640"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26633"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "26623"
+            ],
+            "targets": []
+          }
+        ],
+        "指定附約版次或現售狀態未核實": [
+          {
+            "ids": [
+              "02734"
+            ],
+            "targets": [
+              "216391AZ1A06823A11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "02735"
+            ],
+            "targets": [
+              "216391AZ1A06823A11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "02757"
+            ],
+            "targets": [
+              "216391AZ1A06823A11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "02758"
+            ],
+            "targets": [
+              "216391AZ1A06823A11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "02760"
+            ],
+            "targets": [
+              "216391AZ1A06823A11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "02761"
+            ],
+            "targets": [
+              "216391AZ1A06823A11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "26415"
+            ],
+            "targets": [
+              "216211RZ1A37521A11Z10000000"
+            ]
+          }
+        ],
+        "待查：明細缺少可判讀清單": [
+          {
+            "ids": [
+              "02746"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/farglory-tii-main-riders-2026-12-04-grok-0948.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch45-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-fix-batch50-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.fglife.com.tw/initGoodsInfoDetail.html?insType=A&planCode=WP1&planType=1"
+    },
+    {
+      "company": "元大人壽",
+      "total": 91,
+      "verified": 78,
+      "unverified": 13,
+      "pairs_added": 0,
+      "pending": {
+        "待查：無保發精確代號": [
+          {
+            "ids": [
+              "44254"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44251"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44250"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44249"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44248"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44253"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44256"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44255"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "44187"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44188"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44189"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44185"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44186"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/yuanta-tii-main-rider-gap-2026-12-04-batch02.json",
+        "data/riders/evidence/yuanta-tii-main-riders-2026-12-04-grok-0942.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch45-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch51-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch52-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch53-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.yuantalife.com.tw/products/overview/"
+    },
+    {
+      "company": "合作金庫人壽",
+      "total": 62,
+      "verified": 57,
+      "unverified": 5,
+      "pairs_added": 0,
+      "pending": {
+        "待查：明細缺少可判讀清單": [
+          {
+            "ids": [
+              "33167"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "33154"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "33173"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "33143"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "33153"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/tcb-tii-main-rider-gap-2026-12-04-batch01.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch45-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch46-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch47-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch51-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch54-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch55-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://my.tcb-life.com.tw/public-info/"
+    },
+    {
+      "company": "三商美邦人壽",
+      "total": 128,
+      "verified": 127,
+      "unverified": 1,
+      "pairs_added": 0,
+      "pending": {
+        "待查：明細缺少可判讀清單": [
+          {
+            "ids": [
+              "22682"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/mercuries-tii-main-riders-2026-12-04-grok-0933.json"
+      ],
+      "official_cross_check_reference": "https://www.esunlife.com.tw/sites/portal/home"
+    },
+    {
+      "company": "中國人壽",
+      "total": 8,
+      "verified": 7,
+      "unverified": 1,
+      "pairs_added": 0,
+      "pending": {
+        "指定附約版次或現售狀態未核實": [
+          {
+            "ids": [
+              "12487"
+            ],
+            "targets": [
+              "205341RZ1A00922B11Z10000004"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/kgi-tii-main-riders-2026-12-04-grok-0952.json"
+      ],
+      "official_cross_check_reference": null
+    },
+    {
+      "company": "新光人壽",
+      "total": 224,
+      "verified": 174,
+      "unverified": 50,
+      "pairs_added": 0,
+      "pending": {
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "17794"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17584"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17741"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17760"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17655"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17764"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17654"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17697"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17656"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17808"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17802"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17776"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17713"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17720"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17815"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17812"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17777"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17696"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17660"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17694"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17662"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17807"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17800"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17692"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17663"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17801"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17740"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17659"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17700"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17803"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17688"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17813"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17724"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17755"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17762"
+            ],
+            "targets": []
+          }
+        ],
+        "指定附約版次或現售狀態未核實": [
+          {
+            "ids": [
+              "17670"
+            ],
+            "targets": [
+              "208211AZ1A01021A11Z10000000",
+              "208211AZ1A01121A11Z10000000",
+              "208211AZ1A01221A11Z10000000"
+            ]
+          },
+          {
+            "ids": [
+              "17550"
+            ],
+            "targets": [
+              "208211AZ1A00421A11Z10000003"
+            ]
+          },
+          {
+            "ids": [
+              "17548"
+            ],
+            "targets": [
+              "208211AZ1A00421A11Z10000003"
+            ]
+          },
+          {
+            "ids": [
+              "17546"
+            ],
+            "targets": [
+              "208211AZ1A00921A11Z10000000"
+            ]
+          },
+          {
+            "ids": [
+              "17608"
+            ],
+            "targets": [
+              "208191AZ1A00322A11E10000000"
+            ]
+          },
+          {
+            "ids": [
+              "17559"
+            ],
+            "targets": [
+              "208391AZ1A00222A11E10000000"
+            ]
+          },
+          {
+            "ids": [
+              "17544"
+            ],
+            "targets": [
+              "208211AZ1A00721A11Z10000003"
+            ]
+          },
+          {
+            "ids": [
+              "17534"
+            ],
+            "targets": [
+              "208211AZ1A00721A11Z10000003",
+              "208211AZ1A00921A11Z10000000"
+            ]
+          },
+          {
+            "ids": [
+              "17294"
+            ],
+            "targets": [
+              "208341RZ1A00422B11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "17280"
+            ],
+            "targets": [
+              "208341RZ1A00422B11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "17355"
+            ],
+            "targets": [
+              "208341RZ1A00422B11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "17269"
+            ],
+            "targets": [
+              "208341RZ1A00422B11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "17316"
+            ],
+            "targets": [
+              "208341RZ1A00422B11Z10000004"
+            ]
+          }
+        ],
+        "待查：明細缺少可判讀清單": [
+          {
+            "ids": [
+              "17578"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "17698"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/skl-tii-main-riders-2026-12-04-grok-0957.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch44-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch47-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch48-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.skl.com.tw/"
+    },
+    {
+      "company": "宏泰人壽",
+      "total": 83,
+      "verified": 75,
+      "unverified": 8,
+      "pairs_added": 0,
+      "pending": {
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "27784"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "27559"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "27868"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "27807"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "27880"
+            ],
+            "targets": []
+          }
+        ],
+        "指定附約版次或現售狀態未核實": [
+          {
+            "ids": [
+              "27746"
+            ],
+            "targets": [
+              "217291AZ1A00121A11Z10000000"
+            ]
+          },
+          {
+            "ids": [
+              "27739"
+            ],
+            "targets": [
+              "217291AZ1A00121A11Z10000000"
+            ]
+          },
+          {
+            "ids": [
+              "27752"
+            ],
+            "targets": [
+              "217291AZ1A00121A11Z10000000"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/hontai-tii-main-riders-2026-12-04-grok-0955.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch43-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch44-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch51-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.hontai.com.tw/"
+    },
+    {
+      "company": "法國巴黎人壽",
+      "total": 126,
+      "verified": 72,
+      "unverified": 54,
+      "pairs_added": 0,
+      "pending": {
+        "待查：明細缺少可判讀清單": [
+          {
+            "ids": [
+              "42061",
+              "01679"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42062",
+              "01680"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：缺原始明細": [
+          {
+            "ids": [
+              "42291",
+              "01742"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42269",
+              "01746"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42300",
+              "01745"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42295",
+              "01752"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42303",
+              "01758"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42299",
+              "01775"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42287",
+              "01774"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42278",
+              "01710"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42308",
+              "01718"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42266",
+              "01723"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42277",
+              "01784"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42283",
+              "01783"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42265",
+              "01727"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42261",
+              "01728"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42240"
+            ],
+            "targets": []
+          }
+        ],
+        "舊查核：有清單": [
+          {
+            "ids": [
+              "42354",
+              "01702"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42355",
+              "01703"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "42338"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01674"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01675"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01736",
+              "42352"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42256"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42312"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42246"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01688"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01748",
+              "42315"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42272"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42244"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42288"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01695"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01755",
+              "42330"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42249"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01698"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42238"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42260"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42344"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42345"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42289"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42241"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42275"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42271"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01780",
+              "42348"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01779",
+              "42346"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42305"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42254"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42250"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "42310"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01730"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01790",
+              "42324"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01732"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01792",
+              "42320"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：無保發精確代號": [
+          {
+            "ids": [
+              "01662"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/bnp-tii-main-riders-2026-12-04-grok-0948.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch44-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://life.cardif.com.tw/zh/a59"
+    },
+    {
+      "company": "保誠人壽",
+      "total": 193,
+      "verified": 126,
+      "unverified": 67,
+      "pairs_added": 0,
+      "pending": {
+        "待查：無保發精確代號": [
+          {
+            "ids": [
+              "00197"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "07717"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00081",
+              "07838"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00082"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00086"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00032"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00088"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "07715"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00098"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00104",
+              "07817"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00106",
+              "07815"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00107"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00110"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00111",
+              "07843"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00112",
+              "07828"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00130",
+              "07798"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "07804",
+              "00132"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "07805",
+              "00133"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00134"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "07813",
+              "00139"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00143",
+              "07829"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00144"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00145"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "07803",
+              "00146"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "07802",
+              "00147"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00150"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00152"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00156"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00160",
+              "07840"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "07811",
+              "00161"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00171",
+              "07824"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00179",
+              "07841"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00180"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00181",
+              "07833"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00187"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00190",
+              "07831"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00194"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00195"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "07716"
+            ],
+            "targets": []
+          }
+        ],
+        "指定附約版次或現售狀態未核實": [
+          {
+            "ids": [
+              "07704"
+            ],
+            "targets": [
+              "203211AZ1A00121A11Z10000011"
+            ]
+          },
+          {
+            "ids": [
+              "07519"
+            ],
+            "targets": [
+              "203341RZ1A00422B11Z10000003",
+              "203341RZ4B00122B11Z10000003"
+            ]
+          },
+          {
+            "ids": [
+              "00198"
+            ],
+            "targets": [
+              "203191AV1A00423Z11E90000002"
+            ]
+          },
+          {
+            "ids": [
+              "00199"
+            ],
+            "targets": [
+              "203191AV1A00423Z11E90000002"
+            ]
+          },
+          {
+            "ids": [
+              "07499"
+            ],
+            "targets": [
+              "203321RZ1A00322A11Z10000001"
+            ]
+          },
+          {
+            "ids": [
+              "07528"
+            ],
+            "targets": [
+              "203321RZ1A00322A11Z10000001"
+            ]
+          },
+          {
+            "ids": [
+              "07491"
+            ],
+            "targets": [
+              "203321RZ1A00322A11Z10000001"
+            ]
+          },
+          {
+            "ids": [
+              "07694"
+            ],
+            "targets": [
+              "203211AZ1A00121A11Z10000011"
+            ]
+          },
+          {
+            "ids": [
+              "07523"
+            ],
+            "targets": [
+              "203341RZ1A00422B11Z10000003",
+              "203341RZ4B00122B11Z10000003"
+            ]
+          },
+          {
+            "ids": [
+              "07524"
+            ],
+            "targets": [
+              "203321RZ1A00322A11Z10000001"
+            ]
+          },
+          {
+            "ids": [
+              "07381"
+            ],
+            "targets": [
+              "203321RZ1A00322A11Z10000001"
+            ]
+          },
+          {
+            "ids": [
+              "07541"
+            ],
+            "targets": [
+              "203191AV1A00423Z11E90000000"
+            ]
+          },
+          {
+            "ids": [
+              "07500"
+            ],
+            "targets": [
+              "203321RZ1A00322A11Z10000001"
+            ]
+          },
+          {
+            "ids": [
+              "07578"
+            ],
+            "targets": [
+              "203211AZ1A00121A11Z10000010",
+              "203211AZ1A00221A11Z10000009",
+              "203321RZ1A00322A11Z10000001"
+            ]
+          },
+          {
+            "ids": [
+              "07577"
+            ],
+            "targets": [
+              "203211AZ1A00121A11Z10000010",
+              "203211AZ1A00221A11Z10000009",
+              "203321RZ1A00322A11Z10000001"
+            ]
+          },
+          {
+            "ids": [
+              "07482"
+            ],
+            "targets": [
+              "203341RZ1A00422B11Z10000003",
+              "203341RZ4B00122B11Z10000003"
+            ]
+          },
+          {
+            "ids": [
+              "07527"
+            ],
+            "targets": [
+              "203131RZ1A00222B11Z1000004"
+            ]
+          },
+          {
+            "ids": [
+              "07507"
+            ],
+            "targets": [
+              "203131RZ1A00222B11Z1000004"
+            ]
+          },
+          {
+            "ids": [
+              "07731"
+            ],
+            "targets": [
+              "203191AV1A00123A11Z90000001"
+            ]
+          },
+          {
+            "ids": [
+              "07749"
+            ],
+            "targets": [
+              "203191AV1A00123A11Z90000001"
+            ]
+          },
+          {
+            "ids": [
+              "07729"
+            ],
+            "targets": [
+              "203191AV1A00123A11Z90000001"
+            ]
+          },
+          {
+            "ids": [
+              "07752"
+            ],
+            "targets": [
+              "203191AV1A00123A11Z90000001"
+            ]
+          },
+          {
+            "ids": [
+              "07534"
+            ],
+            "targets": [
+              "203131RZ1A00222B11Z1000004"
+            ]
+          },
+          {
+            "ids": [
+              "07636"
+            ],
+            "targets": [
+              "203191AV1A00323A11Z90000002"
+            ]
+          },
+          {
+            "ids": [
+              "07639"
+            ],
+            "targets": [
+              "203191AV1A00323A11Z90000002"
+            ]
+          },
+          {
+            "ids": [
+              "07633"
+            ],
+            "targets": [
+              "203191AV1A00323A11Z90000002"
+            ]
+          },
+          {
+            "ids": [
+              "07641"
+            ],
+            "targets": [
+              "203191AV1A00323A11Z90000002"
+            ]
+          },
+          {
+            "ids": [
+              "07580"
+            ],
+            "targets": [
+              "203211AZ1A00121A11Z10000010",
+              "203211AZ1A00221A11Z10000009",
+              "203321RZ1A00322A11Z10000001"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/pca-tii-main-rider-verified-2026-12-04-batch03.json",
+        "data/riders/evidence/pca-tii-main-riders-2026-12-04-grok-0952.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch39-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch45-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.pcalife.com.tw/zh/public-info/"
+    },
+    {
+      "company": "凱基人壽",
+      "total": 163,
+      "verified": 85,
+      "unverified": 78,
+      "pairs_added": 0,
+      "pending": {
+        "待查：無保發精確代號": [
+          {
+            "ids": [
+              "00284"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00306"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44131"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44283"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "12964"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12861"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00317"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00318"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12863"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00326"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00327"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12917"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00329"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12692"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00331"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12883"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12870"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00340"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12856"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12873"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12903"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12897"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12923"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12844"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00382"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00383"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12858"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12871"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12962"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00392"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00393"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12892"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12749"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12617"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00416"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12865"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00429"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00430"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12890"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00433"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00434"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12957"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00436"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12902"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00439"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00444"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00445"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00446"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00447"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12857"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00455"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12912"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12879"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12853"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12889"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12855"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00476"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00477"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12915"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00482"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00492"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12851"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12893"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "12952"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00497"
+            ],
+            "targets": []
+          }
+        ],
+        "指定附約版次或現售狀態未核實": [
+          {
+            "ids": [
+              "12847"
+            ],
+            "targets": [
+              "205211AZ1A00121A11Z10000009",
+              "205211AZ1A00221A11Z10000020",
+              "205211AZ1A00521A11Z10000018",
+              "205211AZ1A00621A11Z10000004"
+            ]
+          },
+          {
+            "ids": [
+              "00341"
+            ],
+            "targets": [
+              "205213RZ1A00121A11Z10000002",
+              "205313AZ1A00221A11Z10000002",
+              "205313AZ1A01021A11Z10000003",
+              "205313AZ1A01121A11Z10000004",
+              "205313AZ1A01221A11Z10000005"
+            ]
+          },
+          {
+            "ids": [
+              "00342"
+            ],
+            "targets": [
+              "205133AZ2A00121A11Z10000014",
+              "205313AZ1A00921A11Z10000005"
+            ]
+          },
+          {
+            "ids": [
+              "00345"
+            ],
+            "targets": [
+              "205313AZ1A01221A11Z10000005"
+            ]
+          },
+          {
+            "ids": [
+              "00346"
+            ],
+            "targets": [
+              "205213RZ1A00121A11Z10000002",
+              "205313AZ1A00321A11Z10000009",
+              "205313AZ1A00421A11Z10000008",
+              "205313AZ1A00521A11Z10000007",
+              "205313AZ1A00621A11Z10000007",
+              "205313AZ1A00721A11Z10000007",
+              "205313AZ1A00821A11Z10000007",
+              "205313AZ1A00921A11Z10000005",
+              "205313AZ1A01221A11Z10000005",
+              "205313AZ1A01621A11Z10000008",
+              "205313AZ1A01721A11Z10000008"
+            ]
+          },
+          {
+            "ids": [
+              "00348"
+            ],
+            "targets": [
+              "205213RZ1A00121A11Z10000002",
+              "205313AZ1A00521A11Z10000007",
+              "205313AZ1A00921A11Z10000005",
+              "205313AZ1A01021A11Z10000003",
+              "205313AZ1A01121A11Z10000004",
+              "205313AZ1A01221A11Z10000005"
+            ]
+          },
+          {
+            "ids": [
+              "00350"
+            ],
+            "targets": [
+              "205213RZ1A00121A11Z10000002",
+              "205313AZ1A00421A11Z10000008",
+              "205313AZ1A00521A11Z10000007",
+              "205313AZ1A00621A11Z10000007",
+              "205313AZ1A00721A11Z10000007",
+              "205313AZ1A00821A11Z10000007",
+              "205313AZ1A00921A11Z10000005",
+              "205313AZ1A01221A11Z10000005",
+              "205313AZ1A01621A11Z10000008",
+              "205313AZ1A01721A11Z10000008"
+            ]
+          },
+          {
+            "ids": [
+              "00351"
+            ],
+            "targets": [
+              "205313AZ1A00421A11Z10000008",
+              "205313AZ1A00621A11Z10000007"
+            ]
+          },
+          {
+            "ids": [
+              "00352"
+            ],
+            "targets": [
+              "205323AZ1A00121A11Z10000001",
+              "205323AZ1A00221A11Z10000002",
+              "205323AZ1A00321A11Z10000002",
+              "205323AZ1A00421A11Z10000002",
+              "205323AZ1A00521A11Z10000002",
+              "205323AZ1A00621A11Z10000002",
+              "205323AZ1A00721A11Z10000002",
+              "205323AZ1A00821A11Z10000000",
+              "205323AZ1A00921A11Z10000000"
+            ]
+          }
+        ],
+        "待查：明細缺少可判讀清單": [
+          {
+            "ids": [
+              "00339"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00380"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00461"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "00481"
+            ],
+            "targets": []
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/kgi-tii-main-riders-2026-12-04-grok-0952.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch39-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch40-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.kgilife.com.tw/zh-tw/footer/corp/publicinfo/piinsurance-products/202412-insurance-products-clause"
+    },
+    {
+      "company": "安聯人壽",
+      "total": 111,
+      "verified": 80,
+      "unverified": 31,
+      "pairs_added": 0,
+      "pending": {
+        "待查：無保發精確代號": [
+          {
+            "ids": [
+              "01261"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01272"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01274"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01239"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01295"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01296"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01297"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01298"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01307"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01225"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01310"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01312"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "01262",
+              "30418"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01268",
+              "30416"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01238",
+              "30363"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01208",
+              "30388"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30361"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30414",
+              "01276"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30317",
+              "01216"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30386",
+              "01230"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30409",
+              "01284"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30320",
+              "01286"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30350",
+              "01290"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30287",
+              "01243"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30288",
+              "01244"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30343",
+              "01299"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30324",
+              "01323"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30345",
+              "01332"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "30403",
+              "01236"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：主約銷售狀態差異": [
+          {
+            "ids": [
+              "01317"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01319"
+            ],
+            "targets": [
+              "218211RZ1A00321A11Z10000006",
+              "218211RZ1A00621A11Z10000003",
+              "218211RZ1A00721A11Z10000003",
+              "218291RZ1A00121A11Z10000009",
+              "218311RZ1A00521A11Z10000018",
+              "218311RZ1A00621A11Z10000007",
+              "218321RZ1A00621A11Z10000006",
+              "218321RZ1A00721A11Z10000008",
+              "218321RZ1A00821A11Z10000005",
+              "218351RZ1A00321A11Z10000011",
+              "218351RZ1A00421A11Z10000006",
+              "218351RZ1A00521A11Z10000007",
+              "218391RZ1A00321A11Z10000005",
+              "218391RZ1A00521A11Z10000002",
+              "218391RZ9D00121A11Z10000000"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/allianz-tii-main-rider-verified-2026-12-04-batch03.json",
+        "data/riders/evidence/allianz-tii-main-riders-2026-12-04-grok-0945.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch42-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch43-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-remaining-mains-live-batch51-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://es.allianz.com.tw/customer/companyInfo/publicInfo/open-0414.aspx"
+    },
+    {
+      "company": "國泰人壽",
+      "total": 150,
+      "verified": 131,
+      "unverified": 19,
+      "pairs_added": 0,
+      "pending": {
+        "待查：無保發精確代號": [
+          {
+            "ids": [
+              "01075"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01076"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01030"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44138"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44244"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44245"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44246"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44247"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44258"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "44282"
+            ],
+            "targets": []
+          }
+        ],
+        "待查：有既有配對但缺原始明細": [
+          {
+            "ids": [
+              "01189"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01050"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "10520"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "10518"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "10519"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01063"
+            ],
+            "targets": []
+          },
+          {
+            "ids": [
+              "01065"
+            ],
+            "targets": []
+          }
+        ],
+        "指定附約版次或現售狀態未核實": [
+          {
+            "ids": [
+              "10373"
+            ],
+            "targets": [
+              "204211AZ1AI1121A11Z10000002",
+              "204211AZ1AI1221A11Z10000002",
+              "204211AZ1AI1321A11Z10000002",
+              "204211AZ1AI1521A11Z10000002",
+              "204291AZ1AI1421A11Z10000003"
+            ]
+          },
+          {
+            "ids": [
+              "10268"
+            ],
+            "targets": [
+              "204311RZ1AB9021A11Z10000004",
+              "204311RZ1AWV121A11Z10000003",
+              "204341RZ1AW7022A11Z10000015",
+              "204351RZ1APX022A11Z10000004"
+            ]
+          }
+        ]
+      },
+      "evidence": [
+        "data/riders/evidence/cathay-tii-main-riders-2026-12-04-grok-0945.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch41-2026-11-26.json",
+        "data/sales-audit/grok-scope3-rider-links-live-batch42-2026-11-26.json"
+      ],
+      "official_cross_check_reference": "https://www.cathaylife.com.tw/official/laws-policies/public-info/info-insurance"
+    }
+  ]
+}
