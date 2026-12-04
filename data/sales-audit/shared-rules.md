@@ -18,6 +18,8 @@
 
 - GB-11 交叉查核：安聯 1 個主約補 20 筆、保誠 2 個主約各補 1 筆，僅依相同保發中心代號。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch03.json`。
 
+- 國泰優先：國泰官網交叉驗證產品，保發中心主約明細確認精確搭配。補安護／自由配意外住院日額兩個現售附約版本，以及 37 筆主附約配對；其餘未確定者留待補。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch04-cathay.json`。
+
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 
