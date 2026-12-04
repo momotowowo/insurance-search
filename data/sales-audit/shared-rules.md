@@ -16,6 +16,8 @@
 - 元大批次：查核 59 個主約版本，22 個「無」、37 個僅列批註條款，新增 0 筆配對；既有 e 小額終老配對保留。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch02-yuanta.json`。
 - 使用 `scripts/build_rider_shard.py` 時先隔離執行，僅合併核准的附約索引差異，不以局部證據覆蓋公司完整索引，也不接受腳本的商品新增或狀態變更。更新戳與 release token 仍依共同規則。
 
+- GB-11 交叉查核：安聯 1 個主約補 20 筆、保誠 2 個主約各補 1 筆，僅依相同保發中心代號。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch03.json`。
+
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 
