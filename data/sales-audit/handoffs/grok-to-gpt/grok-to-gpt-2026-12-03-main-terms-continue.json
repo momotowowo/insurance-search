@@ -1,5 +1,5 @@
 {
-  "summary": "截至 2026-12-04 18:33（台北時間），t319u 已再查安達 20 筆現售最新版主約條款（缺口表列 date_mismatch）：0 筆補上。36611／36704 官方品名不同且檔已掛在 36723／01526；36574 與 17 筆安達保險官方未列。現售最新版缺條款仍為主約 442、附約 31，合計 473。t307u 合庫例外已掛。跳過新光／宏泰／中國人壽。每日例行任務仍暫停。",
+  "summary": "截至 2026-12-04 19:03（台北時間），t321u 已用 18:45 開啟的保發中心工作階段，抓 256／269／270 列表區段找安達 01536、01333–01335 的 productId：清單沒有對得上的品名（01335 不可配悠活人生變額萬能）。0 筆 sale_date。Grok 因用量超過 90%，本批做完後暫停至 2026-12-08 08:57（台北時間）；其餘未完成項目由 GPT 接手。現售最新版缺條款仍為主約 442、附約 31，合計 473。每日例行任務仍暫停。",
   "next_steps": [
     "先讀本檔 unfinished_if_grok_gone、summary、matching_rules（含 t304u 只補最新版）、commit_procedure，以及 data/sales-audit/shared-rules.md「GPT 接手入口」。",
     "git pull --rebase（工作區先提交或清理乾淨，避免 --autostash 把 index.html token 打出衝突標記）。不可用舊檔整份覆蓋 overlay。",
@@ -12,10 +12,10 @@
   ],
   "unfinished_if_grok_gone": {
     "title": "Grok 尚未完成／若 Grok 消失由 GPT 接手",
-    "as_of": "2026-12-04 18:33（台北時間）",
-    "as_of_iso": "2026-12-04T18:33:00+08:00",
-    "head_at_write": "c56f51c017b65c514b99c0dbca1d54c4efa17c22",
-    "intro": "Grok 若消失，請從這裡接手。t304u：只補最新一版。t319u 已再查安達 20 筆條款，0 填。t307u 合庫 33202、33190 例外已掛。目前現售最新版缺條款：主約 442、附約 31。跳過新光／宏泰／中國人壽。",
+    "as_of": "2026-12-04 19:03（台北時間）",
+    "as_of_iso": "2026-12-04T19:03:00+08:00",
+    "head_at_write": "ed9956c9f2c1b408b2edbd68f09fad71ce10cead",
+    "intro": "Grok 因用量 >90% 已暫停至 2026-12-08 08:57（台北時間）。請 GPT 從這裡接手其餘未完成項目。t321u 安達 01536、01333–01335 已查過 18:45 工作階段的 256／269／270 列表，仍無對應 productId，0 填。t304u 只補最新一版。現售最新版缺條款：主約 442、附約 31。跳過新光／宏泰／中國人壽。",
     "id_lists": "現售且為家族最新版、仍缺條款的主約 id／品名／原因，見本檔 remaining_mains_by_company。附約最新版缺口見 remaining_riders_by_company 與 data/sales-audit/terms-gap-latest-only-2026-12-04.json。較舊版已移到 ignored_older_versions，不再列入缺口。",
     "current_counts": {
       "latest_missing_main_terms": 442,
@@ -281,7 +281,7 @@
       {
         "id": "chubb-sale-dates",
         "title": "安達銷售日仍缺（先前未決）",
-        "status": "t309u（2026-12-04 09:10 工作階段）已對可找到的最後版本再跑 detail，下一版探測皆空白。銷售日仍空，不要猜填。01351、01372、01360、01361、01464、01487、01367、01414、01415：TII 銷售日／文號與 12/02 相同，官網文號仍無法唯一對應，不填。01536 美樂利為現售、已有條款，11/26 life_rows 仍無安達／中泰「美樂利」productId（沒有 list 查詢就得不到），官網只有備查日。01333–01335 為安達 OIU，同樣無 TII productId。01602 富貴大贏家現售：TII 第6次文號與官網不一致，不填銷售日、不把 01602 對到第6次（已記 status_note）。",
+        "status": "t321u（2026-12-04 18:45–19:01 工作階段）已用已開啟 session GET 列表頁（256／269／270 區段 136 頁，另存 /workspace/tii_live_1845/）。01536 美樂利、01333 創富人生萬能、01334 恆富傳承：清單無此品名，無 productId。01335 僅有悠活人生（外幣）變額萬能壽險，不是外幣變額年金，不可配。sale_date 仍空，不要猜填。t309u 其餘安達停售文號衝突項目維持不填。",
         "ids": [
           "01536",
           "01351",
@@ -298,9 +298,10 @@
           "01335"
         ],
         "related": "01602 文號衝突只記錄不覆寫。部分停售商品條款仍缺，不在本次主約現售條款優先範圍。",
-        "next_step": "須官網明文銷售日起日，或 TII 出現與官網文號唯一對應的新版本（TII 須使用者再開工作階段；無 id 者需要 list 查詢授權）。只用 detail <productId>，不要覆寫 tii/details。",
+        "next_step": "這四筆目前不在保發中心壽險全量清單的安達／中泰／安達保險區段。若之後 TII 出現完全相同品名，再 detail 並以明細「銷售日」填入。不要配近似品名。查詢表單關鍵字／公司篩選需要新的 submit 驗證碼。",
         "evidence_rules": "不猜銷售日；文號日不是銷售日。",
         "handoffs": [
+          "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-04-chubb-tii-product-ids.json",
           "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-04-tii-sale-dates.json",
           "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-tii-sale-dates.json",
           "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-02-sale-dates-and-terms.json"
@@ -373,8 +374,8 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-04 18:33（台北時間）",
-  "last_updated_iso": "2026-12-04T18:33:00+08:00",
+  "last_updated": "2026-12-04 19:03（台北時間）",
+  "last_updated_iso": "2026-12-04T19:03:00+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": "t304u：只要有最新版的就行了，舊版的就不用理他。",
@@ -383,11 +384,11 @@
   "pointer_in": "data/sales-audit/shared-rules.md （最上方「GPT 接手入口」）",
   "division_note": "常態分工仍是 GPT 做附約、Grok 做主約。本檔是為防 Grok 中途停下，讓 GPT 能在 repo 裡自己讀到主約剩餘清單與規則並續做。若雙方同時進行：GPT 勿與 Grok 同一批改同一主約條款欄；每次提交前必 pull。",
   "progress": {
-    "as_of": "2026-12-04 18:33（台北時間）",
-    "as_of_iso": "2026-12-04T18:33:00+08:00",
-    "head_at_write": "c56f51c017b65c514b99c0dbca1d54c4efa17c22",
-    "live_token_expected_before_this_commit": "sales-20261204-gpt-post-rider-audit-05",
-    "live_site_updated_at_before_this_commit": "2026-12-04 18:13（台北時間）",
+    "as_of": "2026-12-04 19:03（台北時間）",
+    "as_of_iso": "2026-12-04T19:03:00+08:00",
+    "head_at_write": "ed9956c9f2c1b408b2edbd68f09fad71ce10cead",
+    "live_token_expected_before_this_commit": "sales-20261204-gpt-rider-first-pass-21",
+    "live_site_updated_at_before_this_commit": "2026-12-04 18:46（台北時間）",
     "last_completed_batches": [
       {
         "batch": "grok54",
@@ -541,6 +542,18 @@
         "product_commit": "b9c7f537e4b05e00ac3586a87c743dfafd97a79e",
         "hash_commit": "",
         "note": "t319u：20 筆現售最新版主約再查官方條款審閱專區與商品頁，0 筆唯一名稱＋文號日＝銷售日。不可把意保安鑫保險／快樂保倍終身保險配到終身保險／終身壽險。"
+      },
+      {
+        "batch": "grok78",
+        "company": "安達國際人壽",
+        "filled": 0,
+        "product_fields_changed": 0,
+        "token": "sales-20261204-grok78-chubb-tii-product-ids",
+        "site_updated_at": "2026-12-04 19:03（台北時間）",
+        "live_verified": false,
+        "product_commit": "",
+        "hash_commit": "",
+        "note": "t321u：以已開啟 session 抓 136 頁列表，01536／01333／01334／01335 無唯一 TII productId，0 筆 sale_date。Grok 隨後暫停至 2026-12-08 08:57。"
       }
     ],
     "onsale_missing_terms": 913,
@@ -553,7 +566,7 @@
       "shared_page": 1,
       "blocked_site": 408
     },
-    "in_progress": "t319u 安達 20 筆條款再查已完成（0 填）。其餘最新版主約缺口仍待官方唯一檔。每日例行任務仍暫停。",
+    "in_progress": "Grok 已暫停至 2026-12-08 08:57（台北時間）。GPT 可從 unfinished_if_grok_gone 接手其餘主約條款與未決銷售日。每日例行任務仍暫停。",
     "do_not_restore_daily_routine": true,
     "do_not_message_anyone": true,
     "note_after_write": "寫本檔時 origin 已有 GPT 附約 batch02（4501b17／b212ca5，token sales-20261203-gpt-riders-02-handoff，38 筆附約，附約缺條款改為 244）。pull 時 autostash 曾把 index.html 的 release token 衝突標記誤提交，已在後續提交清除，僅保留 grok56 token。",
@@ -8993,10 +9006,10 @@
       ]
     }
   ],
-  "commit_hash": "b9c7f537e4b05e00ac3586a87c743dfafd97a79e",
-  "release_token": "sales-20261204-grok77-chubb-date-mismatch-terms",
-  "site_updated_at": "2026-12-04 18:33（台北時間）",
-  "commit_short": "b9c7f53",
+  "commit_hash": "",
+  "release_token": "sales-20261204-grok78-chubb-tii-product-ids",
+  "site_updated_at": "2026-12-04 19:03（台北時間）",
+  "commit_short": "",
   "ignored_older_versions": {
     "rule": "t304u：較舊第 N 次不列入缺口。下列為現售且缺條款、但不是同底名家族最新版者。",
     "main_count": 279,
@@ -17513,5 +17526,7 @@
     "t304u",
     "t306u",
     "t307u"
-  ]
+  ],
+  "grok_pause_until": "2026-12-08 08:57（台北時間）",
+  "grok_pause_reason": "用量超過 90%。t321u 安達 TII productId 這件做完即停。其餘未完成由 GPT 接手。"
 }

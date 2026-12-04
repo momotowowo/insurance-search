@@ -1,0 +1,63 @@
+{
+  "title": "2026-12-04 18:45 t320u/t321u 安達缺 TII productId 商品：以已開啟工作階段抓列表頁找 id／銷售日",
+  "timezone": "Asia/Taipei",
+  "user_messages": [
+    "t320u",
+    "t321u"
+  ],
+  "authorized_by": [
+    "pt321u"
+  ],
+  "batch": "grok78",
+  "release_token": "sales-20261204-grok78-chubb-tii-product-ids",
+  "site_updated_at": "2026-12-04 19:03（台北時間）",
+  "filled_count": 0,
+  "filled": [],
+  "method": {
+    "session_unlocked_at": "2026-12-04 18:45（台北時間）",
+    "commands_not_used": [
+      "bare tii_session.py",
+      "init",
+      "unlock",
+      "submit",
+      "--help"
+    ],
+    "available_list_command": "tii_session.py continue：用既有 cookies GET ResultQueryAll.aspx（不再送驗證碼）並整庫續抓；但會略過已存在的 11/26 pages/ 與 life_rows.tsv，找不到 11/26 之後新商品，且會寫入 tii/pages 與 tsv。本次未執行 continue。",
+    "what_was_used": "以同一個已開啟工作階段，POST PageCrt=50 後 GET ResultQueryAll.aspx?page=N（與 continue 相同的列表機制），只抓安達相關區段，結果另存 /workspace/tii_live_1845/，未覆寫 tii/details、tii/pages、life_rows.tsv。查詢表單的 fQueryAll／CompanyID 篩選須再 submit 驗證碼，本次未用。未跑 detail（沒有對得上的 productId）。",
+    "list_total": 66158,
+    "page_size": 50,
+    "total_pages": 1324,
+    "pages_fetched": "1030–1100（含 256 安達國際／原康健全段，至 1083 結束）與 1260–1324（含 269 安達保險、270 中泰／英屬百慕達安達，至 1320 結束；並含清單最末 匯豐／蘇黎世）共 136 頁、6758 列。工作階段至 19:01:26 仍有效。",
+    "evidence": "/workspace/tii_live_1845/"
+  },
+  "not_filled": [
+    {
+      "id": "01536",
+      "name": "美樂利美元分紅終身壽險",
+      "site_status": "現售",
+      "reason": "256／270／269 區段與清單末頁皆無「美樂利」或「美樂利美元分紅終身壽險」。不可配台灣人壽美樂利美元利率變動型、全球豪美樂利，也不可配安達「美好美利／美利星承／鼎吉美利」等現售分紅商品。官網僅有備查日，不是銷售日。無 productId，未跑 detail，不填。"
+    },
+    {
+      "id": "01333",
+      "name": "創富人生萬能保險",
+      "site_status": "停售",
+      "reason": "上述列表區段無「創富人生萬能」或安達／中泰「創富人生」。不可配保誠創富人生變額壽險。無 productId，不填。"
+    },
+    {
+      "id": "01334",
+      "name": "恆富傳承分紅終身保險",
+      "site_status": "停售",
+      "reason": "上述列表區段無「恆富傳承／恒富傳承」。不可配永富傳承／財富傳家等不同品名。無 productId，不填。"
+    },
+    {
+      "id": "01335",
+      "name": "悠活人生外幣變額年金保險",
+      "site_status": "停售",
+      "reason": "列表僅有安達人壽悠活人生變額萬能壽險、悠活人生外幣變額萬能壽險（270131MV1A06223A11Z90000000、270131MV1A06323Z11Z90000000；銷售日 107/06/01、停售 107/09/13）。這不是「外幣變額年金保險」。不可配，不把該銷售日填到 01335。無對應 productId，不填。"
+    }
+  ],
+  "do_not_change_status": true,
+  "grok_pause": "Grok 因用量超過 90%，本批做完後暫停至 2026-12-08 08:57（台北時間）。其餘未完成項目由 GPT 接手。每日例行任務仍暫停。不要傳訊。",
+  "do_not_restore_daily_routine": true,
+  "do_not_message_anyone": true
+}

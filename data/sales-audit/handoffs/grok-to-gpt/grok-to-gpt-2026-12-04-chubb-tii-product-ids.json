@@ -1,0 +1,30 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-04-chubb-tii-product-ids",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-04 19:03（台北時間）",
+  "title": "t321u 安達 01536、01333–01335：已開啟工作階段抓列表頁找 TII productId（0 筆可填）",
+  "user_messages": [
+    "t320u",
+    "t321u"
+  ],
+  "authorized_by": [
+    "pt321u"
+  ],
+  "summary": "使用者於 18:45 開啟保發中心工作階段。Grok 未跑裸 tii_session.py／unlock／submit／--help。官方 continue 會略過舊列表頁、找不到 11/26 之後新商品，故改用同一 session GET ResultQueryAll.aspx?page=N，抓 256／269／270 區段共 136 頁（另存 /workspace/tii_live_1845/，未覆寫 tii/details）。01536、01333、01334 在清單中沒有對應品名；01335 僅有「悠活人生（外幣）變額萬能壽險」，不是外幣變額年金。0 筆 sale_date。Grok 因用量 >90% 本批做完後暫停至 2026-12-08 08:57（台北時間），其餘未完成由 GPT 接手。",
+  "filled": [],
+  "not_filled_ids": [
+    "01536",
+    "01333",
+    "01334",
+    "01335"
+  ],
+  "audit": "data/sales-audit/grok-chubb-tii-product-ids-2026-12-04.json",
+  "continuation": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-main-terms-continue.json",
+  "grok_pause_until": "2026-12-08 08:57（台北時間）",
+  "release_token": "sales-20261204-grok78-chubb-tii-product-ids",
+  "site_updated_at": "2026-12-04 19:03（台北時間）",
+  "commit_hash": "",
+  "commit_short": "",
+  "product_commit": ""
+}
