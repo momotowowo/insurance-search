@@ -18,7 +18,7 @@
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 
-- 更新時間：2026-12-04 09:48（台北時間）。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-04-gb11-tii-main-riders.json`。
+- 更新時間：2026-12-04 09:50（台北時間）。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-04-gb11-tii-main-riders.json`。
 - 三商美邦人壽（mercuries）：主約 138/138 筆 TII 版本已查，有附加保險清單 0、空清單（TII 載「無」）138；證據 `data/riders/evidence/mercuries-tii-main-riders-2026-12-04-grok-0933.json`
 - 合作金庫人壽（tcb）：主約 14/14 筆 TII 版本已查，有附加保險清單 10、空清單（TII 載「無」）4；證據 `data/riders/evidence/tcb-tii-main-riders-2026-12-04-grok-0933.json`
 - 中華郵政簡易壽險（post）：主約 3/3 筆 TII 版本已查，有附加保險清單 0、空清單（TII 載「無」）3；證據 `data/riders/evidence/post-tii-main-riders-2026-12-04-grok-0933.json`
@@ -34,7 +34,8 @@
 - 全球人壽（global）：主約 23/23 筆 TII 版本已查，有附加保險清單 6、空清單（TII 載「無」）17；證據 `data/riders/evidence/global-tii-main-riders-2026-12-04-grok-0948.json`
 - 遠雄人壽（farglory）：主約 41/41 筆 TII 版本已查，有附加保險清單 26、空清單（TII 載「無」）15；證據 `data/riders/evidence/farglory-tii-main-riders-2026-12-04-grok-0948.json`
 - 法國巴黎人壽（bnp）：主約 80/80 筆 TII 版本已查，有附加保險清單 50、空清單（TII 載「無」）30；證據 `data/riders/evidence/bnp-tii-main-riders-2026-12-04-grok-0948.json`
-- 尚未查（session 失效或時間不足）：台灣人壽 113、新光人壽 161、凱基人壽 88、宏泰人壽 82、保誠人壽 117。
+- 台灣人壽（taiwanlife）：主約 113/113 筆 TII 版本已查，有附加保險清單 56、空清單（TII 載「無」）57；證據 `data/riders/evidence/taiwanlife-tii-main-riders-2026-12-04-grok-0950.json`
+- 尚未查（session 失效或時間不足）：新光人壽 161、凱基人壽 88、宏泰人壽 82、保誠人壽 117。
 - **GPT 下一步**：用 `scripts/build_rider_shard.py SLUG EVIDENCE_JSON 2026-12-04` 把上述證據檔轉成 `data/riders` 主約→附約連結。兩端皆須現售、只採主約頁明列的精確附約編號，不可猜名稱／家族／後續版本。build 腳本 COMPANIES 目前只含 6 家，其他公司要先擴充；build 會改狀態／新增商品，先人工檢視。Grok 不跑 build、不改 data/riders/{slug}.json/.js、不改附約連結。
 <!-- GB11 END -->
 
