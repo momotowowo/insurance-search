@@ -1,5 +1,5 @@
 {
-  "summary": "截至 2026-12-04 09:16（台北時間），t309u 保發中心工作階段已用 detail 核對安達／臺銀 JF 等（明細在 /workspace/tii_live_0910/，未覆寫 tii/details）。銷售日欄位 0 筆更動：安達 9 筆 TII 最後版文號仍與官網無法唯一對應；01536、OIU、44282、44141、安心在宅沒有 list 查詢就得不到 TII productId。44282 官方正式代號 DP6（條款僅 115.11.10 備查，非銷售日）；44141 官方正式代號 FPHA–FPHH（條款僅 115.11.12 備查，非銷售日）。臺銀 JF TII 仍為未停售，站內 01817／03547 維持停售不改。t307u 合庫 33202、33190 例外已掛。現售最新版缺條款仍為主約 442、附約 31（屬 GPT），合計 473。pull 時 origin 已有 GPT 附約 batch11（9085ead）。t306u 其餘 A/B 擴大搜尋繼續。跳過新光／宏泰／中國人壽。每日例行任務仍暫停。",
+  "summary": "截至 2026-12-04 18:33（台北時間），t319u 已再查安達 20 筆現售最新版主約條款（缺口表列 date_mismatch）：0 筆補上。36611／36704 官方品名不同且檔已掛在 36723／01526；36574 與 17 筆安達保險官方未列。現售最新版缺條款仍為主約 442、附約 31，合計 473。t307u 合庫例外已掛。跳過新光／宏泰／中國人壽。每日例行任務仍暫停。",
   "next_steps": [
     "先讀本檔 unfinished_if_grok_gone、summary、matching_rules（含 t304u 只補最新版）、commit_procedure，以及 data/sales-audit/shared-rules.md「GPT 接手入口」。",
     "git pull --rebase（工作區先提交或清理乾淨，避免 --autostash 把 index.html token 打出衝突標記）。不可用舊檔整份覆蓋 overlay。",
@@ -12,10 +12,10 @@
   ],
   "unfinished_if_grok_gone": {
     "title": "Grok 尚未完成／若 Grok 消失由 GPT 接手",
-    "as_of": "2026-12-04 09:16（台北時間）",
-    "as_of_iso": "2026-12-04T09:16:00+08:00",
-    "head_at_write": "9085ead8023bed238c0940a8bba6cf19d1e1b4f0",
-    "intro": "Grok 若消失，請從這裡接手。t304u：只補最新一版。t307u 已依使用者核准把合庫 33202、33190 例外掛上。t309u 已用 09:10 保發中心工作階段核對銷售日，0 筆欄位更動（見 grok-to-gpt-2026-12-04-tii-sale-dates.json）。目前現售最新版缺條款：主約 442、附約 31。t306u 其餘 A/B 擴大搜尋未完成（富邦、保誠、三商、安達、安聯等）。跳過新光／宏泰／中國人壽。",
+    "as_of": "2026-12-04 18:33（台北時間）",
+    "as_of_iso": "2026-12-04T18:33:00+08:00",
+    "head_at_write": "c56f51c017b65c514b99c0dbca1d54c4efa17c22",
+    "intro": "Grok 若消失，請從這裡接手。t304u：只補最新一版。t319u 已再查安達 20 筆條款，0 填。t307u 合庫 33202、33190 例外已掛。目前現售最新版缺條款：主約 442、附約 31。跳過新光／宏泰／中國人壽。",
     "id_lists": "現售且為家族最新版、仍缺條款的主約 id／品名／原因，見本檔 remaining_mains_by_company。附約最新版缺口見 remaining_riders_by_company 與 data/sales-audit/terms-gap-latest-only-2026-12-04.json。較舊版已移到 ignored_older_versions，不再列入缺口。",
     "current_counts": {
       "latest_missing_main_terms": 442,
@@ -261,8 +261,8 @@
       {
         "id": "other-mains",
         "title": "其他剩餘最新版主約",
-        "status": "合庫仍缺 33186（官方最後備查晚於銷售，未掛）。第一金 17、安達 20、巴黎 1、全球 3、凱基 3、國泰 2、遠雄 1、保誠 29、富邦 32、三商 21、安聯 9、中國人壽 5（blocked）。t307u 已把合庫 33202／33190 例外補上。",
-        "next_step": "續做 t306u：富邦、保誠、三商美邦、安達、安聯及其他剩餘官方未列／文號日不符。合庫不要用共享 JV PDF。"
+        "status": "合庫仍缺 33186。第一金 17、安達 20（t319u 再查官方 0 填：36611／36704 品名不符，其餘官方未列）、巴黎 1、全球 3、凱基 3、國泰 2、遠雄 1、保誠 29、富邦 32、三商 21、安聯 9、中國人壽 5（blocked）。",
+        "next_step": "安達這 20 筆須等官方出現與站內品名完全相同的唯一條款檔，且最後公司文號日＝銷售日，才可再填。不可把意保安鑫保險／快樂保倍終身保險配到終身保險／終身壽險。其餘公司續做官方未列／文號日不符。"
       },
       {
         "id": "older-version-second-pass",
@@ -373,8 +373,8 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-04 09:16（台北時間）",
-  "last_updated_iso": "2026-12-04T09:16:00+08:00",
+  "last_updated": "2026-12-04 18:33（台北時間）",
+  "last_updated_iso": "2026-12-04T18:33:00+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": "t304u：只要有最新版的就行了，舊版的就不用理他。",
@@ -383,11 +383,11 @@
   "pointer_in": "data/sales-audit/shared-rules.md （最上方「GPT 接手入口」）",
   "division_note": "常態分工仍是 GPT 做附約、Grok 做主約。本檔是為防 Grok 中途停下，讓 GPT 能在 repo 裡自己讀到主約剩餘清單與規則並續做。若雙方同時進行：GPT 勿與 Grok 同一批改同一主約條款欄；每次提交前必 pull。",
   "progress": {
-    "as_of": "2026-12-04 09:16（台北時間）",
-    "as_of_iso": "2026-12-04T09:16:00+08:00",
-    "head_at_write": "9085ead8023bed238c0940a8bba6cf19d1e1b4f0",
-    "live_token_expected_before_this_commit": "sales-20261204-gpt11-rider-cross-check",
-    "live_site_updated_at_before_this_commit": "2026-12-04 08:50（台北時間）",
+    "as_of": "2026-12-04 18:33（台北時間）",
+    "as_of_iso": "2026-12-04T18:33:00+08:00",
+    "head_at_write": "c56f51c017b65c514b99c0dbca1d54c4efa17c22",
+    "live_token_expected_before_this_commit": "sales-20261204-gpt-post-rider-audit-05",
+    "live_site_updated_at_before_this_commit": "2026-12-04 18:13（台北時間）",
     "last_completed_batches": [
       {
         "batch": "grok54",
@@ -529,6 +529,18 @@
         "product_commit": "b2741b9edd4aa9dd6d815ffdb41ea64e071456fd",
         "hash_commit": "",
         "note": "detail 10 筆最後版＋9 筆下一版空白探測。安達文號衝突不填；無 productId 者不臆造。JF TII 仍未停售。44282 代號 DP6、44141 代號 FPHA–FPHH，皆無官方銷售日。"
+      },
+      {
+        "batch": "grok77",
+        "company": "安達國際人壽",
+        "filled": 0,
+        "product_fields_changed": 0,
+        "token": "sales-20261204-grok77-chubb-date-mismatch-terms",
+        "site_updated_at": "2026-12-04 18:33（台北時間）",
+        "live_verified": false,
+        "product_commit": "",
+        "hash_commit": "",
+        "note": "t319u：20 筆現售最新版主約再查官方條款審閱專區與商品頁，0 筆唯一名稱＋文號日＝銷售日。不可把意保安鑫保險／快樂保倍終身保險配到終身保險／終身壽險。"
       }
     ],
     "onsale_missing_terms": 913,
@@ -541,7 +553,7 @@
       "shared_page": 1,
       "blocked_site": 408
     },
-    "in_progress": "t309u TII 銷售日核對已完成紀錄（0 填）。t306u 其餘最新版主約條款擴大搜尋（富邦、保誠、三商、安達、安聯等）仍待續。每日例行任務仍暫停。",
+    "in_progress": "t319u 安達 20 筆條款再查已完成（0 填）。其餘最新版主約缺口仍待官方唯一檔。每日例行任務仍暫停。",
     "do_not_restore_daily_routine": true,
     "do_not_message_anyone": true,
     "note_after_write": "寫本檔時 origin 已有 GPT 附約 batch02（4501b17／b212ca5，token sales-20261203-gpt-riders-02-handoff，38 筆附約，附約缺條款改為 244）。pull 時 autostash 曾把 index.html 的 release token 衝突標記誤提交，已在後續提交清除，僅保留 grok56 token。",
@@ -637,7 +649,7 @@
       "last_batch": "grok63"
     },
     "安達國際人壽": {
-      "status": "grok55 已補 93 筆最新主約；仍缺 31。條款審閱專區僅約 40 項，多數投資型／傳統壽險條款在各商品專頁「保單條款」。",
+      "status": "grok55 已補 93；t319u／grok77 再查剩餘 20 筆最新版，仍 0 填。官方審閱專區 40 項與現行／停售傳統商品頁皆無這 20 筆唯一品名。",
       "sources": [
         "https://life.chubb.com/tw-zh/sitemap-xml.xml",
         "https://life.chubb.com/tw-zh/customer/product-terms.html",
@@ -650,7 +662,9 @@
       "audit": "data/sales-audit/grok-chubb-terms-2026-12-03.json",
       "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-chubb-terms.json",
       "evidence_dir_not_in_repo": "/workspace/terms-fill-20261203/chubb/",
-      "notes": "36497 富貴大贏家變額年金保險第1次部分變更銷售日 2025-01-01，官方現行 PDF 最近備查 2026-07-15，屬 date_mismatch，未掛檔。爬蟲勿用 endswith(\"life.html\") 過濾，否則會誤刪 *whole-life.html、*par-life.html。"
+      "notes": "36497 富貴大贏家變額年金保險第1次部分變更銷售日 2025-01-01，官方現行 PDF 最近備查 2026-07-15，屬 date_mismatch，未掛檔。爬蟲勿用 endswith(\"life.html\") 過濾，否則會誤刪 *whole-life.html、*par-life.html。",
+      "t319u_audit": "data/sales-audit/grok-chubb-date-mismatch-terms-2026-12-04.json",
+      "t319u_handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-04-chubb-date-mismatch-terms.json"
     },
     "元大人壽": {
       "status": "grok43 已補 82；grok58 再補剩餘最新版 12。仍缺 26（22 較舊版本、3 官方未列、1 文號日不符）。",
@@ -7622,7 +7636,8 @@
       "insurer": "安達國際人壽",
       "remaining_main": 20,
       "reason_counts": {
-        "date_mismatch": 20
+        "not_officially_listed": 18,
+        "name_mismatch": 2
       },
       "skipped": false,
       "items": [
@@ -7636,13 +7651,13 @@
           "sale_date": "2025-01-01",
           "N": 12,
           "base_name": "安達人壽金享福五年期保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "36574",
           "latest_name": "安達人壽金享福五年期保險(第12次部分變更)",
           "latest_status": "現售",
           "latest_sale_date": "2025-01-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方 sitemap、現行商品頁、條款審閱專區、停售傳統 37 頁，皆未列「金享福五年期保險」。不填。"
         },
         {
           "id": "36611",
@@ -7654,13 +7669,13 @@
           "sale_date": "2025-05-26",
           "N": 0,
           "base_name": "安達人壽意保安鑫終身保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "name_mismatch",
           "latest_id": "36611",
           "latest_name": "安達人壽意保安鑫終身保險",
           "latest_status": "現售",
           "latest_sale_date": "2025-05-26",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u：官方 web-wrc_20260430.pdf 標題為「安達人壽意保安鑫保險」（不是「終身保險」），最後備查 115.04.30 晚於銷售 2025-05-26；該檔已掛 36723。不可配。不填。"
         },
         {
           "id": "36704",
@@ -7672,13 +7687,13 @@
           "sale_date": "2026-01-01",
           "N": 1,
           "base_name": "安達人壽快樂保倍美元分紅終身壽險",
-          "reason_category": "date_mismatch",
+          "reason_category": "name_mismatch",
           "latest_id": "36704",
           "latest_name": "安達人壽快樂保倍美元分紅終身壽險(第1次部分變更)",
           "latest_status": "現售",
           "latest_sale_date": "2026-01-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u：官方 kuai-le-bao-bei-code.pdf 標題為「安達人壽快樂保倍美元分紅終身保險」（不是「終身壽險」）；依令修正日 115.01.01 雖等於銷售日，但品名不同，檔對應已有條款的 01526。不可配。不填。"
         },
         {
           "id": "42446",
@@ -7690,13 +7705,13 @@
           "sale_date": "2010-04-21",
           "N": 8,
           "base_name": "安達保險個人傷害保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42446",
           "latest_name": "安達保險個人傷害保險(第8次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2010-04-21",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42445",
@@ -7708,13 +7723,13 @@
           "sale_date": "2010-04-21",
           "N": 6,
           "base_name": "安達保險身故平安傷害保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42445",
           "latest_name": "安達保險身故平安傷害保險(第6次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2010-04-21",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42444",
@@ -7726,13 +7741,13 @@
           "sale_date": "2010-04-21",
           "N": 6,
           "base_name": "安達保險人身傷害保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42444",
           "latest_name": "安達保險人身傷害保險(第6次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2010-04-21",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42443",
@@ -7744,13 +7759,13 @@
           "sale_date": "2010-04-21",
           "N": 6,
           "base_name": "安達保險家庭傷害保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42443",
           "latest_name": "安達保險家庭傷害保險(第6次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2010-04-21",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42419",
@@ -7762,13 +7777,13 @@
           "sale_date": "2008-08-01",
           "N": 4,
           "base_name": "安達保險住院醫療日額保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42419",
           "latest_name": "安達保險住院醫療日額保險(第4次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2008-08-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42430",
@@ -7780,13 +7795,13 @@
           "sale_date": "2008-08-01",
           "N": 4,
           "base_name": "安達保險特定重大疾病健康保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42430",
           "latest_name": "安達保險特定重大疾病健康保險(第4次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2008-08-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42441",
@@ -7798,13 +7813,13 @@
           "sale_date": "2010-04-21",
           "N": 5,
           "base_name": "安達保險平安123傷害保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42441",
           "latest_name": "安達保險平安123傷害保險(第5次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2010-04-21",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42417",
@@ -7816,13 +7831,13 @@
           "sale_date": "2008-08-01",
           "N": 3,
           "base_name": "安達保險日額型住院醫療健康保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42417",
           "latest_name": "安達保險日額型住院醫療健康保險(第3次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2008-08-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42420",
@@ -7834,13 +7849,13 @@
           "sale_date": "2008-08-01",
           "N": 3,
           "base_name": "安達保險癌症身故健康保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42420",
           "latest_name": "安達保險癌症身故健康保險(第3次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2008-08-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42415",
@@ -7852,13 +7867,13 @@
           "sale_date": "2008-08-01",
           "N": 2,
           "base_name": "安達保險一年定期保障健康保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42415",
           "latest_name": "安達保險一年定期保障健康保險(第2次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2008-08-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42416",
@@ -7870,13 +7885,13 @@
           "sale_date": "2008-08-01",
           "N": 2,
           "base_name": "安達保險初次罹患癌症健康保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42416",
           "latest_name": "安達保險初次罹患癌症健康保險(第2次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2008-08-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42422",
@@ -7888,13 +7903,13 @@
           "sale_date": "2008-08-01",
           "N": 2,
           "base_name": "安達保險初次罹患特定癌症健康保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42422",
           "latest_name": "安達保險初次罹患特定癌症健康保險(第2次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2008-08-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42433",
@@ -7906,13 +7921,13 @@
           "sale_date": "2008-08-01",
           "N": 2,
           "base_name": "安達保險骨折意外傷害保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42433",
           "latest_name": "安達保險骨折意外傷害保險(第2次部分變更)",
           "latest_status": "現售",
           "latest_sale_date": "2008-08-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42423",
@@ -7924,13 +7939,13 @@
           "sale_date": "2008-08-01",
           "N": 0,
           "base_name": "安達保險癌症外科手術健康保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42423",
           "latest_name": "安達保險癌症外科手術健康保險",
           "latest_status": "現售",
           "latest_sale_date": "2008-08-01",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42440",
@@ -7942,13 +7957,13 @@
           "sale_date": "2010-04-21",
           "N": 1,
           "base_name": "安達保險空中大眾運輸傷害保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42440",
           "latest_name": "安達保險空中大眾運輸傷害保險(第1次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2010-04-21",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42437",
@@ -7960,13 +7975,13 @@
           "sale_date": "2009-12-25",
           "N": 1,
           "base_name": "安達保險住院手術健康保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42437",
           "latest_name": "安達保險住院手術健康保險(第1次部份變更)",
           "latest_status": "現售",
           "latest_sale_date": "2009-12-25",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         },
         {
           "id": "42438",
@@ -7978,15 +7993,16 @@
           "sale_date": "2010-03-31",
           "N": 0,
           "base_name": "安達保險重大疾病暨特定傷病健康保險",
-          "reason_category": "date_mismatch",
+          "reason_category": "not_officially_listed",
           "latest_id": "42438",
           "latest_name": "安達保險重大疾病暨特定傷病健康保險",
           "latest_status": "現售",
           "latest_sale_date": "2010-03-31",
           "latest_pick": "max_N",
-          "reason": "最新現售，官方現行商品專頁與條款審閱專區未列此底名，未填。"
+          "reason": "t319u（2026-12-04）再查官方現行商品頁、條款審閱專區、停售傳統商品頁，未列此「安達保險…」底名。常安個人傷害保險不是個人傷害保險。不填。"
         }
-      ]
+      ],
+      "note": "缺口表原列 20 筆 date_mismatch；t319u 再查後改記 not_officially_listed 17+36574，以及 36611／36704 為品名不符（官方檔已掛在其他現售商品）。筆數仍 20，未補條款。"
     },
     {
       "insurer": "第一金人壽",
@@ -8977,10 +8993,10 @@
       ]
     }
   ],
-  "commit_hash": "b2741b9edd4aa9dd6d815ffdb41ea64e071456fd",
-  "release_token": "sales-20261204-grok65-tii-sale-dates",
-  "site_updated_at": "2026-12-04 09:16（台北時間）",
-  "commit_short": "b2741b9",
+  "commit_hash": "",
+  "release_token": "sales-20261204-grok77-chubb-date-mismatch-terms",
+  "site_updated_at": "2026-12-04 18:33（台北時間）",
+  "commit_short": "",
   "ignored_older_versions": {
     "rule": "t304u：較舊第 N 次不列入缺口。下列為現售且缺條款、但不是同底名家族最新版者。",
     "main_count": 279,

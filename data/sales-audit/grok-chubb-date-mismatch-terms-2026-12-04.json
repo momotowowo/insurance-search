@@ -1,0 +1,79 @@
+{
+  "title": "2026-12-04 t319u 安達 20 筆現售最新版主約（缺口表列 date_mismatch）條款再查",
+  "timezone": "Asia/Taipei",
+  "user_messages": [
+    "t319u"
+  ],
+  "authorized_by": [
+    "pt319u"
+  ],
+  "batch": "grok77",
+  "release_token": "sales-20261204-grok77-chubb-date-mismatch-terms",
+  "site_updated_at": "2026-12-04 18:33（台北時間）",
+  "filled_count": 0,
+  "filled": [],
+  "still_missing": 20,
+  "scope": "data/sales-audit/terms-gap-latest-only-2026-12-04.json 安達國際人壽 items_main 20 筆（皆標 date_mismatch；只處理最新版）。只用官方網域 life.chubb.com 商品頁保單條款與條款審閱專區。未使用 TII session。只准改條款四欄；本次 0 筆更動。",
+  "sources_checked_2026_12_04": [
+    "https://life.chubb.com/tw-zh/sitemap-xml.xml",
+    "https://life.chubb.com/tw-zh/customer/product-terms/download.html（條款審閱專區，41 個手風琴標題／40 項商品）",
+    "https://life.chubb.com/tw-zh/products.html",
+    "現行 /products/life/*.html 與 /products/protection/health-insurance/*.html（sitemap）",
+    "停售 traditional-products 37 頁（皆 200，未出現本批底名）",
+    "快樂保倍商品頁 https://life.chubb.com/tw-zh/products/life/kuai-le-bao-bei-par-life.html",
+    "https://life.chubb.com/content/dam/chubb-sites/life-chubb-com/tw-zh/documents/kuai-le-bao-bei-code.pdf（200 application/pdf，%PDF-1.7，%%EOF）",
+    "https://life.chubb.com/content/dam/chubb-sites/life-chubb-com/tw-zh/documents/web-wrc_20260430.pdf（200 application/pdf，%PDF-1.7，%%EOF）"
+  ],
+  "not_filled": [
+    {
+      "id": "36574",
+      "name": "安達人壽金享福五年期保險(第12次部分變更)",
+      "sale_date": "2025-01-01",
+      "reason": "官方 sitemap、現行壽險／健康險商品頁、條款審閱專區 40 項、停售傳統商品 37 頁皆未列此底名。不填。"
+    },
+    {
+      "id": "36611",
+      "name": "安達人壽意保安鑫終身保險",
+      "sale_date": "2025-05-26",
+      "reason": "官方審閱專區與 web-wrc_20260430.pdf 標題為「安達人壽意保安鑫保險」（不是「終身保險」）。PDF 最後備查 115.04.30 晚於本筆銷售 2025-05-26。該檔已掛在站內現售最新版 36723 安達人壽意保安鑫保險(第1次部分變更)。不可把「意保安鑫保險」配成「意保安鑫終身保險」。不填。"
+    },
+    {
+      "id": "36704",
+      "name": "安達人壽快樂保倍美元分紅終身壽險(第1次部分變更)",
+      "sale_date": "2026-01-01",
+      "reason": "官方商品頁 kuai-le-bao-bei-par-life.html 與 kuai-le-bao-bei-code.pdf 標題為「安達人壽快樂保倍美元分紅終身保險」（不是「終身壽險」）。PDF 最後依金管保壽字第11404321761號令修正日 115.01.01 雖等於本筆銷售日，但品名不同；該官方檔對應站內已有條款的 01526 快樂保倍美元分紅終身保險。不可把「保險」配成「壽險」。不填。"
+    },
+    {
+      "ids": [
+        "42415",
+        "42416",
+        "42417",
+        "42419",
+        "42420",
+        "42422",
+        "42423",
+        "42430",
+        "42433",
+        "42437",
+        "42438",
+        "42440",
+        "42441",
+        "42443",
+        "42444",
+        "42445",
+        "42446"
+      ],
+      "names_note": "安達保險一年定期保障／初次罹患癌症／日額型住院醫療／住院醫療日額／癌症身故／初次罹患特定癌症／癌症外科手術／特定重大疾病／骨折意外／住院手術／重大疾病暨特定傷病／空中大眾運輸／平安123／家庭傷害／人身傷害／身故平安／個人傷害（各最新版）",
+      "reason": "官方現行商品專頁、條款審閱專區、停售傳統商品頁皆未列「安達保險…」這些底名。審閱專區「安達人壽常安個人傷害保險（SPC_SPD）」不是「安達保險個人傷害保險」。不填。"
+    }
+  ],
+  "do_not_match": [
+    "意保安鑫保險 ≠ 意保安鑫終身保險",
+    "快樂保倍美元分紅終身保險 ≠ 快樂保倍美元分紅終身壽險",
+    "安達人壽常安個人傷害保險 ≠ 安達保險個人傷害保險",
+    "鑫意保終身保險（WRA）≠ 意保安鑫終身保險"
+  ],
+  "local_evidence_not_in_repo": "/workspace/terms-fill-20261204/chubb-t319/",
+  "do_not_restore_daily_routine": true,
+  "do_not_message_anyone": true
+}
