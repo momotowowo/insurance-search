@@ -20,6 +20,12 @@
 
 - 國泰優先：國泰官網交叉驗證產品，保發中心主約明細確認精確搭配。補安護／自由配意外住院日額兩個現售附約版本，以及 37 筆主附約配對；其餘未確定者留待補。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch04-cathay.json`。
 
+- 逐家全量首輪（含已有附約清單的現售主約）：中華郵政站內 12 個現售主約已逐筆比對，25 筆既有配對一致，3 個主約保發明列無；新增 0 筆，金采人生 1 筆待查。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch05-post.json`。
+
+- 富邦全量首輪：242 個現售主約最新版；新增 0 筆，15 個主約待核對。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch06-fubon.json`。
+- 台灣人壽全量首輪：178 個現售主約最新版；新增 0 筆，12 個主約待核對。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch07-taiwanlife.json`。
+- 回報口徑：含已有附約清單的現售主約；每家查完一輪即計完成，另列未解筆數。累計首輪 3 家（中華郵政、富邦、台灣人壽），其餘 18 家。未以本批修改主約條款、附約商品或連結。
+
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 

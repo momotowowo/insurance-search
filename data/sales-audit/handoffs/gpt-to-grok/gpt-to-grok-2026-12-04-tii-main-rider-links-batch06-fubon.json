@@ -1,0 +1,65 @@
+{
+  "company": "富邦人壽",
+  "scope": "現售主約，按最新版本逐一首輪檢查",
+  "main_versions": 242,
+  "older_versions_excluded": 24,
+  "pair_count": 0,
+  "base_commit": "e7a1e45aa64acf8e6d25e3de0fff9f3e45e7a911",
+  "product_commit": null,
+  "sources": [
+    "data/riders/evidence/fubon-tii-main-riders-2026-12-04-grok-0937.json",
+    "https://www.fubon.com/life/product/",
+    "https://www.fubon.com/life/product/personal/health/HLR2"
+  ],
+  "confirmed_additional_sections": [
+    {
+      "site_id": "21824",
+      "source": "https://insprod.tii.org.tw/DetailList.aspx?productId=209311MZ1B02123A11Z10000000",
+      "existing_pairs_match": 13
+    },
+    {
+      "site_id": "21795",
+      "source": "https://insprod.tii.org.tw/DetailList.aspx?productId=209321MZ9B00122A11E10000000",
+      "existing_pairs_match": 3
+    },
+    {
+      "site_id": "21778",
+      "source": "https://insprod.tii.org.tw/DetailList.aspx?productId=209121MZ2A02123A11Z10000004",
+      "existing_pairs_match": 2,
+      "excluded": [
+        {
+          "source": "https://insprod.tii.org.tw/DetailList.aspx?productId=209321RZ1A00223A11Z10000021",
+          "reason": "保發停售 2026-01-01"
+        },
+        {
+          "source": "https://insprod.tii.org.tw/DetailList.aspx?productId=209211RZ1A00421A11Z10000017",
+          "reason": "保發停售 2026-07-17"
+        }
+      ]
+    }
+  ],
+  "pending": {
+    "main_count": 15,
+    "unreadable": [
+      "18841",
+      "19307",
+      "19033",
+      "20216",
+      "44276"
+    ],
+    "rider_exact_version_not_resolved": [
+      "18976",
+      "21769",
+      "18257",
+      "18333",
+      "18381",
+      "21599",
+      "21593",
+      "21767",
+      "19578",
+      "21557"
+    ]
+  },
+  "completed_companies": 2,
+  "remaining_companies": 19
+}

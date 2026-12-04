@@ -1,0 +1,58 @@
+{
+  "company": "台灣人壽",
+  "scope": "現售主約，按最新版本逐一首輪檢查",
+  "main_versions": 178,
+  "older_versions_excluded": 30,
+  "pair_count": 0,
+  "base_commit": "e7a1e45aa64acf8e6d25e3de0fff9f3e45e7a911",
+  "product_commit": null,
+  "sources": [
+    "data/riders/evidence/taiwanlife-tii-main-riders-2026-12-04-grok-0950.json",
+    "https://www.taiwanlife.com/product-feature-protection-product/"
+  ],
+  "pending": {
+    "main_count": 12,
+    "no_exact_tii": [
+      "00880",
+      "00881",
+      "00882",
+      "00816",
+      "44259",
+      "00837"
+    ],
+    "unreadable": [
+      "06029",
+      "06028",
+      "00878"
+    ],
+    "missing_raw_evidence": [
+      "00905"
+    ],
+    "unresolved_pair": [
+      "05957",
+      "06049"
+    ]
+  },
+  "excluded_riders": [
+    {
+      "source": "https://insprod.tii.org.tw/DetailList.aspx?productId=202391RZ1A82523B11Z10000003",
+      "reason": "保發停售 2024-07-01"
+    },
+    {
+      "source": "https://insprod.tii.org.tw/DetailList.aspx?productId=202391RZ1A82623B11Z10000003",
+      "reason": "保發停售 2024-07-01"
+    },
+    {
+      "source": "https://insprod.tii.org.tw/DetailList.aspx?productId=202391RZ1A82823B11Z10000003",
+      "reason": "保發停售 2024-07-01"
+    }
+  ],
+  "conflict": {
+    "main_site_id": "06049",
+    "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=202391RZ1A82723B11Z10000003",
+    "reason": "保發標未停售；台壽發給通路的函列 C 型 2024-01-01 停售。未釐清通路差異，無官網現售證據。第二次變更 05623 不是主約清單指定的版次。",
+    "issuer_notice": "https://www.pks.com.tw/Upload/10027/Web/53F349A6BDC2.pdf#page=1"
+  },
+  "completed_companies": 3,
+  "remaining_companies": 18
+}
