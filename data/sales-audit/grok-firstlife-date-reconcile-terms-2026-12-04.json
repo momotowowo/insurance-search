@@ -1,0 +1,171 @@
+{
+  "title": "Grok t306u 第一金人壽最新版主約條款（文號日與銷售日已對上）",
+  "timezone": "Asia/Taipei",
+  "audited_at": "2026-12-04 08:35（台北時間）",
+  "site_updated_at": "2026-12-04 08:35（台北時間）",
+  "release_token": "sales-20261204-grok63-firstlife-terms",
+  "company": "第一金人壽",
+  "user_messages": [
+    "t306u"
+  ],
+  "user_decision_ids": [
+    "t306u"
+  ],
+  "authorized_by": [
+    "pt306u"
+  ],
+  "batch": "grok63",
+  "scope": "t306u 組 B 文號日不符之第一金 4 筆真日期衝突中，2 筆官方 PDF 已更新為最後公司備查日＝銷售日，故填入；另 2 筆官方日仍等於較舊無後綴版銷售日，不掛。組 B 中誤標 date_mismatch 的 15 筆仍官方未列。",
+  "official_sources": [
+    "https://www.firstlife.com.tw/FirstWeb/information/detail_1312.html",
+    "https://www.firstlife.com.tw/FirstWeb/information/detail_1311.html",
+    "https://www.firstlife.com.tw/FirstWeb/product/{1-20}",
+    "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/{5837,5838,9836,9995}"
+  ],
+  "match_rule": "官方網域、品名唯一（官方清單為無第N次後綴的現行檔，掛到同底名家族最新現售版）、HTTP 200 且 %PDF 並有 %%EOF、只改條款四欄、最後公司備查日＝銷售日。不把「第一傳富／為您傳富」配「傳富世代／傳富100」。",
+  "filled_count": 2,
+  "filled": [
+    {
+      "id": "32352",
+      "name": "第一金人壽富利得利變額年金保險(第九次部分變更)",
+      "sale_date": "2026-07-01",
+      "N": 9,
+      "is_latest": true,
+      "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/5837",
+      "official_title": "第一金人壽富利得利變額年金保險",
+      "last_wenhao": "2026-07-01",
+      "wenhao_text": "中華民國 115 年 7 月 1 日第一金人壽總精商字第 1150000052 號函備查",
+      "pdf_magic": "%PDF-",
+      "pdf_eof": true,
+      "http": 200,
+      "note": "先前審計記最後文號 2021-05-31（金管會核准日）。2026-12-04 重抓同一 DOCUMENT/5837，檔案已含 115/7/1 公司備查，等於銷售日。家族第九次為最新（第八次及更早皆停售）。"
+    },
+    {
+      "id": "32349",
+      "name": "第一金人壽富利得利外幣變額年金保險(第十次部分變更)",
+      "sale_date": "2026-07-01",
+      "N": 10,
+      "is_latest": true,
+      "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/5838",
+      "official_title": "第一金人壽富利得利外幣變額年金保險",
+      "last_wenhao": "2026-07-01",
+      "wenhao_text": "中華民國 115 年 7 月 1 日第一金人壽總精商字第 1150000053 號函備查",
+      "pdf_magic": "%PDF-",
+      "pdf_eof": true,
+      "http": 200,
+      "note": "先前審計記最後文號 2021-05-31。2026-12-04 重抓同一 DOCUMENT/5838，檔案已含 115/7/1 公司備查，等於銷售日。家族第十次為最新（第九次及更早皆停售）。"
+    }
+  ],
+  "not_filled_date_mismatch_official_matches_older_version": [
+    {
+      "id": "32332",
+      "name": "第一金人壽金多樂利率變動型終身壽險(第一次部分變更)",
+      "sale_date": "2025-12-01",
+      "official_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/9836",
+      "official_title": "第一金人壽金多樂利率變動型終身壽險",
+      "last_wenhao": "2025-06-27",
+      "wenhao_text": "中華民國 114 年 6 月 27 日第一金人壽總精商字第 1140000025 號函備查",
+      "reason": "官方現行 PDF 最後備查日 2025-06-27 等於同底名較舊無後綴版 32316（現售、銷售日 2025-06-27）的銷售日，不是第一次部分變更的檔。不可掛到 32332。亦非 t306u candidate-with-caveat（官方檔可唯一對上較舊版，並非此最新版的最後申報）。"
+    },
+    {
+      "id": "32331",
+      "name": "第一金人壽美勝傳家美元利率變動型終身壽險(第一次部分變更)",
+      "sale_date": "2025-12-01",
+      "official_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/9995",
+      "official_title": "第一金人壽美勝傳家美元利率變動型終身壽險",
+      "last_wenhao": "2025-07-28",
+      "wenhao_text": "中華民國 114 年 7 月 28 日第一金人壽總精商字第 1140000038 號函備查",
+      "reason": "官方現行 PDF 最後備查日 2025-07-28 等於同底名較舊無後綴版 32327（現售、銷售日 2025-07-28），不是第一次部分變更的檔。不可掛到 32331。非 candidate-with-caveat。"
+    }
+  ],
+  "not_officially_listed_still": [
+    {
+      "id": "32012",
+      "name": "第一金人壽前後給利變額萬能壽險(第十三次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32057",
+      "name": "第一金人壽前後給利變額年金保險(第十三次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32055",
+      "name": "第一金人壽傳富世代變額年金保險(第四次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32048",
+      "name": "第一金人壽傳富100變額年金保險(第四次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "31760",
+      "name": "第一金人壽鑫動人生變額年金保險(第一次部分變更)",
+      "sale_date": "2020-07-01"
+    },
+    {
+      "id": "31757",
+      "name": "第一金人壽鑫動100變額年金保險(第一次部分變更)",
+      "sale_date": "2020-07-01"
+    },
+    {
+      "id": "32026",
+      "name": "第一金人壽美好安家定期保險(第二次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32053",
+      "name": "第一金人壽精選99變額年金保險(第三次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32051",
+      "name": "第一金人壽精選百分百變額年金保險(第三次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32042",
+      "name": "第一金人壽精選99變額萬能壽險(第三次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32052",
+      "name": "第一金人壽精選百分百變額萬能壽險(第三次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32049",
+      "name": "第一金人壽新利多得勝變額萬能壽險(第三次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32030",
+      "name": "第一金人壽金安家定期保險(第二次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32011",
+      "name": "第一金人壽雙台利利率變動型終身壽險(第二次部分變更)",
+      "sale_date": "2023-01-01"
+    },
+    {
+      "id": "32155",
+      "name": "第一金人壽享安心終身保險(第一次部分變更)",
+      "sale_date": "2023-09-01"
+    }
+  ],
+  "recategorized": "原 gap 表把第一金 19 筆都標 date_mismatch；其中 15 筆理由實為官方未列，本批改列 not_officially_listed。2026-12-04 重抓 product/1–20 與 information/detail_1312.html（104 個主約 DOCUMENT 錨點）仍未列這 15 個底名。不可把「第一傳富／為您傳富」配「傳富世代／傳富100」。",
+  "this_company_remaining_after": 17,
+  "this_company_reason_counts": {
+    "not_officially_listed": 15,
+    "date_mismatch": 2
+  },
+  "candidate_with_caveat": [],
+  "candidate_with_caveat_note": "第一金這 2 筆未填者不是 caveat：官方日可唯一對上較舊無後綴版。t306u 其他公司 caveat 清單見本批交接／續做 JSON（合庫 33202、33190 等），將於後續批次正式匯總給使用者決定。",
+  "fetched_at_unchanged": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
+  "evidence_dir_not_in_repo": "/workspace/terms-fill-20261204/firstlife/",
+  "new_true_remaining_main_latest": 444,
+  "remaining_rider_latest_total": 31,
+  "new_true_remaining_latest_total": 475
+}

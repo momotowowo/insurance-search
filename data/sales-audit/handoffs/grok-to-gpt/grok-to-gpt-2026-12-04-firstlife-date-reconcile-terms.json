@@ -1,0 +1,80 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-04-firstlife-date-reconcile-terms",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "handoff_at": "2026-12-04T08:35:16+08:00",
+  "title": "Grok grok63：第一金 2 筆最新主約條款已補（官方最後備查日改與銷售日相符）",
+  "user_messages": [
+    "t306u"
+  ],
+  "user_decision_ids": [
+    "t306u"
+  ],
+  "summary": "截至 2026-12-04 08:35（台北時間），t306u 處理 96 官方未列＋51 文號日不符最新主約缺口的第一金批次：重抓官方 DOCUMENT/5837、5838 後，32352 富利得利變額年金（第九次）與 32349 富利得利外幣變額年金（第十次）最後公司備查日均為 2026-07-01，等於銷售日，已補條款。32332／32331 官方日仍等於較舊無後綴版，不掛、亦非 caveat。其餘 15 筆官方商品專區與 detail_1312 仍未列，改列 not_officially_listed。第一金最新版主約仍缺 17。全站最新版缺條款改為主約 444、附約 31，合計 475。續做檔已更新。",
+  "filled": [
+    {
+      "id": "32352",
+      "name": "第一金人壽富利得利變額年金保險(第九次部分變更)",
+      "sale_date": "2026-07-01",
+      "N": 9,
+      "is_latest": true,
+      "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/5837",
+      "official_title": "第一金人壽富利得利變額年金保險",
+      "last_wenhao": "2026-07-01",
+      "wenhao_text": "中華民國 115 年 7 月 1 日第一金人壽總精商字第 1150000052 號函備查",
+      "pdf_magic": "%PDF-",
+      "pdf_eof": true,
+      "http": 200,
+      "note": "先前審計記最後文號 2021-05-31（金管會核准日）。2026-12-04 重抓同一 DOCUMENT/5837，檔案已含 115/7/1 公司備查，等於銷售日。家族第九次為最新（第八次及更早皆停售）。"
+    },
+    {
+      "id": "32349",
+      "name": "第一金人壽富利得利外幣變額年金保險(第十次部分變更)",
+      "sale_date": "2026-07-01",
+      "N": 10,
+      "is_latest": true,
+      "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/5838",
+      "official_title": "第一金人壽富利得利外幣變額年金保險",
+      "last_wenhao": "2026-07-01",
+      "wenhao_text": "中華民國 115 年 7 月 1 日第一金人壽總精商字第 1150000053 號函備查",
+      "pdf_magic": "%PDF-",
+      "pdf_eof": true,
+      "http": 200,
+      "note": "先前審計記最後文號 2021-05-31。2026-12-04 重抓同一 DOCUMENT/5838，檔案已含 115/7/1 公司備查，等於銷售日。家族第十次為最新（第九次及更早皆停售）。"
+    }
+  ],
+  "still_missing_this_company": {
+    "not_officially_listed": [
+      "32012",
+      "32057",
+      "32055",
+      "32048",
+      "31760",
+      "31757",
+      "32026",
+      "32053",
+      "32051",
+      "32042",
+      "32052",
+      "32049",
+      "32030",
+      "32011",
+      "32155"
+    ],
+    "date_mismatch": [
+      "32332",
+      "32331"
+    ]
+  },
+  "continuation": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-03-main-terms-continue.json",
+  "audit": "data/sales-audit/grok-firstlife-date-reconcile-terms-2026-12-04.json",
+  "release_token": "sales-20261204-grok63-firstlife-terms",
+  "site_updated_at": "2026-12-04 08:35（台北時間）",
+  "commit_hash": "",
+  "commit_short": "",
+  "notes": [
+    "只改條款四欄。未改 status／銷售日。",
+    "t306u 其他公司官方來源擴大搜尋仍進行中（合庫 3、全球 3、安達、安聯、遠雄、富邦、保誠、三商等）；見續做 JSON unfinished_if_grok_gone。",
+    "跳過新光／宏泰／中國人壽。不處理附約。每日例行任務仍暫停。"
+  ]
+}
