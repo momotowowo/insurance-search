@@ -13,6 +13,7 @@
 - 本項以保發中心商品明細的「附加保險」清單為準，不用官網推測。驗證由使用者親自輸入及送出。
 - 從 2026-12-03 審計的「無附約資料」出發，先對最新 main 的 shard 和現售狀態；主約只核對同底名最新現售版，附約以頁面上的精確代號為準，兩端須現售；不以近似名稱、版本或附約反推。
 - 本批查合庫 56 個主約版本，新增 0 筆；3 個主約鏈到已停售版本，不替換為現售版。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch01.json`。
+- 元大批次：查核 59 個主約版本，22 個「無」、37 個僅列批註條款，新增 0 筆配對；既有 e 小額終老配對保留。交接：`data/sales-audit/handoffs/gpt-to-grok/gpt-to-grok-2026-12-04-tii-main-rider-links-batch02-yuanta.json`。
 - 使用 `scripts/build_rider_shard.py` 時先隔離執行，僅合併核准的附約索引差異，不以局部證據覆蓋公司完整索引，也不接受腳本的商品新增或狀態變更。更新戳與 release token 仍依共同規則。
 
 <!-- GB11 START -->
