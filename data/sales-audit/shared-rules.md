@@ -36,6 +36,8 @@
 - GB-13（Grok，2026-12-08 11:06（台北時間））：GB-12 待查主約以保發中心明細補抓「附加保險」，已查 13 家；**Grok 已補配對 13 筆**：國泰人壽 1、富邦人壽 1、安達國際人壽 9、保誠人壽 2（明細見交接 grok_filled_companies，GPT 勿重複）。566 個全部查完。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb13-tii-main-riders-fill.json`。
 <!-- GB13 END -->
 
+- **附約條款（現售附約最新版缺條款）已由 Grok 接手（使用者 t333u，2026-12-08 11:09 台北時間）**：Grok 已重新逐筆對官方網域，補 3 筆（國泰 44285、第一金 32017、32060，見 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb14-rider-terms.json`）。其餘仍缺者與原因都在該檔 `still_pending`：三商美邦 9、安達 5、富邦 5 等官網找不到唯一對上的檔，新光／宏泰待流量設定。GPT 請勿重複嘗試已列的來源。
+
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 

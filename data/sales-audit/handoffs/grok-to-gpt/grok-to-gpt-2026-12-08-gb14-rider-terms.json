@@ -1,0 +1,30 @@
+{
+  "from": "Grok",
+  "task": "GB-14 現售附約條款（接手 GPT 原範圍；使用者 t333u）",
+  "checked_at": "2026-12-08 11:09（台北時間）",
+  "summary": "依最新 main 重算『同底名最新版、現售、仍缺條款』的附約，約 52 筆（含新光 6、宏泰 16 因官網本機連不上略過）。非封鎖公司的 30 筆逐一重新對官方網域，補上 3 筆；其餘維持待補並記錄原因。不重複 GPT 已確認無效的來源。",
+  "filled": [
+    {"id": "44285", "name": "國泰人壽自由配一年定期意外住院日額傷害保險附約(第4次部分變更)", "terms_url": "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/laws-policies/public-info/insurance/accessory-contract/CFJ.pdf", "source_page": "https://www.cathaylife.com.tw/official/laws-policies/public-info/info-insurance", "evidence": "國泰公開資訊『附約』區同名條目；PDF 開頭 %PDF，標題同名，最末備查 113.08.29 = 站內銷售日 2024-08-29。目錄在 accessory-contract/ 而非 accident/，這是 GPT 先前找不到的原因。"},
+    {"id": "32017", "name": "第一金人壽一年期帳戶型傷害保險附約(第十二次部分變更)", "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/1694", "evidence": "第一金官網文件 DOCUMENT/1694；PDF 標題同名（一年期帳戶型傷害保險附約），最末修正 112.01.01 = 站內銷售日 2023-01-01。同系列已核 32044 用 DOCUMENT/1687。此檔不在 information/detail_1311~1313 清單，需用文件編號直接取得。"},
+    {"id": "32060", "name": "第一金人壽一年定期帳戶型重大疾病健康保險附約(甲型)(第十六次部分變更)", "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/1696", "evidence": "DOCUMENT/1696；PDF 標題『一年定期帳戶型重大疾病健康保險附約(甲型)』，最末修正 112.01.01 = 站內 2023-01-01。"}
+  ],
+  "fields_changed": ["terms_url", "terms_status=已核實條款", "terms_source=官網", "terms_checked_at=2026-12-08"],
+  "files": ["data/riders/product_updates.json", "data/riders/product_updates.js（兩檔原地修改；32017、32060 原在 baseline，依既有做法整筆放入 overlay）"],
+  "still_pending": [
+    {"ids": ["23910","23929","23937","23965","24075","24135","24140","24147","24266"], "company": "三商美邦（玉山）", "reason": "官網 mli.com.tw/aes/winj/*.pdf 保留各代檔案，但現行版（HSRS9、ZHSR3、BHSR2、JHSR0 等）已含 115.09.16 核准／115.12.01 備查，新於站內 2023-02-08 等版本；沒有任何檔的最末修正日等於站內銷售日，故不唯一對上。"},
+    {"ids": ["44284"], "company": "國泰", "reason": "官網 accessory-contract/X93.pdf（安護一年期保險費豁免附約）最末修正 113.10.01 = 站內 2024-10-01，但另有 115.10.27 國壽字第 1150100024 號備查，晚於站內版本，不能確認同版，暫不填。"},
+    {"ids": ["36447","36465","42425","42439","42442"], "company": "安達", "reason": "現行附約頁與停售附約頁都沒有這五個版本；rXX_20241001.pdf 規則下猜不到檔名（rcg/arch 404）。"},
+    {"ids": ["32034"], "company": "第一金", "reason": "DOCUMENT/1689 最末備查 112.03.01，站內為 2023-01-01，不唯一。"},
+    {"ids": ["18147","18152","18158","20709","21026"], "company": "富邦", "reason": "公開資訊清單沒有這幾個商品（只有團體版、醫樣安心、新安心悠遊）。"},
+    {"ids": ["05623"], "company": "台灣人壽", "reason": "公開附加條款頁為 JS 動態載入，無法取得珍美好 C 型第 2 次檔。"},
+    {"ids": ["14589"], "company": "南山", "reason": "rule/SDLR*.pdf 回 HTML 殼或逾時，找不到樂享健康終身健康附約第 2 次。"},
+    {"ids": ["30261","30400"], "company": "安聯", "reason": "沿用 GPT 結論：官方 PDF 的備查文號對不上這兩版。"},
+    {"ids": ["12646"], "company": "凱基", "reason": "官網已載暫停銷售，檔案日期不符。"},
+    {"ids": ["41183"], "company": "法國巴黎", "reason": "官方檔為甲型且含後續修正，不是未標型別的 2015 第 3 次。"},
+    {"ids": ["17309","17721","17728","17829","17833","17834","27316","27349","27543","27558","27569","27605","27711","27717","27720","27722","27723","27724","27725","27726","27729","27735"], "company": "新光、宏泰", "reason": "官網本機連不上，等流量設定開啟。"}
+  ],
+  "validation": "三個 URL 皆 HTTP 200 且檔頭為 %PDF；JSON 可解析，JS 可載入。倉庫內 test_insurance_rules.py／test_company_official.py 需要 playwright 且指向舊的 /workspace/insurance-search，本機無法執行，已改以資料解析與 URL 下載驗證。",
+  "release": "sales-20261208-grok-gb14-rider-terms",
+  "site_updated_at": "2026-12-08 11:09（台北時間）",
+  "product_commit": "(待補)"
+}
