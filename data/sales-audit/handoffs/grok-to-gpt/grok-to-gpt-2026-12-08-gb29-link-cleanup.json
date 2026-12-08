@@ -1,0 +1,60 @@
+{
+ "handoff_id": "GB-29",
+ "from": "Grok",
+ "assigned_to": "GPT（可續做）",
+ "updated_at": "2026-12-08 20:13（台北時間）",
+ "authorized_by": "pt353u（134改掉；使用者決定 2026-12-08 20:10）",
+ "title": "移除 134 筆「現售主約 → 已停售附約（GB27）」連結",
+ "removal_list": "data/sales-audit/onsale-stopped-rider-links-removed-2026-12-08.json",
+ "summary": {
+  "removed": 134,
+  "by_company": {
+   "保誠人壽": 26,
+   "友邦人壽": 2,
+   "新光人壽": 75,
+   "法國巴黎人壽": 1,
+   "台灣人壽": 10,
+   "富邦人壽": 1,
+   "宏泰人壽": 19
+  },
+  "method": "比照 GB21 宏泰做法：各公司 shard 的 .json 與 .js 原地修改，只從 mt[*].r 移除這 134 筆；附約若沒有任何主約再引用，才刪除它的 rt／rk／rb 條目，否則只從 rt[*].m 移除對應主約。manifest 兩個檔的 stats 更新 mains_with_riders、riders_with_mains。沒有改任何商品狀態、銷售日或條款。",
+  "reverse_removed": {
+   "rt": 21,
+   "rk": 21,
+   "rb": 21,
+   "rt_trimmed": 19
+  },
+  "mains_left_with_zero_riders": [
+   {
+    "company": "台灣人壽",
+    "main_code": "202311MZ1ANHB21A11Z10000013",
+    "main_id": "00705",
+    "main_name": "台灣人壽實支實付醫療健康保險"
+   },
+   {
+    "company": "宏泰人壽",
+    "main_code": "217211MZ1A00621A11Z10000004",
+    "main_id": "27595",
+    "main_name": "宏泰人壽保倍心安傷害保險(第4次部分變更)"
+   }
+  ]
+ },
+ "release": "sales-20261208-grok-gb29-link-cleanup",
+ "commits": {
+  "data": "23c6003",
+  "docs": "(待補)"
+ },
+ "unfinished": [
+  "GB27 的 B 16 筆維持現售（使用者略過）。",
+  "友邦 37500（G）仍待即時查保發中心。",
+  "56 筆 E（站內沒有保發中心代號）無法用保發中心查核；多數公司官網未比對（F-TII）。",
+  "主約／附約條款缺口清單尚未依 GB27 停售重算。",
+  "另有一位工作者在做唯讀交叉查核，可能提交報告檔；提交前要 pull --rebase。",
+  "新光 shard 的 rt 條目數（53）比 mt 正向引用的附約數（51）多 2，這是本次之前就有的差異，本次未處理。"
+ ],
+ "next_steps": [
+  "先 git pull --rebase，讀本檔 unfinished。",
+  "條款缺口重算時排除 GB27 停售的 291 筆。"
+ ],
+ "standing_rule": "Grok 每週用量達 90% 時立即停下所有工作，並把進度、未完成項目與下一步寫進交接檔與「GPT 接手入口」，讓 GPT 直接接手。"
+}

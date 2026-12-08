@@ -89,6 +89,8 @@
 
 - **GB-27 現售清理（Grok，使用者決定 2026-12-08 19:52，2026-12-08 19:55（台北時間））**：依使用者明確例外（不受「兩邊都確認」限制），C 宏泰暫停銷售 15 筆、D 舊版已被取代 276 筆改為停售（主約 205、附約 86，共 291）；只改 status 並移除 stop_date「未停售」，不設停售日。B 16 筆使用者略過，未改。未刪任何連結：134 筆「附約已停售、主約仍現售」的連結（新光 75、保誠 26、宏泰 19、台灣 10、友邦 2、法巴 1、富邦 1）待使用者決定。變更清單 `data/sales-audit/onsale-status-changes-2026-12-08.json`，交接 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb27-status-cleanup.json`，token `sales-20261208-grok-gb27-status-cleanup`。**未完成**：連結清理待決定；B 16 筆；友邦 37500 待即時查；條款缺口清單需排除這 291 筆後重算。常設規則：Grok 週用量達 90% 即停並寫交接。
 
+- **GB-29 連結清理（Grok，使用者決定 2026-12-08 20:10，pt353u，2026-12-08 20:13（台北時間））**：移除 GB27 計數的 134 筆「現售主約 → 已停售附約」連結（新光 75、保誠 26、宏泰 19、台灣 10、友邦 2、法國巴黎 1、富邦 1）。比照 GB21 原地修改各公司 shard 的 .json／.js，反向索引只在附約沒有任何主約引用時清除，manifest stats 已更新；未改任何商品狀態。移除清單 `data/sales-audit/onsale-stopped-rider-links-removed-2026-12-08.json`，交接 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb29-link-cleanup.json`，token `sales-20261208-grok-gb29-link-cleanup`。**未完成**：GB27 B 16 筆；友邦 37500 待即時查；56 筆 E；條款缺口需排除 291 筆後重算。
+
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 

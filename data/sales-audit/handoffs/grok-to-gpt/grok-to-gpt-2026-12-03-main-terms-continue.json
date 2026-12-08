@@ -382,7 +382,7 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-08 19:55（台北時間）",
+  "last_updated": "2026-12-08 20:13（台北時間）",
   "last_updated_iso": "2026-12-08T19:07:00+08:00",
   "handoff_status": "active",
   "user_approved": true,
@@ -4930,7 +4930,7 @@
     }
   ],
   "commit_hash": "827eaad4401aebe7832629bf4456fd10d4beb65e",
-  "release_token": "sales-20261208-grok-gb27-status-cleanup",
+  "release_token": "sales-20261208-grok-gb29-link-cleanup",
   "site_updated_at": "2026-12-04 19:03（台北時間）",
   "commit_short": "827eaad",
   "ignored_older_versions": {
@@ -14093,5 +14093,27 @@
       "主約條款與附約條款缺口清單尚未依本次停售重算。"
     ],
     "note": "已改停售的主約不再列入條款缺口，請重算。"
+  },
+  "gb29_link_cleanup": {
+    "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb29-link-cleanup.json",
+    "removed": 134,
+    "by_company": {
+      "保誠人壽": 26,
+      "友邦人壽": 2,
+      "新光人壽": 75,
+      "法國巴黎人壽": 1,
+      "台灣人壽": 10,
+      "富邦人壽": 1,
+      "宏泰人壽": 19
+    },
+    "removal_list": "data/sales-audit/onsale-stopped-rider-links-removed-2026-12-08.json",
+    "unfinished": [
+      "GB27 的 B 16 筆維持現售（使用者略過）。",
+      "友邦 37500（G）仍待即時查保發中心。",
+      "56 筆 E（站內沒有保發中心代號）無法用保發中心查核；多數公司官網未比對（F-TII）。",
+      "主約／附約條款缺口清單尚未依 GB27 停售重算。",
+      "另有一位工作者在做唯讀交叉查核，可能提交報告檔；提交前要 pull --rebase。",
+      "新光 shard 的 rt 條目數（53）比 mt 正向引用的附約數（51）多 2，這是本次之前就有的差異，本次未處理。"
+    ]
   }
 }
