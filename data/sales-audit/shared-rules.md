@@ -91,6 +91,8 @@
 
 - **GB-29 連結清理（Grok，使用者決定 2026-12-08 20:10，pt353u，2026-12-08 20:13（台北時間））**：移除 GB27 計數的 134 筆「現售主約 → 已停售附約」連結（新光 75、保誠 26、宏泰 19、台灣 10、友邦 2、法國巴黎 1、富邦 1）。比照 GB21 原地修改各公司 shard 的 .json／.js，反向索引只在附約沒有任何主約引用時清除，manifest stats 已更新；未改任何商品狀態。移除清單 `data/sales-audit/onsale-stopped-rider-links-removed-2026-12-08.json`，交接 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb29-link-cleanup.json`，token `sales-20261208-grok-gb29-link-cleanup`。**未完成**：GB27 B 16 筆；友邦 37500 待即時查；56 筆 E；條款缺口需排除 291 筆後重算。
 
+- **GB-28 B 類 16 筆官網交叉比對（Grok，使用者 pt352u「第一個交叉比對」，2026-12-08 20:24（台北時間））**：只查核，未改商品資料。官網顯示停售 6（遠雄 26623、26633、26635、26640、26648 列於「保單條款專區_停售」；友邦 37597 資訊公開檔名含「NISL停售」）；官網顯示仍販售 2（安聯 01317、01319，4-14 契約條款頁首「公司現行銷售商品」）；官網有列但未標示銷售狀態 8（遠雄 02701、富邦 21812、三商美邦／玉山 24294、24295、第一金 32307、32347、全球 44154、44171）；官網未列 0。報告 `data/sales-audit/onsale-b16-official-crosscheck-2026-12-08.json`，交接 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb28-b16-crosscheck.json`。**未完成**：B 16 筆是否改停售待使用者決定。
+
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 

@@ -1,0 +1,410 @@
+{
+ "audit_id": "GB-28",
+ "title": "GB-26 B 類 16 筆：官網交叉比對（只查核）",
+ "generated_at": "2026-12-08 20:24（台北時間）",
+ "authorized_by": "pt352u（第一個交叉比對）",
+ "read_only": true,
+ "product_data_changed": false,
+ "source_list": "data/sales-audit/onsale-verification-2026-12-08.json（category=B，16 筆）",
+ "site_status_at_check": "16 筆在站內（data/products.js／data/riders/product_updates.json）仍為 現售",
+ "result_legend": {
+  "官網顯示停售": "官方頁面本身標為停售（停售條款專區，或官方檔名寫明停售）",
+  "官網顯示仍販售": "官方頁面把該清單標為「現行銷售商品」且列有本品",
+  "官網有列但未標示銷售狀態": "官方頁面列有本品，但沒有現售或停售字樣（列有不等於仍販售）",
+  "官網未列": "查過的官方頁面都沒有本品"
+ },
+ "totals": {
+  "products": 16,
+  "官網顯示仍販售": 2,
+  "官網有列但未標示銷售狀態": 8,
+  "官網顯示停售": 6
+ },
+ "rows": [
+  {
+   "id": "01317",
+   "insurer": "安聯人壽",
+   "name": "豐收人生外幣變額年金保險",
+   "tii_finding": "銷售日 113/06/11／停售日 113/12/31",
+   "official_result": "官網顯示仍販售",
+   "official_result_basis": "列於官方「4-14 契約條款」頁，該頁標題為「公司現行銷售商品」；頁面無任何停售字樣。",
+   "evidence": [
+    {
+     "url": "https://es.allianz.com.tw/customer/companyInfo/publicInfo/open-0414.aspx",
+     "page": "安聯人壽 資訊公開 契約條款清單（4-14 契約條款，維護單位：契約部）",
+     "exact_wording": "公司現行銷售商品 … * 投資型年金 保險商品 契約條款 … 豐收人生外幣變額年金保險 連結",
+     "http": "200（2026-12-08 重抓）"
+    }
+   ],
+   "notes": "官網與保發中心（停售 113/12/31）不一致。"
+  },
+  {
+   "id": "01319",
+   "insurer": "安聯人壽",
+   "name": "豐收人生變額年金保險",
+   "tii_finding": "銷售日 113/06/11／停售日 113/12/31",
+   "official_result": "官網顯示仍販售",
+   "official_result_basis": "列於官方「4-14 契約條款」頁，該頁標題為「公司現行銷售商品」；頁面無任何停售字樣。",
+   "evidence": [
+    {
+     "url": "https://es.allianz.com.tw/customer/companyInfo/publicInfo/open-0414.aspx",
+     "page": "安聯人壽 資訊公開 契約條款清單（4-14 契約條款，維護單位：契約部）",
+     "exact_wording": "公司現行銷售商品 … * 投資型年金 保險商品 契約條款 … 豐收人生變額年金保險 連結",
+     "http": "200（2026-12-08 重抓）"
+    }
+   ],
+   "notes": "官網與保發中心（停售 113/12/31）不一致。使用者 12/08 18:54 曾表示維持 01319 現售（GB-25 記錄）。"
+  },
+  {
+   "id": "02701",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽微型傷害保險",
+   "tii_finding": "銷售日 099/10/04／停售日 103/08/10；第1、2次部分變更亦已停售",
+   "official_result": "官網有列但未標示銷售狀態",
+   "official_result_basis": "官方微型保險專區及商品內頁列出本品，但未標示現售或停售；「保單條款專區_停售」與「保單條款專區_現售」兩份條款清單都沒有本品。",
+   "evidence": [
+    {
+     "url": "https://www.fglife.com.tw/goods52.html?planType=1",
+     "page": "遠雄人壽 微型保險商品｜微型保險專區",
+     "exact_wording": "遠雄人壽微型傷害保險 簡易投保最用心 不分職業等級，不需體檢，輕鬆送交要保書及資格證明文件。 意外身故 (傷害)失能保險金 了解更多"
+    },
+    {
+     "url": "https://www.fglife.com.tw/initGoodsInfoDetail.html?planType=1&insType=F&planCode=PHH&metaType=goods52",
+     "page": "遠雄人壽 商品內頁（PHH）",
+     "exact_wording": "遠雄人壽微型傷害保險 核准文號：民國99年09月10日 金管保品字第09902161830號函 修正日期：民國113年10月01日 依113.06.28金管保壽字第11304207572號函修正 給付項目：身故保險金或喪葬費用保險金、失能保險金 商品類別：傷害保險；不分紅保險單"
+    },
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsC.html",
+     "page": "遠雄人壽 保單條款專區_停售",
+     "exact_wording": "未列「遠雄人壽微型傷害保險」（0 筆）"
+    },
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsO.html",
+     "page": "遠雄人壽 保單條款專區_現售",
+     "exact_wording": "未列「遠雄人壽微型傷害保險」（0 筆）"
+    },
+    {
+     "url": "https://www.fglife.com.tw/termsLink.html?UUID=PHH&termsKind=O",
+     "page": "站內條款連結（PHH）",
+     "exact_wording": "termsKind=O 與 termsKind=C 下載到同一份 PDF（sha256 前 12 碼 a3a07bb764bd），條款首頁：核准文號：民國 99 年 09 月 10 日 金管保品字第 09902161830 號函／修正日期：民國 113 年 10 月 01 日"
+    }
+   ],
+   "notes": "站內 source_url 寫「遠雄人壽保單條款專區」initGoodsTermsO.html，但該現售清單並未列 PHH；本品只出現在微型保險專區。"
+  },
+  {
+   "id": "26623",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽美滿雄go利利率變動型增額終身壽險(第1次部分變更)",
+   "tii_finding": "銷售日 114/01/01／停售日 115/11/01",
+   "official_result": "官網顯示停售",
+   "official_result_basis": "列於官方「保單條款專區_停售」（termsKind=C）；「保單條款專區_現售」未列。官方清單品名不含「第N次部分變更」。",
+   "evidence": [
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsC.html",
+     "page": "遠雄人壽 保單條款專區_停售",
+     "exact_wording": "遠雄人壽美滿雄go利利率變動型增額終身壽險 pdf（停售條款連結 getTermsFile）"
+    },
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsO.html",
+     "page": "遠雄人壽 保單條款專區_現售",
+     "exact_wording": "未列本品。現售清單另列「遠雄人壽美滿雄go利２利率變動型增額終身壽險」（不同商品）"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "26633",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽美滿美添旺美元利率變動型增額終身壽險(第1次部分變更)",
+   "tii_finding": "銷售日 114/01/01／停售日 115/11/01",
+   "official_result": "官網顯示停售",
+   "official_result_basis": "列於官方「保單條款專區_停售」（termsKind=C）；「保單條款專區_現售」未列。官方清單品名不含「第N次部分變更」。",
+   "evidence": [
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsC.html",
+     "page": "遠雄人壽 保單條款專區_停售",
+     "exact_wording": "遠雄人壽美滿美添旺美元利率變動型增額終身壽險 pdf（停售條款連結 getTermsFile）"
+    },
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsO.html",
+     "page": "遠雄人壽 保單條款專區_現售",
+     "exact_wording": "未列本品（0 筆）"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "26635",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽傳富萬寶龍美元利率變動型終身壽險(第1次部分變更)",
+   "tii_finding": "銷售日 114/01/01／停售日 115/11/01",
+   "official_result": "官網顯示停售",
+   "official_result_basis": "列於官方「保單條款專區_停售」（termsKind=C）；「保單條款專區_現售」未列。官方清單品名不含「第N次部分變更」。",
+   "evidence": [
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsC.html",
+     "page": "遠雄人壽 保單條款專區_停售",
+     "exact_wording": "遠雄人壽傳富萬寶龍美元利率變動型終身壽險 pdf（停售條款連結 getTermsFile）"
+    },
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsO.html",
+     "page": "遠雄人壽 保單條款專區_現售",
+     "exact_wording": "未列本品（0 筆）"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "26640",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽美滿美利華美元利率變動型增額終身壽險(第1次部分變更)",
+   "tii_finding": "銷售日 114/01/01／停售日 115/11/01",
+   "official_result": "官網顯示停售",
+   "official_result_basis": "列於官方「保單條款專區_停售」（termsKind=C）；「保單條款專區_現售」未列。官方清單品名不含「第N次部分變更」。",
+   "evidence": [
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsC.html",
+     "page": "遠雄人壽 保單條款專區_停售",
+     "exact_wording": "遠雄人壽美滿美利華美元利率變動型增額終身壽險 pdf（停售條款連結 getTermsFile）"
+    },
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsO.html",
+     "page": "遠雄人壽 保單條款專區_現售",
+     "exact_wording": "未列本品（0 筆）"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "26648",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽傳富聚匯美元利率變動型終身壽險(第2次部分變更)",
+   "tii_finding": "銷售日 114/01/01／停售日 115/11/01",
+   "official_result": "官網顯示停售",
+   "official_result_basis": "列於官方「保單條款專區_停售」（termsKind=C）；「保單條款專區_現售」未列。官方清單品名不含「第N次部分變更」。",
+   "evidence": [
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsC.html",
+     "page": "遠雄人壽 保單條款專區_停售",
+     "exact_wording": "遠雄人壽傳富聚匯美元利率變動型終身壽險 pdf（停售條款連結 getTermsFile）"
+    },
+    {
+     "url": "https://www.fglife.com.tw/initGoodsTermsO.html",
+     "page": "遠雄人壽 保單條款專區_現售",
+     "exact_wording": "未列本品（0 筆）"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "21812",
+   "insurer": "富邦人壽",
+   "name": "富邦人壽年年吉祥變額萬能壽險(第10次部分變更)",
+   "tii_finding": "銷售日 115/04/29／停售日 115/10/11",
+   "official_result": "官網有列但未標示銷售狀態",
+   "official_result_basis": "官方公開揭露事項的「契約條款」與「保險商品說明書」兩區都列有本品（頁面資料內嵌於頁面 JSON，由前端載入）；商品頁仍可開啟。各處都沒有停售或現售字樣。",
+   "evidence": [
+    {
+     "url": "https://www.fubon.com/life/Investors/public-info/fubon/D3B4A1896E0046EB844E43A98E2FC83B/",
+     "page": "富邦人壽 公開揭露事項 > 保險商品 > 02 契約條款",
+     "exact_wording": "「富邦人壽年年吉祥變額萬能壽險」（商品代號 UND；檔案原名「740_UND _富邦人壽年年吉祥變額萬能壽險.pdf」，fileId 13281，路徑 /publish/407/20261012/…）"
+    },
+    {
+     "url": "https://www.fubon.com/life/Investors/public-info/fubon/D3B4A1896E0046EB844E43A98E2FC83B/",
+     "page": "富邦人壽 公開揭露事項 > 保險商品 > 16 保險商品說明書",
+     "exact_wording": "「富邦人壽年年吉祥變額萬能壽險」（檔案原名「740_UND 富邦人壽年年吉祥變額萬能壽險UND_保險商品說明書.pdf」，fileId 13311）"
+    },
+    {
+     "url": "https://www.fubon.com/life/product/personal/investing/UND",
+     "page": "富邦人壽 商品頁 年年吉祥變額萬能壽險",
+     "exact_wording": "主約 UND 年年吉祥變額萬能壽險 … 投保規則 承保年齡 0歲~70歲 保障年期 終身（頁面無停售／現售字樣）"
+    }
+   ],
+   "notes": "GB-26 記錄為「官網現行清單未列（不等於停售，僅供參考）」，與本次所見不符：公開揭露事項的契約條款與商品說明書區都列有本品。官方條款首頁另有「115.10.12 富壽商精字第 1150003403 號函備查」，這是備查日期，不當成銷售或停售日。"
+  },
+  {
+   "id": "24294",
+   "insurer": "三商美邦人壽",
+   "name": "三商美邦人壽世紀安心變額年金保險",
+   "tii_finding": "銷售日 未銷售／停售日 未銷售",
+   "official_result": "官網有列但未標示銷售狀態",
+   "official_result_basis": "官方投資型商品專區（頁面標題「玉山人壽 | 投資型商品專區」）列出本品並附條款 PDF；頁面無停售或現售字樣。三商美邦人壽已於 2026-12-01 更名為玉山人壽，mli.com.tw 轉址到 esunlife.com.tw。",
+   "evidence": [
+    {
+     "url": "https://www.esunlife.com.tw/vul-2021/Product/Index",
+     "page": "玉山人壽 投資型商品專區",
+     "exact_wording": "玉山人壽世紀安心變額年金保險 (XVA) 承保年齡 | 40-64歲 躉繳 … 了解更多",
+     "http": "200（2026-12-08 重抓）"
+    },
+    {
+     "url": "https://www.esunlife.com.tw/aes/winj/XVA6.pdf",
+     "page": "商品卡條款 PDF（XVA6.pdf）",
+     "exact_wording": "玉山人壽世紀安心變額年金保險 … 115年09月16日金管保壽字第1150430516號函核准 115年12月01日玉山壽品字第1150000134號函備查"
+    }
+   ],
+   "notes": "條款上的核准／備查日期不當成銷售日；保發中心記為「未銷售」。"
+  },
+  {
+   "id": "24295",
+   "insurer": "三商美邦人壽",
+   "name": "三商美邦人壽世紀安心外幣變額年金保險",
+   "tii_finding": "銷售日 未銷售／停售日 未銷售",
+   "official_result": "官網有列但未標示銷售狀態",
+   "official_result_basis": "官方投資型商品專區（頁面標題「玉山人壽 | 投資型商品專區」）列出本品並附條款 PDF；頁面無停售或現售字樣。三商美邦人壽已於 2026-12-01 更名為玉山人壽，mli.com.tw 轉址到 esunlife.com.tw。",
+   "evidence": [
+    {
+     "url": "https://www.esunlife.com.tw/vul-2021/Product/Index",
+     "page": "玉山人壽 投資型商品專區",
+     "exact_wording": "玉山人壽世紀安心外幣變額年金保險 (XFVA) 承保年齡 | 40-64歲 躉繳 … 了解更多",
+     "http": "200（2026-12-08 重抓）"
+    },
+    {
+     "url": "https://www.esunlife.com.tw/aes/winj/XFVA6.pdf",
+     "page": "商品卡條款 PDF（XFVA6.pdf）",
+     "exact_wording": "玉山人壽世紀安心外幣變額年金保險 … 115年09月16日金管保壽字第1150430516號函核准 115年12月01日玉山壽品字第1150000134號函備查"
+    }
+   ],
+   "notes": "條款上的核准／備查日期不當成銷售日；保發中心記為「未銷售」。"
+  },
+  {
+   "id": "32307",
+   "insurer": "第一金人壽",
+   "name": "第一金人壽幸福安家定期壽險",
+   "tii_finding": "停售日 115/11/05",
+   "official_result": "官網有列但未標示銷售狀態",
+   "official_result_basis": "官方商品分類頁列出本品並附條款下載，頁面無停售字樣；服務訊息中的停售通知標題未提及本品。",
+   "evidence": [
+    {
+     "url": "https://www.firstlife.com.tw/FirstWeb/product/4",
+     "page": "第一金人壽│貸款衍生商品",
+     "exact_wording": "第一金人壽幸福安家定期壽險 商品特色 壽險保障 定期保險 貸款保障 … 文件下載與連結 商品條款 商品DM 保費試算"
+    },
+    {
+     "url": "https://www.firstlife.com.tw/FirstWeb/news/news-10",
+     "page": "第一金人壽 最新消息 > 服務訊息",
+     "exact_wording": "最新一筆 2026-10-23；停售通知只有「2026-07-15 20260715 商品停售通知」「2026-04-10 20260407 商品停售通知」，清單標題都未出現「幸福安家」或「金旺旺」"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "32347",
+   "insurer": "第一金人壽",
+   "name": "第一金人壽金旺旺利率變動型終身壽險",
+   "tii_finding": "停售日 115/11/05",
+   "official_result": "官網有列但未標示銷售狀態",
+   "official_result_basis": "官方商品分類頁列出本品並附條款下載，頁面無停售字樣；服務訊息中的停售通知標題未提及本品。",
+   "evidence": [
+    {
+     "url": "https://www.firstlife.com.tw/FirstWeb/product/3",
+     "page": "第一金人壽│保障型商品",
+     "exact_wording": "第一金人壽金旺旺利率變動型終身壽險 商品特色 利率變動型 壽險保障 增值回饋 祝壽金 商品簡介 0~88歲皆可投保 … 文件下載與連結 保單條款"
+    },
+    {
+     "url": "https://www.firstlife.com.tw/FirstWeb/product/5",
+     "page": "第一金人壽│利率變動型商品",
+     "exact_wording": "第一金人壽金旺旺利率變動型終身壽險 商品特色 利率變動型 壽險保障 增值回饋 祝壽金 商品簡介 0~88歲皆可投保 … 文件下載與連結 保單條款"
+    },
+    {
+     "url": "https://www.firstlife.com.tw/FirstWeb/news/news-10",
+     "page": "第一金人壽 最新消息 > 服務訊息",
+     "exact_wording": "最新一筆 2026-10-23；停售通知只有「2026-07-15 20260715 商品停售通知」「2026-04-10 20260407 商品停售通知」，清單標題都未出現「幸福安家」或「金旺旺」"
+    }
+   ],
+   "notes": ""
+  },
+  {
+   "id": "37597",
+   "insurer": "友邦人壽",
+   "name": "友邦人壽增利High利率變動型終身壽險(第4次部分變更)",
+   "tii_finding": "銷售日 114/01/01／停售日 115/12/01",
+   "official_result": "官網顯示停售",
+   "official_result_basis": "官方資訊公開頁上，5 個商品資訊公開檔的檔名都含「_2026.12.01_UDISRI&USWLA&USWLD&NISL停售」。NISL 是增利High 的商品代號：站內 37597 的條款連結檔名為「L-319(NISL).pdf」，Internet Archive 2025-04-28 保存的該 PDF 首頁為「L-319 (NISL) … 友邦人壽增利 High 利率變動型終身壽險」。另：現行「保險商品契約條款」清單未列增利High；商品頁與條款連結目前都導向 404。",
+   "evidence": [
+    {
+     "url": "https://www.aia.com.tw/zh-tw/about-aia/info-declaration",
+     "page": "友邦台灣 資訊公開（info-declaration）",
+     "exact_wording": "各項保險商品 4-1~2 商品名稱、核准或備查日期、文號、承保範圍及不保事項_2026.12.01_UDISRI&USWLA&USWLD&NISL停售.pdf（另 4-3、4-5、附件一、特別記載事項-各保險商品成本分析 4 個檔名同樣含「NISL停售」）",
+     "http": "200（2026-12-08 重抓）"
+    },
+    {
+     "url": "https://www.aia.com.tw/zh-tw/help-and-support/important-info/clauses",
+     "page": "友邦台灣 保險商品契約條款(含三天審閱期商品條款)",
+     "exact_wording": "未列「增利High」或 NISL（0 筆）；頁尾圖例「＊係指此商品停止受理新契約。」"
+    },
+    {
+     "url": "https://www.aia.com.tw/zh-tw/our-products/life/nisl",
+     "page": "友邦 增利HIGH 商品頁",
+     "exact_wording": "導向 https://www.aia.com.tw/zh-tw/404"
+    },
+    {
+     "url": "https://www.aia.com.tw/content/dam/tw-wise/zh-tw/help-and-support/important-info/docs/20241227/L-319(NISL).pdf",
+     "page": "站內 37597 條款連結",
+     "exact_wording": "導向 https://www.aia.com.tw/zh-tw/404（死連結，與使用者所述一致）"
+    },
+    {
+     "url": "https://web.archive.org/web/20250428082813id_/https://www.aia.com.tw/content/dam/tw-wise/zh-tw/help-and-support/important-info/docs/20241227/L-319(NISL).pdf",
+     "page": "Internet Archive 保存的官方條款（2025-04-28），只用來對照 NISL 代號",
+     "exact_wording": "L-319 (NISL) 英屬百慕達商友邦人壽保險股份有限公司 台灣分公司 … 友邦人壽增利 High 利率變動型終身壽險"
+    }
+   ],
+   "notes": "資訊公開 PDF 本身（文字層與 OCR 共 59 頁）沒有出現 NISL、增利或停售字樣；「NISL停售」只出現在檔名。檔名日期 2026.12.01 與保發中心停售日 115/12/01 相同。"
+  },
+  {
+   "id": "44154",
+   "insurer": "全球人壽",
+   "name": "全球人壽88鑫傳承利率變動型終身壽險(定額給付型)(第二次部分變更)",
+   "tii_finding": "銷售日 115/10/15／停售日 115/11/30",
+   "official_result": "官網有列但未標示銷售狀態",
+   "official_result_basis": "官方資訊公開「4-1-6 人壽保險暨健康保險」（修訂日期：115 年 11 月 02 日）列出本品，無停售字樣；官方商品總覽／壽險商品資料（商品 API，106 筆）與審閱期契約條款清單（161 筆）都沒有本品。",
+   "evidence": [
+    {
+     "url": "https://www.transglobe.com.tw/transglobe_resource/leap_do/information_publish_file/1569373314496/opendata-4-1-6_1151102.pdf",
+     "page": "全球人壽 資訊公開 4-1-6 人壽保險暨健康保險（由 about-opendata.html 連結）",
+     "exact_wording": "全球人壽 88 鑫傳承利率變動型終身壽險(定額給付型)【QDW】/契約條款 … 中華民國一一五年十月十五日 全球壽(商研)字第 1151015004 號備查"
+    },
+    {
+     "url": "https://www.transglobe.com.tw/product-overall.html",
+     "page": "全球人壽 商品總覽（商品資料 API /api/mediaAPI，商品）",
+     "exact_wording": "106 筆商品中無 88鑫傳承／88美傳承（QDW／FDW）"
+    },
+    {
+     "url": "https://www.transglobe.com.tw/product-clause.html",
+     "page": "全球人壽 附加/批註條款下載專區；審閱期契約條款清單（clause_review API）",
+     "exact_wording": "無 QDW／FDW 條款"
+    }
+   ],
+   "notes": "資訊公開 PDF 修訂日期 115/11/02 早於保發中心停售日 115/11/30。"
+  },
+  {
+   "id": "44171",
+   "insurer": "全球人壽",
+   "name": "全球人壽88美傳承利率變動型美元終身壽險(定額給付型)(第三次部分變更)",
+   "tii_finding": "銷售日 115/10/15／停售日 115/11/30",
+   "official_result": "官網有列但未標示銷售狀態",
+   "official_result_basis": "官方資訊公開「4-1-6 人壽保險暨健康保險」（修訂日期：115 年 11 月 02 日）列出本品，無停售字樣；官方商品總覽／壽險商品資料（商品 API，106 筆）與審閱期契約條款清單（161 筆）都沒有本品。",
+   "evidence": [
+    {
+     "url": "https://www.transglobe.com.tw/transglobe_resource/leap_do/information_publish_file/1569373314496/opendata-4-1-6_1151102.pdf",
+     "page": "全球人壽 資訊公開 4-1-6 人壽保險暨健康保險（由 about-opendata.html 連結）",
+     "exact_wording": "全球人壽 88 美傳承利率變動型美元終身壽險(定額給付型)【FDW】/契約條款 … 中華民國一一五年十月十五日 全球壽(商研)字第 1151015024 號備查"
+    },
+    {
+     "url": "https://www.transglobe.com.tw/product-overall.html",
+     "page": "全球人壽 商品總覽（商品資料 API /api/mediaAPI，商品）",
+     "exact_wording": "106 筆商品中無 88鑫傳承／88美傳承（QDW／FDW）"
+    },
+    {
+     "url": "https://www.transglobe.com.tw/product-clause.html",
+     "page": "全球人壽 附加/批註條款下載專區；審閱期契約條款清單（clause_review API）",
+     "exact_wording": "無 QDW／FDW 條款"
+    }
+   ],
+   "notes": "資訊公開 PDF 修訂日期 115/11/02 早於保發中心停售日 115/11/30。"
+  }
+ ],
+ "caveats": [
+  "只記錄官方頁面實際看到的文字；未把核准、備查日期當成銷售或停售日。",
+  "未改任何商品資料、shard 或 index.html；未更新 site_updated_at 與 release token。",
+  "未使用 tii_session.py 或任何驗證碼。"
+ ]
+}
