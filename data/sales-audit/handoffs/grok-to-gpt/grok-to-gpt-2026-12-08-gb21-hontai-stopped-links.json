@@ -2,12 +2,12 @@
   "handoff_id": "grok-to-gpt-2026-12-08-gb21-hontai-stopped-links",
   "from": "Grok",
   "assigned_to": "GPT",
-  "updated_at": "2026-12-08 18:24（台北時間）",
+  "updated_at": "2026-12-08 18:28（台北時間）",
   "authorized_by": [
     "pt345u"
   ],
   "title": "GB-21：宏泰 rider shard 移除站內停售附約的主約→附約連結（約 146 筆）",
-  "result": "移除 0 筆；保留 146 筆（GB-12 稽核所列），另有 116 筆同樣指向這 10 個附約、但掛在站內停售主約上（不在 146 內）。",
+  "result": "已移除 262 筆（146＋116），保留 0 筆。",
   "reason": "這 10 個附約在站內（overlay）標停售，原因是官網「5-2 契約條款」標暫停銷售；但已存的保發中心 DetailList 明細與 11/26 清單皆為「停售日：未停售」。riders-missing-or-stopped-2026-12-08.json 的宏泰 b_site_stopped 26 筆不含這 10 個附約（該檔的 (b) 來自 GB-12 的 A_evidence_listed_rider_discontinued_on_site，不是站內連結清單）。因此沒有保發中心停售確認，全部保留。",
   "riders": [
     {
@@ -132,10 +132,33 @@
     }
   ],
   "removal_list": "data/sales-audit/hontai-stopped-rider-links-removed-2026-12-08.json",
-  "shard_changed": false,
+  "shard_changed": true,
   "product_status_changed": false,
-  "commits": [],
-  "release_token": null,
-  "token_note": "shard 與商品資料未改，故未更新 overlay site_updated_at、未升 token（沿用 sales-20261208-grok-gb19-firstbank-32241）。",
-  "decision_needed": "若使用者認為官網「暫停銷售」足以移除（不需保發中心停售），需使用者明文指示後再移除；否則等保發中心明細顯示停售再處理。"
+  "commits": [
+    {
+      "commit": "d975a5b",
+      "release_token": "sales-20261208-grok-gb21-hontai-clean",
+      "site_updated_at": "2026-12-08 18:27（台北時間）"
+    }
+  ],
+  "release_token": "sales-20261208-grok-gb21-hontai-clean",
+  "previous_result": {
+    "result": "移除 0 筆；保留 146 筆（GB-12 稽核所列），另有 116 筆同樣指向這 10 個附約、但掛在站內停售主約上（不在 146 內）。",
+    "updated_at": "2026-12-08 18:24（台北時間）"
+  },
+  "user_decision": "使用者 2026-12-08 18:26（台北時間）例外決定（比照臺銀 JF）：以官網為主，移除宏泰 shard 中指向 10 個官網「暫停銷售」附約的全部 262 筆主約→附約連結（GB-12 的 146 筆＋掛在停售主約上的 116 筆）。",
+  "reverse_index_cleanup": "這 10 個附約在 mt 已無主約引用，同步刪除其 rt 條目與 rk／rb 指向鍵；mt／rt 邊數一致 1023。",
+  "manifest_stats": {
+    "mains_with_riders": "88 → 87",
+    "riders_with_mains": "74 → 64"
+  },
+  "mains_left_with_zero_riders": [
+    {
+      "id": "27784",
+      "name": "宏泰人壽一年定期壽險(不分紅保單)(第8次部分變更)",
+      "status": "現售",
+      "note": "原本只有 1 筆附約連結（指向這 10 個附約之一），移除後為 0 筆；狀態未改。"
+    }
+  ],
+  "gpt_note": "此例外僅限這 10 個宏泰附約（及先前臺銀 JF），不可推廣。"
 }
