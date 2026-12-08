@@ -39756,12 +39756,33 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "terms_status": "已核實條款",
       "terms_source": "官網",
       "terms_checked_at": "2026-12-08"
+    },
+    {
+      "name": "合作金庫人壽美利安心美元養老保險-定期給付型(第1次部分變更)",
+      "insurer": "合作金庫人壽",
+      "sector": "人身保險",
+      "category": "未分類",
+      "status": "現售",
+      "sale_date": "2025-10-01",
+      "stop_date": "未停售",
+      "tii_url": "https://insprod.tii.org.tw/DetailList.aspx?productId=222121MZ1A00722B11Z10000001",
+      "source": "保發中心",
+      "id": "33186",
+      "original_insurer": "合作金庫人壽",
+      "current_insurer": "合作金庫人壽",
+      "first_seen_at": "2026-11-09T08:14:13.106854+08:00",
+      "first_seen_source": "baseline",
+      "insurer_assignment_status": "verified_merge",
+      "terms_url": "https://my.tcb-life.com.tw/api/assets/81695557-a81c-4e31-9c16-2c0b59219a71/UEI1_合作金庫人壽美利安心美元養老保險-定期給付型_橫式條款_20261001.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-08"
     }
   ],
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-12-08 18:57（台北時間）",
+    "site_updated_at": "2026-12-08 19:04（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
     "count": 44198,
     "stats": {
