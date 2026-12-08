@@ -1,0 +1,33 @@
+{
+ "from": "Grok",
+ "to": "GPT",
+ "created_at": "2026-12-08 11:47（台北時間）",
+ "task": "GB-15（使用者 t335u）：處理 after-gb13 審計中保發中心現售主約列了、但站內附約未收錄 (a) 或標停售 (b) 的配對",
+ "status": "stopped_session_expired",
+ "done": [
+  "整理不重複附約代號清單：data/sales-audit/riders-missing-or-stopped-2026-12-08.json（a 200、b 299，共 499；批註 0）",
+  "本機保發明細判斷：146 筆頁面載有停售日（a 23 不新增、b 123 不改狀態，與站內一致）"
+ ],
+ "session": "2026-12-08 11:41（台北時間）試 1 筆 detail 即回識別碼錯誤／工作階段失效，立即停止。",
+ "not_done": "353 個附約 productId 需保發中心 detail 重查（a 177、b 176），清單見該檔 needs_detail_productIds 及 /workspace/tii_live_1140/_remaining.json。需使用者新驗證碼。",
+ "changes": {
+  "products_added": 0,
+  "status_changed": 0,
+  "links_added": 0,
+  "site_data_touched": false
+ },
+ "for_gpt": "GPT 勿重做上述清單；尚無任何新增商品／改狀態／補連結。若 GPT 有官網在售證據可先記錄 (b) 類官網端證據，但改狀態須保發中心與官網兩邊皆明示在售。",
+ "summary": {
+  "a_needs_detail": 177,
+  "a": 200,
+  "a_tii_stopped_local": 23,
+  "b_needs_detail": 176,
+  "b": 299,
+  "b_tii_stopped_local": 123,
+  "unique_total": 499,
+  "needs_detail_total": 353,
+  "products_added": 0,
+  "status_changed": 0,
+  "links_added": 0
+ }
+}
