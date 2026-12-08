@@ -1,0 +1,32 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-08-gb19-firstbank-32241",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "updated_at": "2026-12-08 17:46（台北時間）",
+  "title": "GB-19：第一金 32241 掛與 01802 相同的官網條款 PDF（使用者例外）",
+  "user_decision": "使用者 2026-12-08 17:45（台北時間）明文決定：32241 使用與 01802 相同的官方條款 PDF（FirstWeb file/DOCUMENT/1698），因為兩者保發中心 productId 相同（221211RZ1AAMI21A11Z10000014）。此為「同一 PDF 不可掛兩個不同品名」規則的例外。",
+  "filled": [
+    {
+      "id": "32241",
+      "name": "第一金人壽一年期傷害醫療住院日額保險附約(第十四次部分變更)",
+      "company": "第一金人壽",
+      "terms_url": "https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/1698",
+      "evidence": "官網現抓 HTTP 200 application/pdf，檔頭 %PDF。01802 已掛同一 URL（terms_status=已核實條款）。",
+      "overlay": "32241 原本只在 data/products.js（舊 terms_url https://www.firstlife.com.tw/FirstWeb/information/file/DOCUMENT/1698 已 404）；本批從 data/products.js 複製完整紀錄加入兩個 overlay，只設 terms_url、terms_status=已核實條款、terms_source=官網、terms_checked_at=2026-12-08。data/products.js 未改。"
+    }
+  ],
+  "not_changed": [
+    "01802 紀錄",
+    "status、銷售日",
+    "未合併、未刪除任何紀錄",
+    "preview/"
+  ],
+  "commits": [
+    {
+      "commit": "e7d893c",
+      "release_token": "sales-20261208-grok-gb19-firstbank-32241",
+      "site_updated_at": "2026-12-08 17:45（台北時間）"
+    }
+  ],
+  "gpt_note": "此例外僅限 32241／01802，不可推廣到其他共用 PDF 的情況。"
+}

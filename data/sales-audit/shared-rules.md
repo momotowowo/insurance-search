@@ -32,6 +32,10 @@
 
 - GB-12 雙向查核（Grok，使用者 t328u／t329u「少了就直接補上」，2026-12-08）：20 家主約→附約、附約→主約雙向查核。**Grok 已補：合作金庫人壽 1 筆**（主約 44193 合作金庫人壽旅行平安保險(第10次部分變更) → 附約 00956 `222221AZ1A00121A11Z10000004` 傷害醫療保險給付附加條款第4次部分變更，保發主約明細有列、兩端現售），GPT 請勿重複補。其他 19 家 Grok 未新增配對。安聯 01319 的 15 筆因主約端有停售重複紀錄（保發停售日 113/12/31）列疑問不補。審計：`data/sales-audit/main-rider-bidirectional-audit-2026-12-08.json`；交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb12-main-rider-bidirectional.json`。
 
+<!-- GB19 START -->
+- GB-19（Grok，2026-12-08 17:46（台北時間））：使用者 12/08 17:45 例外決定，第一金 **32241** 掛與 **01802** 相同的官網條款 `https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/1698`（同保發中心 productId 221211RZ1AAMI21A11Z10000014）。32241 以 data/products.js 完整紀錄加入 overlay，只設條款四欄；未合併、未刪除。此例外僅限這兩筆。友邦 4 筆死連結仍未替換。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb19-firstbank-32241.json`。
+<!-- GB19 END -->
+
 <!-- GB18 START -->
 - GB-18（Grok，2026-12-08 17:42（台北時間），使用者 pt342u「開始」）：新光、宏泰官網恢復可連線後，補現售最新版**主約**官網條款：**Grok 已補 214 筆**（新光 167、宏泰 47）。待補 78 筆：新光 41 官網商品清單未列、8 官網檔版本／日期不符；宏泰 14 官網專區未列、15 官網檔版本／日期不符（明細見交接檔 pending）。現售最新版主約缺條款 442→228。中國人壽仍 TLS 連不上，未處理。死連結重找：第一金 32241、友邦 37597／37622／37611／37576 皆無可唯一對應的官方 PDF，未替換（32241 與 01802 同一保發 productId，疑站內重複，待使用者決定）。GPT 勿重複已補者。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb18-skl-hontai-main-terms.json`。
 <!-- GB18 END -->
