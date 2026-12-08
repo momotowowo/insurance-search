@@ -1,0 +1,83 @@
+{
+  "handoff_id": "grok-to-gpt-2026-12-08-gb20-sale-dates",
+  "from": "Grok",
+  "assigned_to": "GPT",
+  "updated_at": "2026-12-08 17:54（台北時間）",
+  "authorized_by": [
+    "pt344u"
+  ],
+  "title": "GB-20（GB-10）：安達 01536、01333、01334、01335，國泰 44282，富邦 44141 補保發中心銷售日",
+  "rules": "只用保發中心 DetailList 銷售日；只用 python3 tii_session.py detail <productId>；不覆寫 tii/details；productId 須來自已存清單，名稱＋版本唯一對上；備查／核准／文號／公告日不是銷售日；不改狀態、不設未標示。",
+  "summary": {
+    "targets": 6,
+    "filled": 0,
+    "pending": 6
+  },
+  "results": [
+    {
+      "id": "01536",
+      "company": "安達國際人壽",
+      "name": "美樂利美元分紅終身壽險",
+      "site_status": "現售",
+      "result": "pending",
+      "tii_productId": null,
+      "reason": "已存保發中心清單與明細皆無安達／中泰「美樂利美元分紅終身壽險」。相近名只有台灣人壽美樂利美元利率變動型終身壽險、全球人壽豪美樂利，皆不同公司、不同商品，不可配。"
+    },
+    {
+      "id": "01333",
+      "company": "安達國際人壽",
+      "name": "創富人生萬能保險",
+      "site_status": "停售",
+      "result": "pending",
+      "tii_productId": null,
+      "reason": "已存清單與明細無安達／中泰「創富人生萬能保險」。相近名為友邦創富人生美元利率變動型終身壽險、保誠人壽創富變額壽險，不可配。安達 OIU。"
+    },
+    {
+      "id": "01334",
+      "company": "安達國際人壽",
+      "name": "恆富傳承分紅終身保險",
+      "site_status": "停售",
+      "result": "pending",
+      "tii_productId": null,
+      "reason": "已存清單與明細無此品名。相近名為安達人壽永富傳承美元分紅終身壽險（不同名）、法巴恆富變額壽險，不可配。安達 OIU。"
+    },
+    {
+      "id": "01335",
+      "company": "安達國際人壽",
+      "name": "悠活人生外幣變額年金保險",
+      "site_status": "停售",
+      "result": "pending",
+      "tii_productId": null,
+      "reason": "已存清單只有安達人壽悠活人生變額萬能壽險／悠活人生外幣變額萬能壽險（270131MV1A06223A11Z90000000／…06323Z…），是變額萬能壽險，不是本商品「外幣變額年金保險」，不可配。"
+    },
+    {
+      "id": "44282",
+      "company": "國泰人壽",
+      "name": "國泰人壽鑫安久久防癌定期保險",
+      "site_status": "現售",
+      "result": "pending",
+      "tii_productId": null,
+      "reason": "已存清單與明細無國泰「鑫安久久防癌定期保險」；只有元大人壽鑫安久久意外還本終身保險，不可配。官方代號 DP6 條款僅 115.11.10 備查，備查日不是銷售日。"
+    },
+    {
+      "id": "44141",
+      "company": "富邦人壽",
+      "name": "富邦人壽金享優退外幣分紅終身保險",
+      "site_status": "待開賣（overlay）",
+      "result": "pending",
+      "tii_productId": null,
+      "reason": "已存清單與明細無「金享優退」。官方代號 FPHA–FPHH 條款僅 115.11.12 備查，備查日不是銷售日。"
+    }
+  ],
+  "tii_session": {
+    "used": false,
+    "detail_calls": 0,
+    "reason": "6 筆皆找不到可用的 productId；沒有 productId 就不能執行 detail。本次未執行任何 tii_session.py 指令，未碰 tii/details。17:52 解鎖的工作階段未被本批使用。"
+  },
+  "sources_checked": "已查：insurance-search/tii/life_rows.tsv（2026-11-26）、tii_live_1845/section_rows.tsv（t321u 256／269／270 區段 136 頁）、tii_live_1203／1255／2128 pages、所有已存 DetailList 明細及其附加保險清單（riders.json）。",
+  "product_data_changed": false,
+  "commits": [],
+  "release_token": null,
+  "token_note": "商品資料未改，故未更新 overlay site_updated_at、未升 index.html token（沿用 sales-20261208-grok-gb19-firstbank-32241）。",
+  "gpt_note": "要取得這 6 筆的 productId，須使用者另外授權保發中心清單（list）查詢，或等保發中心清單更新；在此之前不要用相近品名代替。"
+}
