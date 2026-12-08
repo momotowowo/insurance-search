@@ -32,6 +32,10 @@
 
 - GB-12 雙向查核（Grok，使用者 t328u／t329u「少了就直接補上」，2026-12-08）：20 家主約→附約、附約→主約雙向查核。**Grok 已補：合作金庫人壽 1 筆**（主約 44193 合作金庫人壽旅行平安保險(第10次部分變更) → 附約 00956 `222221AZ1A00121A11Z10000004` 傷害醫療保險給付附加條款第4次部分變更，保發主約明細有列、兩端現售），GPT 請勿重複補。其他 19 家 Grok 未新增配對。安聯 01319 的 15 筆因主約端有停售重複紀錄（保發停售日 113/12/31）列疑問不補。審計：`data/sales-audit/main-rider-bidirectional-audit-2026-12-08.json`；交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb12-main-rider-bidirectional.json`。
 
+<!-- GB21 START -->
+- GB-21（Grok，2026-12-08 18:24（台北時間），使用者 pt345u「宏泰先處理」）：宏泰 rider shard 站內停售附約的主約→附約連結：**移除 0 筆**。GB-12 所列 146 筆（另有 116 筆掛在停售主約上）指向的 10 個附約，站內因官網「5-2 契約條款」標暫停銷售而標停售，但已存保發中心明細／清單皆為「停售日：未停售」，且不在 GB-15 riders-missing-or-stopped 的宏泰 b 清單內 → 無保發中心停售確認，全部保留，待使用者決定。shard、商品狀態、token 未改。清單：`data/sales-audit/hontai-stopped-rider-links-removed-2026-12-08.json`；交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb21-hontai-stopped-links.json`。
+<!-- GB21 END -->
+
 <!-- GB20 START -->
 - GB-20（Grok，2026-12-08 17:54（台北時間），GB-10 銷售日）：安達 01536／01333／01334／01335、國泰 44282、富邦 44141 **0 筆填寫，6 筆仍待補**。已存保發中心清單（11/26 life_rows、t321u 1845 區段）與所有已存明細／附加保險清單皆無對應 productId；相近名（台灣／全球美樂利、友邦創富人生、安達永富傳承、安達悠活人生變額萬能、元大鑫安久久意外還本）皆為不同商品，不可配。未執行 tii_session.py，未碰 tii/details；商品資料、site_updated_at、token 未改。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb20-sale-dates.json`。
 <!-- GB20 END -->
