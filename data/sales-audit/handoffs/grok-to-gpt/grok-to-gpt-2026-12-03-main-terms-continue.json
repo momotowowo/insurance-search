@@ -382,7 +382,7 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-08 20:13（台北時間）",
+  "last_updated": "2026-12-08 21:09（台北時間）",
   "last_updated_iso": "2026-12-08T19:07:00+08:00",
   "handoff_status": "active",
   "user_approved": true,
@@ -4930,7 +4930,7 @@
     }
   ],
   "commit_hash": "827eaad4401aebe7832629bf4456fd10d4beb65e",
-  "release_token": "sales-20261208-grok-gb29-link-cleanup",
+  "release_token": "sales-20261208-grok-gb30-b16-stopped",
   "site_updated_at": "2026-12-04 19:03（台北時間）",
   "commit_short": "827eaad",
   "ignored_older_versions": {
@@ -14114,6 +14114,24 @@
       "主約／附約條款缺口清單尚未依 GB27 停售重算。",
       "另有一位工作者在做唯讀交叉查核，可能提交報告檔；提交前要 pull --rebase。",
       "新光 shard 的 rt 條目數（53）比 mt 正向引用的附約數（51）多 2，這是本次之前就有的差異，本次未處理。"
+    ]
+  },
+  "gb30_b16_stopped": {
+    "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb30-b16-stopped.json",
+    "changed_ids": [
+      "26623",
+      "26633",
+      "26635",
+      "26640",
+      "26648",
+      "37597"
+    ],
+    "commit": "dae6dc8",
+    "unfinished": [
+      "B 類剩餘 10 筆由 GPT 或之後處理：安聯 01317、01319（官網顯示現售、保發中心停售，兩邊矛盾）；以及 8 筆官網有列但未標示銷售狀態（見 GB28 報告 data/sales-audit/onsale-b16-official-crosscheck-2026-12-08.json）。",
+      "遠雄 26648、友邦 37597 這兩個已停售主約底下的 5 筆現售附約連結是否要處理，要等使用者決定。",
+      "友邦 37500（G）仍待即時查保發中心。",
+      "條款缺口清單尚未依 GB27／GB30 停售重算。"
     ]
   }
 }

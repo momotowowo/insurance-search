@@ -1,0 +1,94 @@
+{
+ "handoff_id": "GB-30",
+ "from": "Grok",
+ "assigned_to": "GPT（可續做）",
+ "updated_at": "2026-12-08 21:09（台北時間）",
+ "authorized_by": "使用者核准 2026-12-08 21:07（GB30）",
+ "title": "B 類 6 筆改停售：遠雄 26623/26633/26635/26640/26648、友邦 37597",
+ "changes": [
+  {
+   "id": "26623",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽美滿雄go利利率變動型增額終身壽險(第1次部分變更)",
+   "old_status": "現售",
+   "new_status": "停售",
+   "stop_date": "不設（未寫入停售日）",
+   "in_overlay_before": true,
+   "evidence": "遠雄：官網「保單條款專區_停售」https://www.fglife.com.tw/initGoodsTermsC.html 有列、現售專區未列；保發中心停售日 115/11/01"
+  },
+  {
+   "id": "26633",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽美滿美添旺美元利率變動型增額終身壽險(第1次部分變更)",
+   "old_status": "現售",
+   "new_status": "停售",
+   "stop_date": "不設（未寫入停售日）",
+   "in_overlay_before": true,
+   "evidence": "遠雄：官網「保單條款專區_停售」https://www.fglife.com.tw/initGoodsTermsC.html 有列、現售專區未列；保發中心停售日 115/11/01"
+  },
+  {
+   "id": "26635",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽傳富萬寶龍美元利率變動型終身壽險(第1次部分變更)",
+   "old_status": "現售",
+   "new_status": "停售",
+   "stop_date": "不設（未寫入停售日）",
+   "in_overlay_before": true,
+   "evidence": "遠雄：官網「保單條款專區_停售」https://www.fglife.com.tw/initGoodsTermsC.html 有列、現售專區未列；保發中心停售日 115/11/01"
+  },
+  {
+   "id": "26640",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽美滿美利華美元利率變動型增額終身壽險(第1次部分變更)",
+   "old_status": "現售",
+   "new_status": "停售",
+   "stop_date": "不設（未寫入停售日）",
+   "in_overlay_before": true,
+   "evidence": "遠雄：官網「保單條款專區_停售」https://www.fglife.com.tw/initGoodsTermsC.html 有列、現售專區未列；保發中心停售日 115/11/01"
+  },
+  {
+   "id": "26648",
+   "insurer": "遠雄人壽",
+   "name": "遠雄人壽傳富聚匯美元利率變動型終身壽險(第2次部分變更)",
+   "old_status": "現售",
+   "new_status": "停售",
+   "stop_date": "不設（未寫入停售日）",
+   "in_overlay_before": true,
+   "evidence": "遠雄：官網「保單條款專區_停售」https://www.fglife.com.tw/initGoodsTermsC.html 有列、現售專區未列；保發中心停售日 115/11/01"
+  },
+  {
+   "id": "37597",
+   "insurer": "友邦人壽",
+   "name": "友邦人壽增利High利率變動型終身壽險(第4次部分變更)",
+   "old_status": "現售",
+   "new_status": "停售",
+   "stop_date": "不設（未寫入停售日）",
+   "in_overlay_before": false,
+   "evidence": "友邦：資訊公開頁 https://www.aia.com.tw/zh-tw/about-aia/info-declaration 5 個檔名含「_2026.12.01_UDISRI&USWLA&USWLD&NISL停售」；現行條款清單未列增利High；商品頁與條款連結 404；保發中心停售日 115/12/01"
+  }
+ ],
+ "fields": "只改 status 現售→停售；同時移除原 stop_date「未停售」（和 GB27 相同，不設任何日期）。其他欄位不動。37597 原本不在 overlay，已從 data/products.js 整筆複製進兩個 overlay 再改。",
+ "stop_date_37597_reasoning": "不採用 2026-12-01。檔名「_2026.12.01_UDISRI&USWLA&USWLD&NISL停售」中的日期是該資訊公開檔的版本／發布日期，四個代號共用同一個日期，不是 NISL 專屬的「停售日」欄位；保發中心的停售日 115/12/01 雖然相同，但規則是不把非官方明示的停售日寫入。因此留空。",
+ "stop_date_farglory": "遠雄 5 筆的停售專區沒有列出明示停售日；保發中心停售日 115/11/01 不寫入。留空。",
+ "links": {
+  "rule": "GB29 規則：只移除「現售主約 → 已停售附約」的連結。",
+  "result": "6 筆都是主約，沒有一筆是附約，所以沒有「指向這 6 筆的附約連結」可刪。其中 2 筆主約本身帶有附約連結：遠雄 26648 帶 1 筆（26587，現售附約），友邦 37597 帶 4 筆（37624、37591、37573、37577，都是現售附約）。這些是「已停售主約 → 現售附約」，不在 GB29 規則範圍內，GB27／GB29 也沒處理過這種情況，所以全部保留、沒有刪除。",
+  "removed_links": 0
+ },
+ "release": "sales-20261208-grok-gb30-b16-stopped",
+ "commits": {
+  "data": "dae6dc8",
+  "docs": "(待補)"
+ },
+ "unfinished": [
+  "B 類剩餘 10 筆由 GPT 或之後處理：安聯 01317、01319（官網顯示現售、保發中心停售，兩邊矛盾）；以及 8 筆官網有列但未標示銷售狀態（見 GB28 報告 data/sales-audit/onsale-b16-official-crosscheck-2026-12-08.json）。",
+  "遠雄 26648、友邦 37597 這兩個已停售主約底下的 5 筆現售附約連結是否要處理，要等使用者決定。",
+  "友邦 37500（G）仍待即時查保發中心。",
+  "條款缺口清單尚未依 GB27／GB30 停售重算。"
+ ],
+ "next_steps": [
+  "先 git pull --rebase，讀本檔 unfinished。",
+  "處理 B 類剩餘 10 筆時先看 GB28 報告。"
+ ],
+ "standing_rule": "Grok 每週用量達 90% 時立即停下所有工作，並把進度、未完成項目與下一步寫進交接檔與「GPT 接手入口」，讓 GPT 直接接手。"
+}
