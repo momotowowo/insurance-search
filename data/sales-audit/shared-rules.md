@@ -87,6 +87,8 @@
 - **GB-26 現售查核（Grok，使用者 pt348u，2026-12-08 19:43（台北時間））**：只查核，未改任何商品。全站現售 4091 筆（主約 3176、附約 915）：A 0、B 16（只有保發中心顯示停售或未銷售）、C 15（宏泰 5-2 暫停銷售）、D 276（有較新版本）、E 56（沒有保發中心代號）、F 735（兩邊確認）、F-TII 2992（只有保發中心 12/04 後確認）、G 1（待即時查）。報告 `data/sales-audit/onsale-verification-2026-12-08.json`，交接 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb26-onsale-verification.json`。**未完成**：B／C／D 是否改停售要等使用者決定；G 的 1 筆（友邦 37500）待即時查；E 的 56 筆無法用保發中心查；多數公司官網未比對。
 - **常設規則（使用者要求）**：Grok 每週用量達 90% 時立即停下所有工作（含背景工作），並把停下時的進度、未完成項目與下一步寫進 `data/sales-audit/handoffs/grok-to-gpt/` 交接檔與本入口，讓 GPT 直接接手。每份交接都要明列 `unfinished`。
 
+- **GB-27 現售清理（Grok，使用者決定 2026-12-08 19:52，2026-12-08 19:55（台北時間））**：依使用者明確例外（不受「兩邊都確認」限制），C 宏泰暫停銷售 15 筆、D 舊版已被取代 276 筆改為停售（主約 205、附約 86，共 291）；只改 status 並移除 stop_date「未停售」，不設停售日。B 16 筆使用者略過，未改。未刪任何連結：134 筆「附約已停售、主約仍現售」的連結（新光 75、保誠 26、宏泰 19、台灣 10、友邦 2、法巴 1、富邦 1）待使用者決定。變更清單 `data/sales-audit/onsale-status-changes-2026-12-08.json`，交接 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb27-status-cleanup.json`，token `sales-20261208-grok-gb27-status-cleanup`。**未完成**：連結清理待決定；B 16 筆；友邦 37500 待即時查；條款缺口清單需排除這 291 筆後重算。常設規則：Grok 週用量達 90% 即停並寫交接。
+
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 

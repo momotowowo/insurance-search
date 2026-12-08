@@ -382,7 +382,7 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-08 19:07（台北時間）",
+  "last_updated": "2026-12-08 19:55（台北時間）",
   "last_updated_iso": "2026-12-08T19:07:00+08:00",
   "handoff_status": "active",
   "user_approved": true,
@@ -4930,7 +4930,7 @@
     }
   ],
   "commit_hash": "827eaad4401aebe7832629bf4456fd10d4beb65e",
-  "release_token": "sales-20261204-grok78-chubb-tii-product-ids",
+  "release_token": "sales-20261208-grok-gb27-status-cleanup",
   "site_updated_at": "2026-12-04 19:03（台北時間）",
   "commit_short": "827eaad",
   "ignored_older_versions": {
@@ -14069,5 +14069,29 @@
     "tcb_33186_terms": "https://my.tcb-life.com.tw/api/assets/81695557-a81c-4e31-9c16-2c0b59219a71/UEI1_合作金庫人壽美利安心美元養老保險-定期給付型_橫式條款_20261001.pdf",
     "product_commit": "4e00583",
     "remaining_main_total": 215
+  },
+  "gb26_onsale_verification": {
+    "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb26-onsale-verification.json",
+    "report": "data/sales-audit/onsale-verification-2026-12-08.json",
+    "note": "只查核，未改商品。"
+  },
+  "gb27_status_cleanup": {
+    "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb27-status-cleanup.json",
+    "changed": 291,
+    "C": 15,
+    "D": 276,
+    "change_list": "data/sales-audit/onsale-status-changes-2026-12-08.json",
+    "commits": [
+      "d26f743",
+      "f6713a1"
+    ],
+    "unfinished": [
+      "沒有刪除任何主約→附約連結。134 筆連結的附約剛改停售、主約仍現售（新光 75、保誠 26、宏泰 19、台灣 10、友邦 2、法國巴黎 1、富邦 1）；是否清除要等使用者決定。",
+      "B 16 筆維持現售（使用者略過）；若之後要處理，清單在報告 category B。",
+      "友邦 37500（G）仍待即時查保發中心。",
+      "56 筆 E（站內沒有保發中心代號）仍無法用保發中心查核；多數公司官網未比對，仍是 F-TII。",
+      "主約條款與附約條款缺口清單尚未依本次停售重算。"
+    ],
+    "note": "已改停售的主約不再列入條款缺口，請重算。"
   }
 }
