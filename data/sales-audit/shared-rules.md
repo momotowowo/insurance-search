@@ -84,6 +84,9 @@
 
 - **附約條款（現售附約最新版缺條款）已由 Grok 接手（使用者 t333u，2026-12-08 11:09 台北時間）**：Grok 已重新逐筆對官方網域，補 3 筆（國泰 44285、第一金 32017、32060，見 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb14-rider-terms.json`）。其餘仍缺者與原因都在該檔 `still_pending`：三商美邦 9、安達 5、富邦 5 等官網找不到唯一對上的檔，新光／宏泰待流量設定。GPT 請勿重複嘗試已列的來源。
 
+- **GB-26 現售查核（Grok，使用者 pt348u，2026-12-08 19:43（台北時間））**：只查核，未改任何商品。全站現售 4091 筆（主約 3176、附約 915）：A 0、B 16（只有保發中心顯示停售或未銷售）、C 15（宏泰 5-2 暫停銷售）、D 276（有較新版本）、E 56（沒有保發中心代號）、F 735（兩邊確認）、F-TII 2992（只有保發中心 12/04 後確認）、G 1（待即時查）。報告 `data/sales-audit/onsale-verification-2026-12-08.json`，交接 `data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb26-onsale-verification.json`。**未完成**：B／C／D 是否改停售要等使用者決定；G 的 1 筆（友邦 37500）待即時查；E 的 56 筆無法用保發中心查；多數公司官網未比對。
+- **常設規則（使用者要求）**：Grok 每週用量達 90% 時立即停下所有工作（含背景工作），並把停下時的進度、未完成項目與下一步寫進 `data/sales-audit/handoffs/grok-to-gpt/` 交接檔與本入口，讓 GPT 直接接手。每份交接都要明列 `unfinished`。
+
 <!-- GB11 START -->
 ### GB-11 主約→附約 TII 證據（Grok 只產證據；GPT 下一步轉連結）
 
