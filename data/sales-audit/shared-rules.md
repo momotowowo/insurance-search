@@ -33,7 +33,7 @@
 - GB-12 雙向查核（Grok，使用者 t328u／t329u「少了就直接補上」，2026-12-08）：20 家主約→附約、附約→主約雙向查核。**Grok 已補：合作金庫人壽 1 筆**（主約 44193 合作金庫人壽旅行平安保險(第10次部分變更) → 附約 00956 `222221AZ1A00121A11Z10000004` 傷害醫療保險給付附加條款第4次部分變更，保發主約明細有列、兩端現售），GPT 請勿重複補。其他 19 家 Grok 未新增配對。安聯 01319 的 15 筆因主約端有停售重複紀錄（保發停售日 113/12/31）列疑問不補。審計：`data/sales-audit/main-rider-bidirectional-audit-2026-12-08.json`；交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb12-main-rider-bidirectional.json`。
 
 <!-- GB15 START -->
-- GB-15（Grok，2026-12-08 11:50（台北時間））：保發主約列了但站內附約未收錄／停售清單 `data/sales-audit/riders-missing-or-stopped-2026-12-08.json`（a 200、b 299）。353 筆已於 11:43–11:48 查保發中心明細。**Grok 已新增附約商品 1 筆、補連結 2 筆**（已完成：fubon 商品1/連結2；明細見交接 companies_done，GPT 勿重複）。(b) 299 筆保發中心皆明載停售，未改狀態。新增附約條款未填。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb15-riders-fill.json`。
+- GB-15（Grok，2026-12-08 11:51（台北時間））：保發主約列了但站內附約未收錄／停售清單 `data/sales-audit/riders-missing-or-stopped-2026-12-08.json`（a 200、b 299）。353 筆已於 11:43–11:48 查保發中心明細。**Grok 已新增附約商品 2 筆、補連結 6 筆**（已完成：fubon 商品1/連結2、firstlife 商品1/連結4；明細見交接 companies_done，GPT 勿重複）。(b) 299 筆保發中心皆明載停售，未改狀態。新增附約條款未填。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb15-riders-fill.json`。
 <!-- GB15 END -->
 <!-- GB13 START -->
 - GB-13（Grok，2026-12-08 11:06（台北時間））：GB-12 待查主約以保發中心明細補抓「附加保險」，已查 13 家；**Grok 已補配對 13 筆**：國泰人壽 1、富邦人壽 1、安達國際人壽 9、保誠人壽 2（明細見交接 grok_filled_companies，GPT 勿重複）。566 個全部查完。交接：`data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb13-tii-main-riders-fill.json`。
