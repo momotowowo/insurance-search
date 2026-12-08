@@ -15,7 +15,8 @@
     "GB-19：使用者例外，第一金 32241 已掛與 01802 相同的 file/DOCUMENT/1698；不合併紀錄。GB-18 dead_links 中 32241 已解決；友邦 37597／37622／37611／37576 仍未替換。",
     "GB-20：安達 01536／01333／01334／01335、國泰 44282、富邦 44141 銷售日仍缺；已存保發中心資料無對應 productId（相近名皆不同商品），未執行 detail，商品資料未改。需使用者授權清單查詢才能取得 productId。",
     "GB-21：宏泰 shard 站內停售附約連結移除 0 筆。146 筆（GB-12）及另 116 筆所指向的 10 個附約，站內因官網「暫停銷售」標停售，但保發中心明細為「未停售」，無保發中心停售確認，全部保留，待使用者決定。",
-    "GB-21 追加：使用者 18:26 例外決定以官網暫停銷售為主，宏泰 shard 已移除 262 筆指向 10 個附約的主約→附約連結；反向索引 rt/rk/rb 同步清理；27784 一年定期壽險(第8次) 變為 0 筆附約。"
+    "GB-21 追加：使用者 18:26 例外決定以官網暫停銷售為主，宏泰 shard 已移除 262 筆指向 10 個附約的主約→附約連結；反向索引 rt/rk/rb 同步清理；27784 一年定期壽險(第8次) 變為 0 筆附約。",
+    "GB-25（使用者 18:54 兩項例外）：安聯 01319 已補 GB-12 暫緩的 15 筆保發有據主約→附約連結（30214 與狀態未動）；合庫 33186 已掛官方 UEI1 條款（最後備查 2026-10-01 晚於銷售 2025-10-01，例外）。交接 data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb25-allianz01319-tcb33186.json。"
   ],
   "unfinished_if_grok_gone": {
     "title": "Grok 尚未完成／若 Grok 消失由 GPT 接手",
@@ -25,12 +26,12 @@
     "intro": "Grok 因用量 >90% 已暫停至 2026-12-08 08:57（台北時間）。請 GPT 從這裡接手其餘未完成項目。t321u 安達 01536、01333–01335 已查過 18:45 工作階段的 256／269／270 列表，仍無對應 productId，0 填。t304u 只補最新一版。現售最新版缺條款：主約 442、附約 31。跳過新光／宏泰／中國人壽。",
     "id_lists": "現售且為家族最新版、仍缺條款的主約 id／品名／原因，見本檔 remaining_mains_by_company。附約最新版缺口見 remaining_riders_by_company 與 data/sales-audit/terms-gap-latest-only-2026-12-04.json。較舊版已移到 ignored_older_versions，不再列入缺口。",
     "current_counts": {
-      "latest_missing_main_terms": 216,
+      "latest_missing_main_terms": 215,
       "latest_missing_rider_terms": 31,
-      "latest_missing_terms_total": 247,
+      "latest_missing_terms_total": 246,
       "ignored_older_main": 279,
       "ignored_older_rider": 79,
-      "note": "t307u／grok64 已補合庫 2 筆例外。附約 31 屬 GPT。數字為 2026-12-04 08:47（台北時間） 自 444 再扣 2。 GB-18（2026-12-08 17:42（台北時間））新光／宏泰補 214 筆，主約缺口 442→228。"
+      "note": "t307u／grok64 已補合庫 2 筆例外。附約 31 屬 GPT。數字為 2026-12-04 08:47（台北時間） 自 444 再扣 2。 GB-18（2026-12-08 17:42（台北時間））新光／宏泰補 214 筆，主約缺口 442→228。 GB-25（2026-12-08 19:04（台北時間））使用者 18:54 例外補合庫 33186，主約缺口 216→215。"
     },
     "division": "Grok 只做主約最新版條款；GPT 做附約最新版條款與主約的官方附約連結。兩邊都套用 t304u：舊版不列入缺口。",
     "evidence_rules_common": [
@@ -381,8 +382,8 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-08 18:57（台北時間）",
-  "last_updated_iso": "2026-12-08T18:57:40+08:00",
+  "last_updated": "2026-12-08 19:07（台北時間）",
+  "last_updated_iso": "2026-12-08T19:07:00+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": "t304u：只要有最新版的就行了，舊版的就不用理他。",
@@ -848,7 +849,7 @@
     "shared_rules": "data/sales-audit/shared-rules.md",
     "working_evidence_not_in_repo": "/workspace/terms-fill-20261203/（勿提交；勿碰 /workspace/terms_probe/）"
   },
-  "remaining_main_total": 216,
+  "remaining_main_total": 215,
   "remaining_by_company_counts": {
     "新光人壽": 49,
     "富邦人壽": 32,
@@ -864,7 +865,7 @@
     "台灣人壽": 3,
     "元大人壽": 2,
     "國泰人壽": 2,
-    "合作金庫人壽": 1,
+    "合作金庫人壽": 0,
     "南山人壽": 1,
     "法國巴黎人壽": 1,
     "遠雄人壽": 1
@@ -4744,31 +4745,10 @@
     },
     {
       "insurer": "合作金庫人壽",
-      "remaining_main": 1,
-      "reason_counts": {
-        "date_mismatch": 1
-      },
+      "remaining_main": 0,
+      "reason_counts": {},
       "skipped": false,
-      "items": [
-        {
-          "id": "33186",
-          "name": "合作金庫人壽美利安心美元養老保險-定期給付型(第1次部分變更)",
-          "insurer": "合作金庫人壽",
-          "kind": "主約",
-          "category": "未分類",
-          "status": "現售",
-          "sale_date": "2025-10-01",
-          "N": 1,
-          "base_name": "合作金庫人壽美利安心美元養老保險-定期給付型",
-          "reason_category": "date_mismatch",
-          "latest_id": "33186",
-          "latest_name": "合作金庫人壽美利安心美元養老保險-定期給付型(第1次部分變更)",
-          "latest_status": "現售",
-          "latest_sale_date": "2025-10-01",
-          "latest_pick": "max_N",
-          "reason": "官方 UEI1 條款 PDF 最後備查日 2026-10-01 晚於銷售日 2025-10-01，可能是更新版申報，未掛；不在 t307u 核准範圍。"
-        }
-      ]
+      "items": []
     },
     {
       "insurer": "元大人壽",
@@ -14082,5 +14062,12 @@
     "remaining_main_total": 216,
     "hontai_main_remaining": 17,
     "status_mismatch": "見 handoff status_mismatch_note（僅記錄）"
+  },
+  "gb25_allianz01319_tcb33186": {
+    "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb25-allianz01319-tcb33186.json",
+    "allianz_01319_links_added": 15,
+    "tcb_33186_terms": "https://my.tcb-life.com.tw/api/assets/81695557-a81c-4e31-9c16-2c0b59219a71/UEI1_合作金庫人壽美利安心美元養老保險-定期給付型_橫式條款_20261001.pdf",
+    "product_commit": "4e00583",
+    "remaining_main_total": 215
   }
 }

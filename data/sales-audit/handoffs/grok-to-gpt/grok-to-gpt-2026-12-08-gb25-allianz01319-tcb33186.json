@@ -1,0 +1,215 @@
+{
+ "handoff_id": "grok-to-gpt-2026-12-08-gb25-allianz01319-tcb33186",
+ "from": "Grok",
+ "assigned_to": "GPT",
+ "updated_at": "2026-12-08 19:07（台北時間）",
+ "authorized_by": "使用者 12/08 18:54 兩項明示例外：(1) 安聯 01319 補 GB-12 所列 15 筆保發有據主約→附約連結；(2) 合庫 33186 掛現行官方條款 PDF（最後備查日晚於銷售日仍可掛）。",
+ "title": "GB-25：安聯 01319 補 15 筆主附約連結；合庫 33186 掛官方 UEI1 條款（兩項使用者例外）",
+ "user_exceptions": [
+  {
+   "item": "安聯 01319 豐收人生變額年金保險",
+   "decision": "補上 GB-12 暫緩的 15 筆保發有據主約→附約連結。暫緩原因：同保發代號重複紀錄 30214 為停售、保發明細停售日 113/12/31；使用者維持 01319 現售（11/27 決定）。只補附約在站內現售的配對。不碰 30214、不改任何狀態。"
+  },
+  {
+   "item": "合庫 33186 合作金庫人壽美利安心美元養老保險-定期給付型(第1次部分變更)",
+   "decision": "掛現行官方條款 PDF，即使其最後備查日 2026-10-01 晚於銷售日 2025-10-01。仍須官方網域、%PDF、名稱唯一相符。只改四個條款欄位。"
+  }
+ ],
+ "part1_allianz_01319": {
+  "main": {
+   "id": "01319",
+   "name": "豐收人生變額年金保險",
+   "tii": "218421MV1A14123A11C90000000",
+   "site_status": "現售"
+  },
+  "duplicate_record_untouched": {
+   "id": "30214",
+   "name": "安聯人壽豐收人生變額年金保險",
+   "site_status": "停售",
+   "stop_date": "2024-12-31"
+  },
+  "evidence": "data/sales-audit/main-rider-bidirectional-audit-2026-12-08.json → companies/安聯人壽/items/A_evidence_listed_both_onsale_but_doubtful（來源 allianz-tii-main-riders-2026-12-04-grok-0945.json）",
+  "links_added": 15,
+  "links": [
+   {
+    "rider_code": "218321RZ1A00621A11Z10000006",
+    "rider_name": "一年定期癌症醫療健康保險附約(109)",
+    "rider_site_id_used": "01205",
+    "rider_site_onsale_ids": [
+     "01205",
+     "30276"
+    ]
+   },
+   {
+    "rider_code": "218321RZ1A00721A11Z10000008",
+    "rider_name": "新一年定期癌症健康保險附約(109)",
+    "rider_site_id_used": "01220",
+    "rider_site_onsale_ids": [
+     "01220",
+     "30275"
+    ]
+   },
+   {
+    "rider_code": "218391RZ1A00321A11Z10000005",
+    "rider_name": "安心智在認知照護健康保險附約",
+    "rider_site_id_used": "01211",
+    "rider_site_onsale_ids": [
+     "01211",
+     "30264"
+    ]
+   },
+   {
+    "rider_code": "218351RZ1A00521A11Z10000007",
+    "rider_name": "安心寶重大疾病暨特定傷病健康保險附約(109)",
+    "rider_site_id_used": "01210",
+    "rider_site_onsale_ids": [
+     "01210",
+     "30270"
+    ]
+   },
+   {
+    "rider_code": "218351RZ1A00421A11Z10000006",
+    "rider_name": "新一年定期重大疾病健康保險附約（乙型）(109)",
+    "rider_site_id_used": "01221",
+    "rider_site_onsale_ids": [
+     "01221",
+     "30268"
+    ]
+   },
+   {
+    "rider_code": "218351RZ1A00321A11Z10000011",
+    "rider_name": "一年定期重大疾病暨特定傷病健康保險附約(109)",
+    "rider_site_id_used": "01206",
+    "rider_site_onsale_ids": [
+     "01206",
+     "30272"
+    ]
+   },
+   {
+    "rider_code": "218211RZ1A00321A11Z10000006",
+    "rider_name": "骨力強傷害醫療保險附約",
+    "rider_site_id_used": "01237",
+    "rider_site_onsale_ids": [
+     "01237",
+     "30267"
+    ]
+   },
+   {
+    "rider_code": "218311RZ1A00521A11Z10000018",
+    "rider_name": "一年定期住院醫療費用保險附約(113)",
+    "rider_site_id_used": "01203",
+    "rider_site_onsale_ids": [
+     "01203",
+     "30280"
+    ]
+   },
+   {
+    "rider_code": "218291RZ1A00121A11Z10000009",
+    "rider_name": "重大燒燙傷傷害醫療保險附約",
+    "rider_site_id_used": "01234",
+    "rider_site_onsale_ids": [
+     "01234",
+     "30286"
+    ]
+   },
+   {
+    "rider_code": "218211RZ1A00721A11Z10000003",
+    "rider_name": "新意外傷害保險附約",
+    "rider_site_id_used": "01231",
+    "rider_site_onsale_ids": [
+     "01231",
+     "30271"
+    ]
+   },
+   {
+    "rider_code": "218211RZ1A00621A11Z10000003",
+    "rider_name": "新意外傷害醫療保險附約(住院日額型)",
+    "rider_site_id_used": "01232",
+    "rider_site_onsale_ids": [
+     "01232",
+     "30266"
+    ]
+   },
+   {
+    "rider_code": "218321RZ1A00821A11Z10000005",
+    "rider_name": "一年定期癌症照護健康保險附約(109)",
+    "rider_site_id_used": "01204",
+    "rider_site_onsale_ids": [
+     "01204",
+     "30274"
+    ]
+   },
+   {
+    "rider_code": "218391RZ1A00521A11Z10000002",
+    "rider_name": "寶滿分重大傷病健康保險附約",
+    "rider_site_id_used": "01215",
+    "rider_site_onsale_ids": [
+     "01215",
+     "30265"
+    ]
+   },
+   {
+    "rider_code": "218391RZ9D00121A11Z10000000",
+    "rider_name": "安聯人壽守護寶照護健康保險附約",
+    "rider_site_id_used": "30263",
+    "rider_site_onsale_ids": [
+     "30263"
+    ]
+   },
+   {
+    "rider_code": "218311RZ1A00621A11Z10000007",
+    "rider_name": "安聯人壽寶術安健康保險附約(110)(第7次部分變更)",
+    "rider_site_id_used": "30279",
+    "rider_site_onsale_ids": [
+     "30279"
+    ]
+   }
+  ],
+  "excluded": "同清單中站內停售的 4 個附約（30273、30281、30282、30283）不在 15 筆內，未補。",
+  "rider_site_id_choice": "附約有 01xxx／30xxx 兩筆站內重複紀錄者，沿用同系列 01320 豐收人生變額萬能壽險既有連結所用的 01xxx id；守護寶 30263（00121）、寶術安 30279 只有一筆。",
+  "shard_edits": {
+   "file": "data/riders/allianz.json / .js（原地修改，json/js 內容一致）",
+   "mt": "新增主約節點 218421MV1A14123A11C90000000（id 01319），r 15 筆，es=official_tii，vd 沿用 01320 的 2026-11-26",
+   "rt": "15 個附約節點的 m 各加 1 筆 01319（es=official_tii）",
+   "mk_mp": "新增 01319 的 mk／mp 對應（與 01320 做法一致）",
+   "rk_rb": "未改：14 個附約已有對應；守護寶 30263（00121）刻意沒有 rk/rb（grok11 將其與 30261／00221 分開，名稱鍵指向 00221），不新增以免混淆",
+   "manifest": "main 新增 t:／k:／p:01319（n=15）；rider 15 個代號的 t/k/b 項目 n +1（守護寶 0→1）；stats 安聯人壽 mains_with_riders 46→47，riders_with_mains 26 不變"
+  }
+ },
+ "part2_tcb_33186": {
+  "id": "33186",
+  "name": "合作金庫人壽美利安心美元養老保險-定期給付型(第1次部分變更)",
+  "sale_date": "2025-10-01",
+  "site_status": "現售",
+  "terms_url": "https://my.tcb-life.com.tw/api/assets/81695557-a81c-4e31-9c16-2c0b59219a71/UEI1_合作金庫人壽美利安心美元養老保險-定期給付型_橫式條款_20261001.pdf",
+  "asset_id": "81695557-a81c-4e31-9c16-2c0b59219a71",
+  "official_page": "https://my.tcb-life.com.tw/product/UEI1 的「商品條款」連結（同一 asset；頁面資料記檔名 Provision-UEI1_20250124.pdf）；合庫條款審閱專區 products-provision/life 亦列此 asset（檔名 商品條款_合作金庫人壽美利安心美元養老保險_UEI1.pdf）",
+  "checks": {
+   "official_domain": "my.tcb-life.com.tw",
+   "pdf_magic": "%PDF-（快取副本 /workspace/terms-fill-20261204/tcb/pdfs/UEI1_20261001.pdf，270,280 bytes，%%EOF）",
+   "name_match": "PDF 標題「合作金庫人壽美利安心美元養老保險-定期給付型」＝站內底名，唯一",
+   "tii_company_docs": "合壽字第1140000030號、合壽字第1150004124號皆在檔頭",
+   "header_last_date": "115.10.1（2026-10-01）≠ 銷售日 2025-10-01 → 依使用者 18:54 例外仍掛上"
+  },
+  "live_fetch_note": "本次從 box 以 curl／WebFetch 取 my.tcb-life.com.tw 任一 asset 皆得 HTTP 403（Access Denied HTML），站內既有合庫 UEI4 連結亦同；故以 12/04 已下載的官方副本（HTTP 200 application/pdf）核對內容。",
+  "fields_changed": [
+   "terms_url",
+   "terms_status=已核實條款",
+   "terms_source=官網",
+   "terms_checked_at=2026-12-08"
+  ],
+  "overlay": "33186 原本不在 overlay，從 data/products.js 複製完整紀錄後追加，再加四個條款欄位（兩個 overlay 同步）"
+ },
+ "commits": {
+  "product": "4e00583"
+ },
+ "release_token": "sales-20261208-grok-gb25-allianz-tcb",
+ "site_updated_at": "2026-12-08 19:04（台北時間）",
+ "live_check": "GitHub Pages：token sales-20261208-grok-gb25-allianz-tcb、site_updated_at 2026-12-08 19:04（台北時間）（兩個 overlay 一致）；線上 allianz.js 與本機一致，01319 mt 15 筆、15 個 rt 反向皆有 01319、manifest p:01319 n=15；線上兩個 overlay 33186 四個條款欄位正確；index.html 無衝突標記。",
+ "remaining": {
+  "main_terms_total": 215,
+  "tcb_main": 0,
+  "rider_terms": "未變：最新版缺口 31（延續檔口徑），含較舊現售附約 51",
+  "gb12_doubtful_01319": "已依使用者例外補上"
+ }
+}
