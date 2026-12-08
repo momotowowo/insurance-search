@@ -1,0 +1,358 @@
+{
+ "handoff_id": "grok-to-gpt-2026-12-08-gb12-main-rider-bidirectional",
+ "from": "Grok",
+ "assigned_to": "GPT",
+ "title": "GB-12 主約↔附約雙向查核（20 家）＋ t329u 補上缺少的配對",
+ "user_messages": [
+  "t328u 12/08 09:52「你檢查主約搭配附約和附約搭配主約，每家都要」",
+  "t329u「少了就直接補上」"
+ ],
+ "authorized_by": [
+  "pt328u"
+ ],
+ "summary": "20 家雙向查核完成。符合 t329u 全部條件、可直接補的只有 1 筆：合作金庫人壽 44193 → 222221AZ1A00121A11Z10000004（00956 傷害醫療保險給付附加條款第4次部分變更），Grok 已補入 tcb shard 與 manifest（只新增）。安聯 01319 的 15 筆保發有列、兩端現售，但主約端有停售重複紀錄且保發停售日 113/12/31，列疑問不補。其餘缺漏皆為附約端停售/未收錄，或證據缺。",
+ "audit_file": "data/sales-audit/main-rider-bidirectional-audit-2026-12-08.json",
+ "grok_filled_companies": {
+  "合作金庫人壽": {
+   "added_pairs": 1,
+   "pairs": [
+    {
+     "main_id": "44193",
+     "main_tii": "222221MZ1A00121A11Z10000010",
+     "rider_id": "00956",
+     "rider_code": "222221AZ1A00121A11Z10000004"
+    }
+   ]
+  }
+ },
+ "grok_filled_note": "GPT 請勿重複補合作金庫人壽 44193 → 222221AZ1A00121A11Z10000004。其他 19 家 Grok 未新增任何配對。",
+ "per_company": [
+  {
+   "company": "第一金人壽",
+   "slug": "firstlife",
+   "onsale_latest_mains": 106,
+   "onsale_latest_riders": 16,
+   "A_main_to_rider_problems": 20,
+   "B_rider_to_main_problems": 5,
+   "C_undecidable": 10,
+   "counts": {
+    "A_evidence_listed_rider_discontinued_on_site": 16,
+    "A_evidence_listed_rider_not_on_site": 4,
+    "B_orphan_rider_no_onsale_main_evidence": 5,
+    "C_main_no_evidence_page": 10
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "國泰人壽",
+   "slug": "cathay",
+   "onsale_latest_mains": 150,
+   "onsale_latest_riders": 21,
+   "A_main_to_rider_problems": 182,
+   "B_rider_to_main_problems": 4,
+   "C_undecidable": 11,
+   "counts": {
+    "A_evidence_listed_rider_discontinued_on_site": 172,
+    "A_evidence_listed_rider_not_on_site": 9,
+    "A_site_link_not_in_evidence": 1,
+    "B_orphan_rider_no_onsale_main_evidence": 4,
+    "C_main_no_evidence_page": 1,
+    "C_main_no_tii": 10
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "安聯人壽",
+   "slug": "allianz",
+   "onsale_latest_mains": 111,
+   "onsale_latest_riders": 30,
+   "A_main_to_rider_problems": 19,
+   "B_rider_to_main_problems": 5,
+   "C_undecidable": 59,
+   "counts": {
+    "A_evidence_listed_both_onsale_but_doubtful": 15,
+    "A_evidence_listed_rider_discontinued_on_site": 4,
+    "B_index_code_alias_note": 14,
+    "B_orphan_rider_but_evidence_lists_onsale_main": 1,
+    "B_orphan_rider_no_onsale_main_evidence": 4,
+    "C_main_no_evidence_page": 44,
+    "C_main_no_tii": 12,
+    "C_rider_no_tii": 3
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "保誠人壽",
+   "slug": "pca",
+   "onsale_latest_mains": 193,
+   "onsale_latest_riders": 39,
+   "A_main_to_rider_problems": 124,
+   "B_rider_to_main_problems": 14,
+   "C_undecidable": 85,
+   "counts": {
+    "A_discontinued_main_has_shard_links": 1,
+    "A_evidence_listed_rider_discontinued_on_site": 86,
+    "A_evidence_listed_rider_not_on_site": 37,
+    "B_orphan_rider_no_onsale_main_evidence": 14,
+    "C_main_no_evidence_page": 84,
+    "C_main_no_tii": 1
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "富邦人壽",
+   "slug": "fubon",
+   "onsale_latest_mains": 242,
+   "onsale_latest_riders": 39,
+   "A_main_to_rider_problems": 113,
+   "B_rider_to_main_problems": 22,
+   "C_undecidable": 12,
+   "counts": {
+    "A_evidence_listed_rider_discontinued_on_site": 92,
+    "A_evidence_listed_rider_not_on_site": 19,
+    "A_site_link_rider_discontinued": 2,
+    "B_orphan_rider_no_onsale_main_evidence": 22,
+    "C_main_no_evidence_page": 12
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "新光人壽",
+   "slug": "skl",
+   "onsale_latest_mains": 224,
+   "onsale_latest_riders": 72,
+   "A_main_to_rider_problems": 61,
+   "B_rider_to_main_problems": 35,
+   "C_undecidable": 72,
+   "counts": {
+    "A_evidence_listed_rider_discontinued_on_site": 45,
+    "A_evidence_listed_rider_not_on_site": 16,
+    "B_orphan_rider_no_onsale_main_evidence": 35,
+    "C_main_no_evidence_page": 72
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "台灣人壽",
+   "slug": "taiwanlife",
+   "onsale_latest_mains": 178,
+   "onsale_latest_riders": 74,
+   "A_main_to_rider_problems": 16,
+   "B_rider_to_main_problems": 43,
+   "C_undecidable": 68,
+   "counts": {
+    "A_evidence_listed_rider_discontinued_on_site": 6,
+    "A_evidence_listed_rider_not_on_site": 10,
+    "B_orphan_rider_no_onsale_main_evidence": 43,
+    "C_main_no_evidence_page": 62,
+    "C_main_no_tii": 6
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "遠雄人壽",
+   "slug": "farglory",
+   "onsale_latest_mains": 98,
+   "onsale_latest_riders": 34,
+   "A_main_to_rider_problems": 6,
+   "B_rider_to_main_problems": 2,
+   "C_undecidable": 57,
+   "counts": {
+    "A_evidence_listed_rider_not_on_site": 6,
+    "B_index_code_alias_note": 45,
+    "B_orphan_rider_no_onsale_main_evidence": 2,
+    "C_main_no_evidence_page": 51,
+    "C_main_no_tii": 6
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "宏泰人壽",
+   "slug": "hontai",
+   "onsale_latest_mains": 84,
+   "onsale_latest_riders": 38,
+   "A_main_to_rider_problems": 149,
+   "B_rider_to_main_problems": 4,
+   "C_undecidable": 42,
+   "counts": {
+    "A_evidence_listed_rider_not_on_site": 3,
+    "A_site_link_rider_discontinued": 146,
+    "B_orphan_rider_no_onsale_main_evidence": 4,
+    "C_main_no_evidence_page": 41,
+    "C_main_no_tii": 1
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "凱基人壽",
+   "slug": "kgi",
+   "onsale_latest_mains": 171,
+   "onsale_latest_riders": 42,
+   "A_main_to_rider_problems": 54,
+   "B_rider_to_main_problems": 19,
+   "C_undecidable": 83,
+   "counts": {
+    "A_evidence_listed_rider_discontinued_on_site": 3,
+    "A_evidence_listed_rider_not_on_site": 51,
+    "B_orphan_rider_no_onsale_main_evidence": 19,
+    "C_main_no_evidence_page": 79,
+    "C_main_no_tii": 4
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "南山人壽",
+   "slug": "nanshan",
+   "onsale_latest_mains": 125,
+   "onsale_latest_riders": 22,
+   "A_main_to_rider_problems": 8,
+   "B_rider_to_main_problems": 1,
+   "C_undecidable": 46,
+   "counts": {
+    "A_evidence_listed_rider_not_on_site": 8,
+    "B_orphan_rider_no_onsale_main_evidence": 1,
+    "C_main_no_evidence_page": 44,
+    "C_main_no_tii": 2
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "法國巴黎人壽",
+   "slug": "bnp",
+   "onsale_latest_mains": 126,
+   "onsale_latest_riders": 14,
+   "A_main_to_rider_problems": 0,
+   "B_rider_to_main_problems": 8,
+   "C_undecidable": 53,
+   "counts": {
+    "B_index_code_alias_note": 10,
+    "B_orphan_rider_no_onsale_main_evidence": 8,
+    "C_main_no_evidence_page": 52,
+    "C_main_no_tii": 1
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "三商美邦人壽",
+   "slug": "mercuries",
+   "onsale_latest_mains": 128,
+   "onsale_latest_riders": 46,
+   "A_main_to_rider_problems": 0,
+   "B_rider_to_main_problems": 46,
+   "C_undecidable": 0,
+   "counts": {
+    "B_orphan_rider_no_onsale_main_evidence": 46
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "安達國際人壽",
+   "slug": "chubb",
+   "onsale_latest_mains": 161,
+   "onsale_latest_riders": 16,
+   "A_main_to_rider_problems": 5,
+   "B_rider_to_main_problems": 7,
+   "C_undecidable": 16,
+   "counts": {
+    "A_evidence_listed_rider_discontinued_on_site": 3,
+    "A_evidence_listed_rider_not_on_site": 2,
+    "B_orphan_rider_no_onsale_main_evidence": 7,
+    "C_main_no_evidence_page": 14,
+    "C_main_no_tii": 2
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "全球人壽",
+   "slug": "global",
+   "onsale_latest_mains": 75,
+   "onsale_latest_riders": 49,
+   "A_main_to_rider_problems": 0,
+   "B_rider_to_main_problems": 3,
+   "C_undecidable": 0,
+   "counts": {
+    "B_orphan_rider_no_onsale_main_evidence": 3
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "元大人壽",
+   "slug": "yuanta",
+   "onsale_latest_mains": 91,
+   "onsale_latest_riders": 18,
+   "A_main_to_rider_problems": 13,
+   "B_rider_to_main_problems": 0,
+   "C_undecidable": 8,
+   "counts": {
+    "A_evidence_listed_rider_discontinued_on_site": 13,
+    "C_main_no_tii": 8
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "合作金庫人壽",
+   "slug": "tcb",
+   "onsale_latest_mains": 62,
+   "onsale_latest_riders": 14,
+   "A_main_to_rider_problems": 11,
+   "B_rider_to_main_problems": 6,
+   "C_undecidable": 0,
+   "counts": {
+    "A_evidence_listed_rider_discontinued_on_site": 11,
+    "B_orphan_rider_no_onsale_main_evidence": 6
+   },
+   "added_t329u": 1
+  },
+  {
+   "company": "友邦人壽",
+   "slug": "aia",
+   "onsale_latest_mains": 40,
+   "onsale_latest_riders": 6,
+   "A_main_to_rider_problems": 0,
+   "B_rider_to_main_problems": 0,
+   "C_undecidable": 0,
+   "counts": {},
+   "added_t329u": 0
+  },
+  {
+   "company": "臺銀人壽",
+   "slug": "bot",
+   "onsale_latest_mains": 46,
+   "onsale_latest_riders": 6,
+   "A_main_to_rider_problems": 1,
+   "B_rider_to_main_problems": 0,
+   "C_undecidable": 0,
+   "counts": {
+    "A_discontinued_main_has_shard_links": 1
+   },
+   "added_t329u": 0
+  },
+  {
+   "company": "中華郵政簡易壽險",
+   "slug": "post",
+   "onsale_latest_mains": 12,
+   "onsale_latest_riders": 4,
+   "A_main_to_rider_problems": 0,
+   "B_rider_to_main_problems": 0,
+   "C_undecidable": 0,
+   "counts": {},
+   "added_t329u": 0
+  }
+ ],
+ "doubtful_not_added": [
+  {
+   "company": "安聯人壽",
+   "main_id": "01319",
+   "main_name": "豐收人生變額年金保險",
+   "main_tii": "218421MV1A14123A11C90000000",
+   "pairs": 15,
+   "reason": "站內 01319 現售（官網來源），但同保發代號重複紀錄 30214 為停售；保發明細停售日 113/12/31。GPT 首輪總表亦列「待查：主約銷售狀態差異」。屬停售端疑問，不補。"
+  }
+ ],
+ "needs_captcha": {
+  "latest_onsale_mains_with_tii_but_no_evidence_page": 566,
+  "latest_onsale_mains_without_tii_code": 53,
+  "note": "要確認待查主約需新的保發中心查詢（驗證碼由使用者輸入）。Grok 未開保發工作階段。逐家明細見 audit_file 的 C_main_no_evidence_page / C_main_no_tii。"
+ },
+ "rules_followed": "只新增；未刪除、未改既有連結、未改商品狀態、未新增商品；未使用 build_rider_shard.py（原地精確修改，json/js 內容一致、格式不變）。"
+}
