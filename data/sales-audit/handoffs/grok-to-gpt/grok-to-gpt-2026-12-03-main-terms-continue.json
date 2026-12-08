@@ -9,7 +9,8 @@
     "跳過新光、宏泰；中國人壽在 TLS／egress 恢復前不要強行補。每日例行任務仍暫停。",
     "每家單獨提交；stamp 兩個 overlay、token 往上加、測試、push，確認 Pages 且 index.html 無衝突標記。",
     "每一批之後更新本檔（同一路徑，含 unfinished_if_grok_gone）與 shared-rules.md 接手入口，再提交。",
-    "GB-16：GB-15 新增附約 44288–44391 的條款，已補 69 筆，待補 35 筆見 gb16_new_rider_terms.pending；台灣人壽 11 筆需要能取得官網條款清單的方式，新光／宏泰需解除略過。"
+    "GB-16：GB-15 新增附約 44288–44391 的條款，已補 69 筆，待補 35 筆見 gb16_new_rider_terms.pending；台灣人壽 11 筆需要能取得官網條款清單的方式，新光／宏泰需解除略過。",
+    "GB-17：新光 16、宏泰 1 筆新增附約條款已補；待補 44374（新光）、44314（宏泰）官網無對應商品。新光／宏泰官網現已可連線，主約條款是否解除略過待使用者決定；中國人壽仍無法連線（TLS）。"
   ],
   "unfinished_if_grok_gone": {
     "title": "Grok 尚未完成／若 Grok 消失由 GPT 接手",
@@ -375,8 +376,8 @@
   "from": "Grok",
   "assigned_to": "GPT",
   "handoff_at": "2026-12-03T21:37:39+08:00",
-  "last_updated": "2026-12-08 13:25（台北時間）",
-  "last_updated_iso": "2026-12-04T19:03:00+08:00",
+  "last_updated": "2026-12-08 17:10（台北時間）",
+  "last_updated_iso": "2026-12-08T17:10:00+08:00",
   "handoff_status": "active",
   "user_approved": true,
   "user_messages": "t304u：只要有最新版的就行了，舊版的就不用理他。",
@@ -17690,5 +17691,92 @@
       }
     ],
     "note": "GB-15 新增的 104 筆附約：Grok 已補 69 筆官方條款，其餘 35 筆待補（原因見 pending）。這 104 筆不屬於 remaining_rider_latest_total 的舊缺口；GPT 勿重複已補者。"
+  },
+  "gb17_skl_hontai_rider_terms": {
+    "updated_at": "2026-12-08 17:10（台北時間）",
+    "handoff": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-2026-12-08-gb17-skl-hontai-rider-terms.json",
+    "filled_ids": [
+      "44315",
+      "44364",
+      "44365",
+      "44366",
+      "44367",
+      "44368",
+      "44369",
+      "44370",
+      "44371",
+      "44372",
+      "44373",
+      "44375",
+      "44376",
+      "44377",
+      "44378",
+      "44379",
+      "44380"
+    ],
+    "filled_by_company": {
+      "新光人壽": 16,
+      "宏泰人壽": 1
+    },
+    "pending": [
+      {
+        "ids": [
+          "44374"
+        ],
+        "company": "新光人壽",
+        "name": "新光人壽增安心自負額住院醫療健康保險附約(第4次部分變更)",
+        "reason": "官網商品清單（266 筆）與詳細頁都找不到同名商品（只有名稱不同的「增呵護自負額」系列），無法唯一對上，不猜。"
+      },
+      {
+        "ids": [
+          "44314"
+        ],
+        "company": "宏泰人壽",
+        "name": "宏泰人壽傷害保險續保附加條款",
+        "reason": "官網個人商品、保障型、團體商品、小額終老、銀髮族專區所列條款檔（term*.pdf）皆無此名稱，也不是單獨商品頁；不可用意外傷害保險等相近條款代替。"
+      }
+    ],
+    "reachability_finding": {
+      "checked_at": "2026-12-08 17:10（台北時間）",
+      "新光人壽": "skl.com.tw 首頁 200，商品清單 JSON、ins_details 頁與條款樣張 PDF 皆可正常下載（application/pdf）。主約條款頁同網域，判斷可取得。",
+      "宏泰人壽": "hontai.com.tw 首頁及 /18pages/_upload/files/term*.pdf 可取得（偶發第一次請求 000，重試即 200；腳本請加重試）。主約條款頁同網域，判斷可取得。",
+      "中國人壽": "chinalife.com.tw 仍無法連線：TLS 握手 unexpected eof（curl exit 000），首頁與 /wps/portal/chinalife 皆失敗，仍不可取。",
+      "note": "依使用者指示只記錄，尚未開始補三家的主約條款（約 297 筆原因為官網無法連線）；是否解除略過待使用者決定。"
+    },
+    "commits": [
+      {
+        "company": "新光人壽",
+        "commit": "958c284",
+        "ids": [
+          "44364",
+          "44365",
+          "44366",
+          "44367",
+          "44368",
+          "44369",
+          "44370",
+          "44371",
+          "44372",
+          "44373",
+          "44375",
+          "44376",
+          "44377",
+          "44378",
+          "44379",
+          "44380"
+        ],
+        "release_token": "sales-20261208-grok-gb17-skl",
+        "site_updated_at": "2026-12-08 17:08（台北時間）"
+      },
+      {
+        "company": "宏泰人壽",
+        "commit": "8180b9f",
+        "ids": [
+          "44315"
+        ],
+        "release_token": "sales-20261208-grok-gb17-hontai",
+        "site_updated_at": "2026-12-08 17:08（台北時間）"
+      }
+    ]
   }
 }
