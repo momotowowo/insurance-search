@@ -2,7 +2,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "products": [
     {"id":"gpt-20261216-aia-fugui","name":"友邦人壽富貴吉享美元利率變動型還本終身保險","insurer":"友邦人壽","original_insurer":"友邦人壽","current_insurer":"友邦人壽","sector":"人身保險","category":"壽險","contract_type":"主約","status":"現售","source":"官網","source_url":"https://www.aia.com.tw/zh-tw/about-aia/media-centre/2026/20261214","first_seen_at":"2026-12-16T01:16:05+08:00","site_added_at":"2026-12-16T01:16:05+08:00","first_seen_source":"discovered"},
     {"id":"gpt-20261216-esun-mnf","name":"玉山人壽美年豐玉美元利率變動型終身保險","insurer":"玉山人壽","original_insurer":"玉山人壽","current_insurer":"玉山人壽","sector":"人身保險","category":"壽險","contract_type":"主約","status":"現售","source":"官網","source_url":"https://www.esunlife.com.tw/sites/portal/insurance/bank-lifetime","product_code":"MNF","first_seen_at":"2026-12-16T01:16:05+08:00","site_added_at":"2026-12-16T01:16:05+08:00","first_seen_source":"discovered"},
-    {"id":"gpt-20261216-post-jincai","name":"郵政簡易人壽金采人生終身保險","insurer":"中華郵政簡易壽險","original_insurer":"中華郵政簡易壽險","current_insurer":"中華郵政簡易壽險","sector":"人身保險","category":"壽險","contract_type":"主約","status":"現售","source":"官網","source_url":"https://www.post.gov.tw/post/internet/Insurance/index.jsp?ID=4010102&IP_ID=920926C9-3FF9-400C-8C73-433C82B7E7AF&page_type=3","first_seen_source":"discovered","first_seen_at":"2026-12-16T00:51:39+08:00","site_added_at":"2026-12-16T00:51:39+08:00","sale_date":"2026-11-25","filing_no":"壽字第1152201264號"},
+    {"id":"gpt-20261216-post-jincai","name":"郵政簡易人壽金采人生終身保險","insurer":"中華郵政簡易壽險","original_insurer":"中華郵政簡易壽險","current_insurer":"中華郵政簡易壽險","sector":"人身保險","category":"壽險","contract_type":"主約","status":"現售","source":"官網+保發中心","source_url":"https://www.post.gov.tw/post/internet/Insurance/index.jsp?ID=4010102&IP_ID=920926C9-3FF9-400C-8C73-433C82B7E7AF&page_type=3","first_seen_source":"discovered","first_seen_at":"2026-12-16T00:51:39+08:00","site_added_at":"2026-12-16T00:51:39+08:00","sale_date":"2026-11-25","filing_no":"壽字第1152201264號","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=220121MZ1A04823A11Z10000000","stop_date":"未停售"},
     {"id":"gpt-20261216-aia-huali","name":"友邦人壽華利雙享美元利率變動型還本終身保險","insurer":"友邦人壽","original_insurer":"友邦人壽","current_insurer":"友邦人壽","sector":"人身保險","category":"壽險","contract_type":"主約","status":"現售","source":"官網","source_url":"https://www.aia.com.tw/zh-tw/our-products/longtermsaving/uwlv2","first_seen_source":"discovered","first_seen_at":"2026-12-16T00:51:39+08:00","site_added_at":"2026-12-16T00:51:39+08:00"},
     {"id":"gpt-20261216-yuanta-zk","name":"元大人壽年年利彰利率變動型還本終身保險","insurer":"元大人壽","original_insurer":"元大人壽","current_insurer":"元大人壽","sector":"人身保險","category":"壽險","contract_type":"主約","status":"現售","source":"官網","source_url":"https://www.yuanta.com/TW/News-and-Media/Press-Releases/Detail?id=d7c061e9-7d93-4ebc-9b4f-c673243a267a","first_seen_source":"discovered","first_seen_at":"2026-12-16T00:51:39+08:00","site_added_at":"2026-12-16T00:51:39+08:00","product_code":"ZK","filing_no":"元壽字第1150010223號"},
     {"name":"凱基人壽華盈守富美元利率變動型終身保險","insurer":"凱基人壽","sector":"人身保險","category":"壽險","status":"現售","terms_url":"https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/product-overview/personal/life-refund/clause/whole-life-protection/apqdpl_.pdf","source_name":"凱基人壽契約條款公開頁","source_url":"https://www.kgilife.com.tw/zh-tw/footer/corp/publicinfo/piinsurance-products/202412-insurance-products-clause","id":"00461","source":"官網+保發中心","sale_date":"2026-10-06","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=205131MA5B00123B11Z10000000","original_insurer":"凱基人壽","current_insurer":"凱基人壽","first_seen_at":"2026-11-09T08:14:13.106854+08:00","first_seen_source":"baseline","product_code":"APQDPL","filing_no":"凱壽商一字第1153000190號"},
@@ -2707,7 +2707,10 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "first_seen_at": "2026-11-17T00:00:00+08:00",
       "first_seen_source": "discovered",
       "rider_source_checked_at": "2026-11-17",
-      "terms_url": "https://insprod.tii.org.tw/Open2.ashx?id=16c19fbb-b639-42b8-85f4-fb44e863cac9"
+      "terms_url": "https://www.post.gov.tw/post/FileCenter/post_ww2/Insurance_Products_Info/IP_article/DBB223BC-8BAF-40DF-BB39-2D0C2E5FD8E1.pdf",
+      "terms_status": "已核實條款",
+      "terms_source": "官網",
+      "terms_checked_at": "2026-12-16"
     },
     {
       "name": "保誠人壽OIU 美金鑽外幣變額壽險 西元2026 年07 月20 日 保誠總字第1150000975 號函申報",
@@ -44081,7 +44084,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-12-16 01:16（台北時間）",
+    "site_updated_at": "2026-12-16 07:27（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
     "count": 44198,
     "stats": {
