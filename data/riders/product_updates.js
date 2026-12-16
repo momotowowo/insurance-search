@@ -1,5 +1,7 @@
 window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "products": [
+    {"id":"tii-221131MA1AIMA23A11Z10000001","name":"第一金人壽金旺旺利率變動型終身壽險(第一次部分變更)","insurer":"第一金人壽","original_insurer":"第一金人壽","current_insurer":"第一金人壽","sector":"人身保險","category":"壽險","contract_type":"主約","status":"現售","sale_date":"2026-11-06","stop_date":"未停售","source":"保發中心","source_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=221131MA1AIMA23A11Z10000001","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=221131MA1AIMA23A11Z10000001","filing_no":"第一金人壽總精商字第1150000100號","filing_date":"2026-11-06","first_seen_at":"2026-12-16T17:23:37+08:00","site_added_at":"2026-12-16T17:23:37+08:00","first_seen_source":"discovered","change_type":"版本更新"},
+    {"id":"tii-221131MZ1ATLY22A11Z10000001","name":"第一金人壽幸福安家定期壽險(第一次部分變更)","insurer":"第一金人壽","original_insurer":"第一金人壽","current_insurer":"第一金人壽","sector":"人身保險","category":"壽險","contract_type":"主約","status":"現售","sale_date":"2026-11-06","stop_date":"未停售","source":"保發中心","source_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=221131MZ1ATLY22A11Z10000001","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=221131MZ1ATLY22A11Z10000001","filing_no":"第一金人壽總精商字第1150000089號","filing_date":"2026-11-06","first_seen_at":"2026-12-16T17:23:37+08:00","site_added_at":"2026-12-16T17:23:37+08:00","first_seen_source":"discovered","change_type":"版本更新"},
     {"id":"gpt-20261216-firstlife-fai1","name":"第一金人壽美金優利美元養老保險","insurer":"第一金人壽","original_insurer":"第一金人壽","current_insurer":"第一金人壽","sector":"人身保險","category":"壽險","contract_type":"主約","status":"現售","code":"FAI1","currency":"美元","channel":"第一銀行","payment_term":"躉繳","coverage_term":"10年","issue_age":"0–88歲","filing_no":"第一金人壽總精商字第1150000102號","filing_date":"2026-12-14","official_release_date":"2026-12-15","source":"官網","source_url":"https://www.firstlife.com.tw/FirstWeb/news/detail_5900.html","source_name":"第一金人壽官網新聞與商品專區","official_product_url":"https://www.firstlife.com.tw/FirstWeb/product/3","first_seen_at":"2026-12-16T17:11:34+08:00","site_added_at":"2026-12-16T17:11:34+08:00","first_seen_source":"discovered","verified_new_release":true,"change_type":"新商品上架"},
     {"id":"gpt-20261216-pca-meihao","name":"保誠人壽美好相傳外幣終身壽險（定期給付型）","insurer":"保誠人壽","original_insurer":"保誠人壽","current_insurer":"保誠人壽","sector":"人身保險","category":"壽險","contract_type":"主約","status":"現售","source":"官網","source_url":"https://www.pcalife.com.tw/zh/news/20261201-2/","channel":"兆豐銀行首賣","sale_date":"2026-12-01","official_release_date":"2026-12-01","filing_no":"保誠總字第1150001740號","terms_index_url":"https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/public-info/pdd_info5-1.pdf.coredownload.inline.pdf#page=22","terms_note":"保誠官網資訊公開文件第22頁列有契約條款下載，直連待核對。","terms_status":"尚未取得","verified_new_release":true,"first_seen_at":"2026-12-16T11:00:44+08:00","site_added_at":"2026-12-16T11:00:44+08:00","first_seen_source":"discovered"},
     {"id":"tii-202421MV1A91B23A11Z90000000","name":"台灣人壽新鑫滿滿變額年金保險","insurer":"台灣人壽","current_insurer":"台灣人壽","original_insurer":"台灣人壽","sector":"人身保險","category":"投資型","contract_type":"主約","status":"現售","sale_date":"2026-11-16","stop_date":"未停售","source":"保發中心","source_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=202421MV1A91B23A11Z90000000","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=202421MV1A91B23A11Z90000000","filing_no":"台壽字第1152330152號","terms_url":"https://insprod.tii.org.tw/Open2.ashx?id=9340cc5b-4cd5-4c3f-b237-04bc51aff3e1","terms_source":"保發中心","terms_checked_at":"2026-12-16","terms_status":"已核實條款","first_seen_at":"2026-12-16T10:45:14+08:00","site_added_at":"2026-12-16T10:45:14+08:00","first_seen_source":"discovered","verified_new_release":true},
@@ -26362,9 +26364,9 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "insurer": "第一金人壽",
       "sector": "人身保險",
       "category": "未分類",
-      "status": "現售",
+      "status": "停售",
       "sale_date": "2025-04-01",
-      "stop_date": "未停售",
+      "stop_date": "2026-11-05",
       "tii_url": "https://insprod.tii.org.tw/DetailList.aspx?productId=221131MZ1ATLY22A11Z10000000",
       "source": "保發中心",
       "id": "32307",
@@ -26862,9 +26864,9 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "insurer": "第一金人壽",
       "sector": "人身保險",
       "category": "未分類",
-      "status": "現售",
+      "status": "停售",
       "sale_date": "2026-05-22",
-      "stop_date": "未停售",
+      "stop_date": "2026-11-05",
       "tii_url": "https://insprod.tii.org.tw/DetailList.aspx?productId=221131MA1AIMA23A11Z10000000",
       "source": "保發中心",
       "id": "32347",
@@ -44141,7 +44143,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-12-16 17:11（台北時間）",
+    "site_updated_at": "2026-12-16 17:23（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
     "count": 44224,
     "stats": {
