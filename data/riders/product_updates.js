@@ -18667,7 +18667,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "terms_status": "已核實條款",
       "filing": "115.11.19國壽字第1150110003號函備查（條款）",
       "currency": "新臺幣",
-      "change_type": "已確認現售；銷售起日待核對",
+      "change_type": "已確認現售與銷售起日",
       "id": "44258",
       "first_seen_at": "2026-11-19T09:40:52+08:00",
       "first_seen_source": "discovered",
@@ -18678,7 +18678,9 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "dm_url": "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/products/health-illness/ZCQZCR_DM.pdf",
       "payment_terms": "15／20年",
       "insure_age": "15年期0–55歲；20年期0–50歲",
-      "announcement_url": "https://www.cathaylife.com.tw/official/news/hotnews/iform26112677373-news1124"
+      "announcement_url": "https://www.cathaylife.com.tw/official/news/hotnews/iform26112677373-news1124",
+      "sale_date": "2026-11-19",
+      "tii_url": "https://insprod.tii.org.tw/DetailList.aspx?productId=204391MZ9BZCQ22A11E10000000"
     },
     {
       "name": "富邦人壽永富紅運外幣分紅終身壽險",
@@ -20707,7 +20709,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "sector": "人身保險",
       "category": "健康險",
       "status": "現售",
-      "code": "",
+      "code": "DP6",
       "source": "官網",
       "source_name": "國泰人壽官網商品頁／條款／DM（電話行銷專屬）",
       "source_url": "https://www.cathaylife.com.tw/official/products/health-illness/dp6",
@@ -20715,19 +20717,20 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
       "terms_url": "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/products/health-illness/DP6.pdf",
       "dm_url": "https://www.cathaylife.com.tw/official/content/dam/cathaylife-official/files/products/health-illness/DP6_DM.pdf",
       "verified_new_release": true,
-      "change_type": "新商品上架",
+      "change_type": "已確認現售與銷售起日",
       "terms_status": "已核實條款",
       "filing": "115.11.10國壽字第1150110001號函備查（條款）",
       "currency": "新臺幣",
       "official_release_date": "",
-      "sale_date": "",
+      "sale_date": "2026-11-10",
       "stop_date": "",
       "channel": "電話行銷專屬",
       "id": "44282",
       "first_seen_at": "2026-12-01T11:39:28+08:00",
       "first_seen_source": "discovered",
       "payment_terms": "20年",
-      "insure_age": "18歲至60歲"
+      "insure_age": "18歲至60歲",
+      "tii_url": "https://insprod.tii.org.tw/DetailList.aspx?productId=204321MZ2BDP622A11Z10000000"
     },
     {
       "name": "臺銀人壽新松柏長青終身醫療健康保險",
@@ -44084,7 +44087,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-12-16 07:27（台北時間）",
+    "site_updated_at": "2026-12-16 10:37（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
     "count": 44198,
     "stats": {
