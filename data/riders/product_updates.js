@@ -1,5 +1,6 @@
 window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "products": [
+    {"name":"第一金人壽雙台利利率變動型終身壽險(第二次部分變更)","insurer":"第一金人壽","sector":"人身保險","category":"未分類","status":"現售","sale_date":"2023-01-01","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=221131MA2AILB23A11Z10000002","source":"保發中心","id":"32011","original_insurer":"第一金人壽","current_insurer":"第一金人壽","first_seen_at":"2026-11-09T08:14:13.106854+08:00","first_seen_source":"baseline","terms_url":"https://www.firstlife.com.tw/FirstWeb/file/DOCUMENT/5730","terms_status":"已核實條款","terms_source":"官網","terms_checked_at":"2026-12-21"},
     {"name":"新光人壽美鑫傳愛外幣利率變動型終身壽險（定期給付型）","insurer":"新光人壽","sector":"人身保險","category":"未分類","status":"現售","sale_date":"2026-04-01","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=208131MA9B00323B11Z10000000","source":"保發中心","id":"17800","original_insurer":"新光人壽","current_insurer":"新光人壽","first_seen_at":"2026-11-09T08:14:13.106854+08:00","first_seen_source":"baseline","terms_url":"https://salesnet.skl.com.tw/Internet2/1w0_2/93YEAR/A1/A1_3/R4A_1_CT.pdf","terms_status":"已核實條款","terms_source":"官網","terms_checked_at":"2026-12-20"},
     {"name":"新光人壽穩萬利外幣投資連結型年金保險(第2次部分變更)","insurer":"新光人壽","sector":"人身保險","category":"投資型","status":"現售","sale_date":"2026-03-18","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=208491MV1A02523Z11Z30000002","source":"保發中心","id":"17795","original_insurer":"新光人壽","current_insurer":"新光人壽","first_seen_at":"2026-11-09T08:14:13.106854+08:00","first_seen_source":"baseline","terms_url":"https://salesnet.skl.com.tw/Internet2/1w0_2/93YEAR/A1/A1_3/CW031_1_CT_1150318.pdf","terms_status":"已核實條款","terms_source":"官網","terms_checked_at":"2026-12-20"},
     {"name":"南山人壽陪童旅行傷害醫療保險","insurer":"南山人壽","sector":"人身保險","category":"未分類","status":"現售","sale_date":"2022-03-05","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=206221MZ1A30521A11Z10000000","source":"保發中心","id":"14694","original_insurer":"南山人壽","current_insurer":"南山人壽","first_seen_at":"2026-11-09T08:14:13.106854+08:00","first_seen_source":"baseline","terms_url":"https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/8373#page=1","terms_status":"已核實條款","terms_source":"官網","terms_checked_at":"2026-12-19"},
@@ -44170,7 +44171,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-12-20 23:27（台北時間）",
+    "site_updated_at": "2026-12-21 00:00（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
     "count": 44235,
     "stats": {
