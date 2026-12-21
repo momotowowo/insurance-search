@@ -1,5 +1,6 @@
 window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "products": [
+    {"id":"07524","terms_url":"https://www.pcalife.com.tw/.galleries/pdf/PDD/Provision/Life/BCLPLN7.pdf","terms_status":"已核實條款","terms_source":"官網","terms_checked_at":"2026-12-21"},
     {"id":"07523","terms_url":"https://www.pcalife.com.tw/.galleries/pdf/PDD/Provision/Life/BRDPLU3.pdf","terms_status":"已核實條款","terms_source":"官網","terms_checked_at":"2026-12-21"},
     {"id":"07499","terms_url":"https://www.pcalife.com.tw/.galleries/pdf/PDD/Provision/Life/BCLPEN6.pdf","terms_status":"已核實條款","terms_source":"官網","terms_checked_at":"2026-12-21"},
     {"id":"nanshan-hpsi3","name":"南山人壽手護溢百手術醫療終身保險","insurer":"南山人壽","current_insurer":"南山人壽","original_insurer":"南山人壽","sector":"人身保險","category":"健康保險","contract_type":"主約","code":"HPSI3","product_code":"HPSI3","status":"現售","source":"南山人壽官網","source_url":"https://www.nanshanlife.com.tw/nanshanlife/product/103/522","dm_url":"https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12212","filing_no":"南壽研字第1150000127號","filing_date":"2026-12-16","official_release_date":"2026-12-17","first_seen_at":"2026-12-21T10:28:08+08:00","site_added_at":"2026-12-21T10:28:08+08:00","first_seen_source":"discovered","verified_new_release":true,"sale_date":"","stop_date":"未停售","terms_url":"https://www.nanshanlife.com.tw/nanshanlife/portal-api/File/12566","terms_status":"已核實條款","terms_source":"官網","terms_checked_at":"2026-12-21"},
@@ -44176,7 +44177,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-12-21 15:45（台北時間）",
+    "site_updated_at": "2026-12-21 15:46（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
     "count": 44235,
     "stats": {
