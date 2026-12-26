@@ -1,0 +1,59 @@
+{
+  "checked_at": "2026-12-26T23:05:33+08:00",
+  "base_commit": "109d0d4e5578934cf9cb7f68740fad86b305016b",
+  "release": "sales-20261226230533-kgi-nmt",
+  "company": "凱基人壽",
+  "changes": [
+    {
+      "id": "12692",
+      "action": "補缺條款",
+      "fields": {
+        "terms_url": "https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/product-overview/personal/travel/clause/gnmt.pdf",
+        "terms_status": "已核實條款",
+        "terms_source": "官網",
+        "terms_checked_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "00330",
+      "action": "將錯掛新旅行平安保險 NTA 換成同保發編號、同版兒童旅行傷害醫療保險 NMT",
+      "fields": {
+        "terms_url": "https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/product-overview/personal/travel/clause/gnmt.pdf",
+        "terms_status": "已核實條款",
+        "terms_source": "官網",
+        "terms_checked_at": "2026-12-26"
+      }
+    }
+  ],
+  "evidence": {
+    "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=205221MZ1A00721A11Z10000001",
+    "saved": "data/riders/evidence/kgi-tii-main-riders-2026-12-08-grok-1105.json",
+    "sale": "113/01/01",
+    "status": "未停售",
+    "filing": "1123000180；11404900043 (IFRS17 準備金／計算說明規範，不改本份契約保障)",
+    "product": "https://www.kgilife.com.tw/zh-tw/product-overview/personal/travel/nmt",
+    "pdf": {
+      "url": "https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/product-overview/personal/travel/clause/gnmt.pdf",
+      "http": 200,
+      "pages": 3,
+      "bytes": 211830,
+      "sha256": "b0a3e662ce6f5c03dd0095bb8e473f4eb09fbf5d64b7926f96db6b3cb4150d8c",
+      "page1": "112.07.01 中壽商二字第1123000180號、112.08.14 金管保壽字第1120432605號、113.01.01 凱壽商一字第1133000002號；商品全名一致"
+    },
+    "regulator_comparison": "https://law.fsc.gov.tw/Download.ashx?FileID=24292&id=GL004051&type=LAW",
+    "wrong_prior": "00330 NTA PDF 559979 bytes 14p SHA467469d2e2fd0860ca25958d5ed5009a375cf45d4552b8bf2fcf11f4bba19cf0，標題新旅行平安保險，與兒童旅行傷害醫療保險不符。"
+  },
+  "before": {
+    "current": 3847,
+    "missing": 270
+  },
+  "expected_after": {
+    "current": 3847,
+    "missing": 269
+  },
+  "unfinished": [
+    "保留兩個站內 ID，不合併、刪除或變更狀態、分類及主附約配對",
+    "凱基剩3筆；定期壽險附約A 12646與00377同保發編號但現有PDF為114/1/1非113/1/1，未補或改動",
+    "全站剩269筆；繼續查核"
+  ]
+}
