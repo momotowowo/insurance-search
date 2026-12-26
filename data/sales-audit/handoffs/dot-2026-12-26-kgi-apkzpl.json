@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-26T23:59:40+08:00",
+  "base_commit": "c784b6193a870644a94721211181219434ec99f2",
+  "release": "sales-20261226235940-kgi-apkzpl",
+  "changes": [
+    {
+      "id": "12749",
+      "name": "凱基人壽旺旺來利率變動型終身壽險－定期給付型(第1次部分變更)",
+      "fields": {
+        "terms_url": "https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/product-overview/personal/life-refund/clause/whole-life-protection/apkzpl.pdf",
+        "terms_status": "已核實條款",
+        "terms_source": "官網",
+        "terms_checked_at": "2026-12-26"
+      }
+    }
+  ],
+  "evidence": {
+    "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=205131MA1A06123A11Z10000001",
+    "saved": "data/riders/evidence/kgi-tii-main-riders-2026-12-08-grok-1105.json",
+    "sale": "113/01/01",
+    "status": "未停售",
+    "filing": "中壽商一字第1123000040號；金管保壽字第1130492515號",
+    "pdf": {
+      "url": "https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/product-overview/personal/life-refund/clause/whole-life-protection/apkzpl.pdf",
+      "http": 200,
+      "pages": 13,
+      "bytes": 744259,
+      "sha256": "33eac8758ed24d696bb1ecc74f373842d0e632db5020043a09deb074d2f5fe3f",
+      "page1": "112/01/04 中壽商一字1123000040；112/08/14 金管保壽1120432605；113/01/01 凱壽商一字1133000002。完整條款；原始備查文號及銷售日吻合"
+    },
+    "issuer_summary": "https://www.kgilife.com.tw/zh-tw/-/media/files/kgil/product-overview/personal/life-refund/media-folder-2/new-folder-1/apkzpl.pdf",
+    "official_bank_copy": {
+      "url": "https://www.scsb.com.tw/content/insurance/files/B06/product2-41b.pdf",
+      "pages": 13,
+      "sha256": "3aab3df939151c17a3e8f6ed03695ee3e21ca8d1fcfd4abbf284c4e60b4db956",
+      "extracted_text_sha256": "c0743218498e8d2b14b38fb068852b57601c8c4e1099b346fc81e17b2bb12f89",
+      "finding": "官網與銀行兩 PDF 雜湊不同但全 13 頁 pdftotext -layout 完全一致；正式站掛保險公司官網，不需銀行來源例外。"
+    },
+    "regulator": "1130492515 為保險業辦理國外投資管理辦法第15條第8項解釋令配套，現售商品逕修計算說明書，不改保障條款。參考 https://www.honsec.com.tw/uploads/underWriting/2192_4.pdf 印刷頁13–14（實際PDF頁18–19附近）；完整條款無該文號。",
+    "family": "前一版12489已停售113/01/01前，未修改；此為同一家族最新現售，其他同名不同商品不動。"
+  },
+  "before": {
+    "current": 3846,
+    "missing": 264
+  },
+  "expected_after": {
+    "current": 3846,
+    "missing": 263
+  },
+  "unfinished": [
+    "凱基還缺2筆，原中國人壽7筆；其餘持續查核。"
+  ]
+}
