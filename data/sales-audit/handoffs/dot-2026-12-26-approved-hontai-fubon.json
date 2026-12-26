@@ -1,0 +1,136 @@
+{
+  "checked_at": "2026-12-26T23:40:31+08:00",
+  "base_commit": "dc37e2acd5b4cb148c80ccad7f2ebfa5fd78addb",
+  "release": "sales-20261226234031-approved-hontai-fubon",
+  "approval": "使用者 2026-12-26 23:38 明確核准三項例外，僅限這五筆；其他欄位及商品不變。",
+  "changes": [
+    {
+      "id": "21735",
+      "name": "富邦人壽美滿長紅外幣分紅終身壽險(第1次部分變更)",
+      "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=209131MZ1A04723B11Z10000001",
+      "fields": {
+        "terms_url": "https://www.fubon.com/life/api/v1/files/12734/download/%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%BE%8E%E6%BB%BF%E9%95%B7%E7%B4%85%E5%A4%96%E5%B9%A3%E5%88%86%E7%B4%85%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA.pdf",
+        "terms_status": "已核實條款",
+        "terms_source": "官網",
+        "terms_checked_at": "2026-12-26",
+        "name": "富邦人壽美滿長紅外幣分紅終身壽險(第1次部分變更)"
+      }
+    },
+    {
+      "id": "27559",
+      "name": "宏泰人壽意吉棒終身傷害保險",
+      "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=217211MZ1A00723A11Z10000000",
+      "fields": {
+        "status": "停售",
+        "remove_stop_date": "未停售"
+      }
+    },
+    {
+      "id": "27825",
+      "name": "宏泰人壽瑪麗亞長期照顧終身保險(第11次部分變更)",
+      "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=217361MZ6B00123A11Z10000011",
+      "fields": {
+        "terms_url": "https://www.hontai.com.tw/18pages/_upload/files/termLTC.pdf",
+        "terms_status": "已核實條款",
+        "terms_source": "官網",
+        "terms_checked_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "27836",
+      "name": "宏泰人壽泰欣安定期壽險(第2次部分變更)",
+      "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=217131MZ1A00622A11Z10000002",
+      "fields": {
+        "terms_url": "https://www.hontai.com.tw/18pages/_upload/files/termMTCDF.pdf",
+        "terms_status": "已核實條款",
+        "terms_source": "官網",
+        "terms_checked_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "27837",
+      "name": "宏泰人壽金滿溢健康醫療終身保險(第2次部分變更)",
+      "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=217131MZ1B00423A11E10000002",
+      "fields": {
+        "terms_url": "https://www.hontai.com.tw/18pages/_upload/files/termWHC.pdf",
+        "terms_status": "已核實條款",
+        "terms_source": "官網",
+        "terms_checked_at": "2026-12-26"
+      }
+    }
+  ],
+  "evidence": {
+    "NPC": {
+      "id": "27559",
+      "official_order": "https://www.hontai.com.tw/18pages/_upload/files/P20230629009.pdf",
+      "disclosure": "https://www.hontai.com.tw/18pages/_upload/files/7-1.pdf",
+      "finding": "金管保壽字第11201348292號 112/6/28，明列111/7/29備查版本，處分命送達次日停止銷售；送達日未證實，所以不填停售日。保發中心 12/08 仍記未停售，使用者核准依處分書修正。27558、27635、27624均不動。"
+    },
+    "hontai_terms": {
+      "catalogue": "https://www.hontai.com.tw/18pages/_upload/files/5-2_%E5%A5%91%E7%B4%84%E6%A2%9D%E6%AC%BE.pdf",
+      "regulator_comparison": "https://law.fsc.gov.tw/Download.ashx?FileID=24292&id=GL004051&type=LAW",
+      "finding": "官網 2026-11-30 契約條款總表列現行單獨 PDF；原始文號與保發完全一致，後續 11404900041 僅 IFRS17 準備金／計算說明規範。PDF末修日114/1/1早於保發各版銷售日；明確核准例外，不推廣至其他商品。",
+      "pdfs": [
+        {
+          "id": "27825",
+          "code": "LTC",
+          "filing": "1030000830",
+          "sale": "114/01/02",
+          "sha256": "8b1d74f7750f58d797d4b8f89f99322619ffa911e4243a88550e6cb3af2b9a5d",
+          "http": 200,
+          "bytes": 277306,
+          "pages": 5,
+          "source": "data/riders/evidence/hontai-tii-main-riders-2026-12-08-grok-1102.json"
+        },
+        {
+          "id": "27836",
+          "code": "MTCDF",
+          "filing": "1130002064",
+          "sale": "114/04/30",
+          "sha256": "31d6adc11b3e7462240974679f20d5916f9874c12817494171a31f2951d6873d",
+          "http": 200,
+          "bytes": 574771,
+          "pages": 8,
+          "source": "data/riders/evidence/hontai-tii-main-riders-2026-12-04-grok-0955.json"
+        },
+        {
+          "id": "27837",
+          "code": "WHC",
+          "filing": "1130010717",
+          "sale": "114/05/23",
+          "sha256": "5fd1000a40a515a9059cc3ffcff1b3a11c7339cfe0802d90b8e70ec3a9d9fc50",
+          "http": 200,
+          "bytes": 411550,
+          "pages": 10,
+          "source": "data/riders/evidence/hontai-tii-main-riders-2026-12-04-grok-0955.json"
+        }
+      ]
+    },
+    "PFU": {
+      "id": "21735",
+      "tii_source": "data/riders/evidence/fubon-tii-main-riders-2026-12-04-grok-0937.json",
+      "finding": "TII 顯示美富長紅，但精確 209131MZ1A04723B11Z10000001、115/01/01、富壽商精字1140003851 屬美滿長紅 PFU；PFB 是不同商品家族，21760、21699保留。官網 PFU PDF p2 1150101，原備查114/09/30富壽商精1140003851，115/01/01依11404321761修正。",
+      "product": "https://www.fubon.com/life/product/personal/life-refund/PFU",
+      "pdf": {
+        "url": "https://www.fubon.com/life/api/v1/files/12734/download/%E5%AF%8C%E9%82%A6%E4%BA%BA%E5%A3%BD%E7%BE%8E%E6%BB%BF%E9%95%B7%E7%B4%85%E5%A4%96%E5%B9%A3%E5%88%86%E7%B4%85%E7%B5%82%E8%BA%AB%E5%A3%BD%E9%9A%AA.pdf",
+        "http": 200,
+        "pages": 12,
+        "bytes": 654652,
+        "sha256": "77e90bbdd41258f9a667448eeeade9669be974029dab605227e68df27fb0eff7"
+      }
+    }
+  },
+  "before": {
+    "current": 3847,
+    "missing": 269
+  },
+  "expected_after": {
+    "current": 3846,
+    "missing": 264,
+    "filled_terms": 4,
+    "corrected_status": 1
+  },
+  "unfinished": [
+    "其他264筆仍待查，不因本批例外改動其他商品、停售日或主附約配對。"
+  ]
+}
