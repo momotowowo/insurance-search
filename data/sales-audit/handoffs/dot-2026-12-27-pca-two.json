@@ -1,0 +1,61 @@
+{
+  "date_taipei": "2026-12-27 09:59",
+  "base": "a03ac1d09352e6015d75aa5735ca60cacb39d413",
+  "release": "sales-20261227095922-pca-two",
+  "before_missing": 240,
+  "expected_after_missing": 238,
+  "summary": "保誠兩筆112/01/01同版官網完整條款，官方保單借款利率表辨識商品代碼，從保誠公開條款路徑取得精確契約。",
+  "products": [
+    {
+      "id": "07491",
+      "name": "保誠人壽享富樂活終身保險(定期給付型)(第1次部分變更)",
+      "tii_id": "203121MZ1A01823A11Z10000001",
+      "tii_sale_date": "2023-01-01",
+      "tii_status": "未停售",
+      "tii_evidence": "data/riders/evidence/pca-tii-main-riders-2026-12-04-grok-0952.json",
+      "filings": [
+        "1110568",
+        "1110445485"
+      ],
+      "official_pdf": "https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/galleries/pdf/pdd/provision/life/aclpen10.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "pages": 15,
+      "bytes": 630820,
+      "sha256": "f634ebf05049987c819a132948003527276797b4cfc320017f7313a9d8abe841",
+      "verification": "ACLPEN10，111/07/01原始1110568，112/01/01依1110445485修正，日期及所有TII文號一致。",
+      "regulatory_source": null
+    },
+    {
+      "id": "07507",
+      "name": "保誠人壽美利年年外幣終身保險(第2次部分變更)",
+      "tii_id": "203121MZ1A01623B11Z10000002",
+      "tii_sale_date": "2023-01-01",
+      "tii_status": "未停售",
+      "tii_evidence": "data/riders/evidence/pca-tii-main-riders-2026-12-04-grok-0952.json",
+      "filings": [
+        "1091031",
+        "1110445485",
+        "1110462568"
+      ],
+      "official_pdf": "https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/galleries/pdf/pdd/provision/life/bclpeu8.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "pages": 16,
+      "bytes": 716791,
+      "sha256": "8182fdeb1d4eb1338937164f040d032e8ab56edc65310e2f3fd5c8d44bf6a69c",
+      "verification": "BCLPEU8，109/12/02原始1091031，112/01/01依1110445485及1110462568修正；歷史110/07/01 11004909551為第六回經驗生命表，不是另一商品。",
+      "regulatory_source": "https://law.fsc.gov.tw/LawContent.aspx?id=GL003109&media=print"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "07381",
+      "reason": "BCLPEN7匹配TII最新契約文號但印112/01/01，TII銷售日110/07/01矛盾，待確認。"
+    },
+    {
+      "id": "07515",
+      "reason": "ARLPLU12合乎112/01/01及原始1111094和兩行政修訂，但缺TII額外公司備查1111777，暫不補。"
+    }
+  ]
+}
