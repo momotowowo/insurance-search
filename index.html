@@ -7,7 +7,7 @@
   <meta name="description" content="查詢台灣各家壽險商品的類別、現售或停售狀態，並開啟官方契約條款。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <style>
     :root {
       --paper: #f3eee4;
@@ -230,7 +230,7 @@
     .sub { font-size:14px; line-height:1.6; }
     .filter-toggle { display:none; width:100%; margin-top:12px; }
     .loading { padding:16px; margin:12px 0; color:var(--teal); background:#fffdf8; border-radius:12px; }
-    .loading[hidden] { display:none; }
+    .loading[hidden], #retry[hidden] { display:none; }
     .pager { flex-wrap:wrap; }
     td { overflow-wrap:anywhere; }
     @media (min-width:768px) and (max-width:1024px) {
@@ -358,7 +358,7 @@
     <h1>壽險商品速查<span class="title-disclaimer">（資料僅供參考）</span></h1>
     <p class="lead">搜尋商品，點一下展開條款與詳細資料。</p>
 
-    <div id="loading" class="loading" role="status" aria-live="polite">正在載入及解壓縮壽險資料，首次開啟請稍候…</div>
+    <div id="loading" class="loading" role="status" aria-live="polite"><span id="loading-message">正在載入壽險資料，首次開啟請稍候…</span> <button type="button" class="ghost" id="retry" hidden>重新載入</button></div>
     <section class="panel">
       <form class="search" id="search-form" role="search">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="#0d5c4d" stroke-width="2"/><path d="M20 20L16.5 16.5" stroke="#0d5c4d" stroke-width="2" stroke-linecap="round"/></svg>
@@ -446,23 +446,42 @@
     function loadScript(src) {
       return new Promise((resolve,reject) => {
         const script=document.createElement('script');
-        const release = 'sales-20261228114200-approved-dx4-pru02a21';
+        const release = 'sales-20261228114305-startup';
         script.src=src+(src.includes('?') ? '&' : '?')+'v='+release; script.onload=resolve;
-        script.onerror=()=>reject(new Error('資料檔無法開啟，請確認壓縮檔已完整解壓縮。'));
+        script.onerror=()=>reject(new Error('無法下載資料，請檢查網路連線。'));
         document.head.appendChild(script);
       });
     }
-    window.insuranceReady = new Promise(resolve => requestAnimationFrame(()=>setTimeout(resolve,0))).then(async()=>{
+    const loadingMessage = document.getElementById('loading-message');
+    const retryButton = document.getElementById('retry');
+    retryButton.onclick = () => location.reload();
+    const loadingTimer = setTimeout(() => {
+      loadingMessage.textContent = '商品資料載入較久，請稍候或重試。';
+      retryButton.hidden = false;
+    }, 15000);
+    async function loadBaseProducts() {
       if ('DecompressionStream' in window) {
-        await loadScript('data/products-packed.js');
-        const bytes=Uint8Array.from(atob(window.INSURANCE_PACKED),c=>c.charCodeAt(0));
-        window.INSURANCE_PACKED=null;
-        const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
-        const data=JSON.parse(await new Response(stream).text());
-        window.INSURANCE_META=data.meta; window.INSURANCE_PRODUCTS=data.products;
-      } else {
-        await loadScript('data/products.js');
+        try {
+          await loadScript('data/products-packed.js');
+          const bytes = Uint8Array.from(atob(window.INSURANCE_PACKED), c => c.charCodeAt(0));
+          const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+          const data = JSON.parse(await new Response(stream).text());
+          if (!Array.isArray(data.products) || !data.products.length) throw new Error('商品資料不完整');
+          window.INSURANCE_META = data.meta;
+          window.INSURANCE_PRODUCTS = data.products;
+          return;
+        } catch (_) {
+          loadingMessage.textContent = '正在改用未壓縮的商品資料，請稍候…';
+        } finally {
+          window.INSURANCE_PACKED = null;
+        }
       }
+      await loadScript('data/products.js');
+      if (!Array.isArray(window.INSURANCE_PRODUCTS) || !window.INSURANCE_PRODUCTS.length) {
+        throw new Error('商品資料不完整');
+      }
+    }
+    window.insuranceReady = loadBaseProducts().then(async () => {
       await loadScript('data/riders/product_updates.js');
       const verifiedUpdates = window.INSURANCE_RIDER_PRODUCT_UPDATES;
       const mergedProducts = new Map(window.INSURANCE_PRODUCTS.map(p => [p.id, p]));
@@ -1305,12 +1324,16 @@
       } catch (_) { status('同步服務載入失敗，仍可使用本機我的最愛。'); }
     }
     setupFirebase();
+    clearTimeout(loadingTimer);
     $("loading").hidden=true;
     $("filter-toggle").onclick=()=>{
       setFiltersExpanded($('filter-toggle').getAttribute('aria-expanded') !== 'true');
     };
     } catch(error) {
-      document.getElementById('loading').textContent='載入失敗：'+error.message+' 請重新整理後再試。';
+      clearTimeout(loadingTimer);
+      loadingMessage.textContent = '載入失敗，請重新載入。';
+      retryButton.hidden = false;
+      console.error(error);
     }
     })();
   </script>
