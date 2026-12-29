@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-29 19:58（台北時間）",
+  "base_commit": "c27ec64dcf6c7f58119b57bd4e8e3a52057cce54",
+  "release": "sales-20261229195800-skl-pd-ibdisclosure",
+  "scope": "新光金佳鑽官方申報同版條款，只改四欄",
+  "before": {
+    "current": 3845,
+    "missing": 215,
+    "riders": 34
+  },
+  "expected_after": {
+    "current": 3845,
+    "missing": 214,
+    "riders": 34
+  },
+  "verified": [
+    {
+      "id": "17646",
+      "name": "新光人壽金佳鑽利率變動型終身壽險（定期給付型）(第1次部分變更)",
+      "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=208131MA1A06923A11Z10000001",
+      "tii_evidence": "data/sales-audit/grok-scope2-onsale-live-refresh-batch73-2026-11-26.json",
+      "regulatory_product": "https://ins-info.ib.gov.tw/customer/life5-1-1.aspx?UID=03458902&proc=208131MA1A06923A11Z10000001",
+      "filename": "PD_2_CT.pdf",
+      "filing_original": "113/01/24 新壽商開字第1130000013號函備查",
+      "latest_revision": "114/01/01 依113/09/23金管保壽字第1130427324號函修正",
+      "sale_date": "2025-01-01",
+      "pages": 12,
+      "bytes": 438784,
+      "sha256": "7d4c74807dbddc6f5b2ff61dee904c135abfac3617dcfe6b6563ac5f738f36eb",
+      "url": "https://ins-info.ib.gov.tw/FSC/DownLoad.aspx?file=J2On8LjXSnVts5stgNYLnLGr!pc002fd2RO7To51Wi9NC75J4SjJyLLgtPdC4EIekgbFO!pc002b5OJ8ByDRM4MszHGsfocnwbGpTUSwTXwbfYs6P00!pc002b2J8PebGeo328PvXbaw21CRylUovsgrQgUNSMIEFIogsz4w!pc003d!pc003d",
+      "verification": "保發商品代碼、兩文號、2025/1/1銷售日與保險局申報及完整12頁PDF檔頭一致；雙UA HTTP200相同SHA與PDF EOF。"
+    }
+  ],
+  "excluded": [
+    "17172 EZA99_2_CT 最後文號不符保發11404900041，未掛。其餘版次不符未修改。"
+  ]
+}
