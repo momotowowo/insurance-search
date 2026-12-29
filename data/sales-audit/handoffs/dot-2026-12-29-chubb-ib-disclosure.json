@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-12-29 17:03（台北時間）",
+  "base_commit": "990d3d103a4de5d45ec277c371c5f6339d3f89af",
+  "release": "sales-20261229170300-chubb-ibdisclosure",
+  "scope": "安達現售附約，保險局公開資訊觀測站保險公司申報契約條款，精確商品代碼與版本核對；不修改商品狀態或售日",
+  "before": {
+    "current": 3845,
+    "missing": 219,
+    "riders": 37
+  },
+  "expected_after": {
+    "current": 3845,
+    "missing": 218,
+    "riders": 36
+  },
+  "verified": [
+    {
+      "id": "36465",
+      "name": "安達人壽愛在安達一年定期健康保險附約(第4次部分變更)",
+      "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=256391RZ1ARCH21A11Z10000004",
+      "tii_evidence": "data/sales-audit/handoffs/gpt-2026-12-21-hontai-pca-chubb-official-contracts.json (2024/10/01 現售)",
+      "issuer_disclosure": "https://life.chubb.com/tw-zh/about-us/information-disclosure.html",
+      "regulatory_product": "https://ins-info.ib.gov.tw/customer/life5-1-1.aspx?UID=53023050&proc=256391RZ1ARCH21A11Z10000004",
+      "filename": "RCJ_20241001.pdf",
+      "original_filing": "康健(商)字第11000000290號函備查",
+      "latest_revision": "113/10/01 依113/06/28金管保壽字第11304207572號函修正",
+      "pages": 8,
+      "bytes": 221104,
+      "sha256": "619e817e7d3cbd2553303342bea602c6726751b2d06a60204da148826b669e0d",
+      "url": "https://ins-info.ib.gov.tw/FSC/DownLoad.aspx?file=J2On8LjXSnVts5stgNYLnLGr!pc002fd2RO7To51Wi9NC75J4SjJyLLgtPdFf18!pc002bRD0sFTy6WeEmah71n0Q7tZvSb307fd3slo90HE5P!pc002bct0Cqn!pc002fLjcFeXzq8rnAfgA8FzXk1J!pc002fd5M8ExQ2ii5GMHSFYTHredYG3ESkPst",
+      "verification": "保險局同一精確保發商品代碼公開申報頁，契約條款下載實際取得完整8頁PDF，檔頭原始及末次文號與申報欄位相同、末次修正日與TII銷售日相同；桌機、手機UA獨立下載相同SHA與EOF。"
+    }
+  ],
+  "excluded": [
+    "36574 TFQ05_20250101.pdf 保發文號11404900041，申報PDF僅1130427324，不掛。",
+    "36447 申報商品查詢有精確ID，但基本資訊查無商品資料，待查。",
+    "指定停售台灣人壽44390另續查公開來源。"
+  ]
+}
