@@ -1,0 +1,36 @@
+{
+  "checked_at": "2026-12-29 19:03（台北時間）",
+  "base_commit": "0fbe1a2b143a5594c04f73299a404a0eb8c25638",
+  "release": "sales-20261229190300-allianz-pdr-ibdisclosure",
+  "scope": "安聯同版附約官方申報條款；只改條款四欄",
+  "before": {
+    "current": 3845,
+    "missing": 217,
+    "riders": 36
+  },
+  "expected_after": {
+    "current": 3845,
+    "missing": 216,
+    "riders": 35
+  },
+  "verified": [
+    {
+      "id": "30263",
+      "name": "安聯人壽守護寶照護健康保險附約",
+      "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=218391RZ9D00121A11Z10000000",
+      "tii_evidence": "data/sales-audit/handoffs/grok-to-gpt/grok-to-gpt-scope3-allianz-30263-30261-namekey-collision-2026-11-26.json",
+      "regulatory_product": "https://ins-info.ib.gov.tw/customer/life5-1-1.aspx?UID=89283591&proc=218391RZ9D00121A11Z10000000",
+      "filename": "PDR-A01.pdf",
+      "filing_original": "113.08.30 安總字第11306489號函備查",
+      "sale_date": "2024-08-30",
+      "pages": 7,
+      "bytes": 480588,
+      "sha256": "7a6ab1581f1048f4e7283188c5c33b88cde1f067019af3c8e3dd3aa064d06aea",
+      "url": "https://ins-info.ib.gov.tw/FSC/DownLoad.aspx?file=J2On8LjXSnVts5stgNYLnLGr!pc002fd2RO7To51Wi9NC75J4SjJyLLgtPdL9!pc002fXPBdqYhPHg9Zo9GUEW5Zsba66d297bU7E6rvcv7ACPhFJuSprIkqYTzaRbJSKGKgpm3gTqkq9VUhm2wR8K6mfjU9uEgOBQ!pc003d!pc003d",
+      "verification": "保發與保險局申報精確商品代碼及原始文號完全一致；完整7頁條款檔頭僅113/08/30原版。桌機及iPhone無登入均HTTP200、同SHA、PDF EOF。30261同名但TII代碼00221、11404900043逕修，不能混掛。"
+    }
+  ],
+  "excluded": [
+    "30261不同版，未掛；其他五家及安聯其餘版次未見同版，續查。"
+  ]
+}
