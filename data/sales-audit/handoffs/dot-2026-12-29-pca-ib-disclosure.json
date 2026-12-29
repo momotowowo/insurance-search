@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-12-29 18:05（台北時間）",
+  "base_commit": "16bfc5be7199e4e0341c4b0a57c0f82c6ecd1703",
+  "release": "sales-20261229180500-pca-ib-disclosure",
+  "scope": "保誠人壽公開資訊申報條款，僅條款四欄；不改原銷售日或承保公司歸屬",
+  "before": {
+    "current": 3845,
+    "missing": 218,
+    "riders": 36
+  },
+  "expected_after": {
+    "current": 3845,
+    "missing": 217,
+    "riders": 36
+  },
+  "verified": [
+    {
+      "id": "07381",
+      "name": "保誠人壽實利充沛終身保險(第2次部分變更)",
+      "tii": "https://insprod.tii.org.tw/DetailList.aspx?productId=203121MZ1A01723A11Z10000002",
+      "tii_evidence": "data/riders/evidence/pca-tii-main-riders-2026-12-04-grok-0952.json",
+      "regulatory_product": "https://ins-info.ib.gov.tw/customer/life5-1-1.aspx?UID=03358805&proc=203121MZ1A01723A11Z100001",
+      "regulatory_name": "保誠人壽實利充沛終身保險(110年07月01日後投保)",
+      "filename": "BCLPEN7.pdf",
+      "filing_original": "109/12/21 保誠總字第1090995號",
+      "first_revision": "110/07/01 依110/03/29金管保財字第11004909551號令修正",
+      "second_revision": "112/01/01 依111/08/30金管保壽字第1110445485號函修正",
+      "sale_date": "2021-07-01",
+      "bytes": 901395,
+      "pages": 15,
+      "sha256": "b0d15591f8aa4243f329c9c5db28cd88104d8e9fc1baf31bb4ca9560e79126a7",
+      "url": "https://ins-info.ib.gov.tw/FSC/DownLoad.aspx?file=J2On8LjXSnVts5stgNYLnLGr!pc002fd2RO7To51Wi9NC75J4SjJyLLgtPdNIx8FLJx4URx0O18x1LZCCwe77ptYKkEqdkNZ4uWrYeewR6VQUsRB5XY57K!pc002bl7DKqamRwtUjx7D6rT74XB0iMh!pc002fhXg1azcBuw!pc003d!pc003d",
+      "verification": "保發第2次明列原始1090995、最後1110445485及110/07/01銷售日；保險局申報以基礎代碼及110/07/01後投保範圍分列，完整PDF檔頭原始與兩次修正吻合，第二次修正日期112/01/01，保留原銷售日起始日。10頁主契約及附件共15頁；桌機手機均同SHA、HTTP200及EOF。另110/06/30前投保版本不採用。"
+    }
+  ],
+  "excluded": [
+    "07515 ARLPLU12 申報檔雜湊與現有舊檔相同，欠保發1111777，不掛。",
+    "其他公司精確代碼與申報名稱查詢未見同版，續查。"
+  ]
+}
