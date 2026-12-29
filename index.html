@@ -446,7 +446,7 @@
     function loadScript(src) {
       return new Promise((resolve,reject) => {
         const script=document.createElement('script');
-        const release = 'sales-20261229040500-skl-rk';
+        const release = 'sales-20261229093500-firstlife-fuc-archive';
         script.src=src+(src.includes('?') ? '&' : '?')+'v='+release; script.onload=resolve;
         script.onerror=()=>reject(new Error('無法下載資料，請檢查網路連線。'));
         document.head.appendChild(script);
@@ -1014,11 +1014,12 @@
       const termsUrl = officialTermsUrl(p);
       const approval = p.approval_url ? ` <a class="sub" href="${escapeAttr(p.approval_url)}" target="_blank" rel="noopener noreferrer">保險局核准公告</a>` : "";
       if (!termsUrl) return `<span class="sub">條款尚未取得</span>` + tii + dm + approval;
+      const termsLabel = p.terms_source === "官網歷史存檔" ? "開啟條款（官網歷史存檔）" : "開啟條款";
       // Cross-site POST in a new tab is often blocked on phones; use a normal link for GET terms.
       if (p.terms_method === "POST" && p.terms_params) {
-        return `<button class="ghost" type="button" data-i="${i}">開啟條款</button>` + tii + dm;
+        return `<button class="ghost" type="button" data-i="${i}">${termsLabel}</button>` + tii + dm;
       }
-      return `<a class="ghost" href="${escapeAttr(termsUrl)}" target="_blank" rel="noopener noreferrer">開啟條款</a>` + tii + dm;
+      return `<a class="ghost" href="${escapeAttr(termsUrl)}" target="_blank" rel="noopener noreferrer">${termsLabel}</a>` + tii + dm;
     }
 
     function metaLine(p) {
