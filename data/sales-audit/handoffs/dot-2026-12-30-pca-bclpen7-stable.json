@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-30 08:57（台北時間）",
+  "base_commit": "ee73e13218f05b804ac29974324b6f563378d6d8",
+  "release": "sales-20261230085700-pca-bclpen7-stable",
+  "scope": "修復保誠07381原先保險局過期下載網址；只更新條款來源、網址、查核日期，不改商品狀態或日期",
+  "before": {
+    "current": 3845,
+    "missing": 213,
+    "riders": 33,
+    "known_failed_downloads": 5
+  },
+  "expected_after": {
+    "current": 3845,
+    "missing": 213,
+    "riders": 33,
+    "known_failed_downloads": 4
+  },
+  "verified": [
+    {
+      "id": "07381",
+      "name": "保誠人壽實利充沛終身保險(第2次部分變更)",
+      "url": "https://www.pcalife.com.tw/content/dam/prudential-aem-lbu/pcalt/zh_TW/galleries/pdf/pdd/provision/life/bclpen7.pdf",
+      "previous_url": "https://ins-info.ib.gov.tw/FSC/DownLoad.aspx?file=J2On8LjXSnVts5stgNYLnLGr!pc002fd2RO7To51Wi9NC75J4SjJyLLgtPdNIx8FLJx4URx0O18x1LZCCwe77ptYKkEqdkNZ4uWrYeewR6VQUsRB5XY57K!pc002bl7DKqamRwtUjx7D6rT74XB0iMh!pc002fhXg1azcBuw!pc003d!pc003d",
+      "previous_handoff": "dot-2026-12-29-pca-ib-disclosure.json",
+      "sha256": "b0d15591f8aa4243f329c9c5db28cd88104d8e9fc1baf31bb4ca9560e79126a7",
+      "bytes": 901395,
+      "pages": 15,
+      "verification": "保誠官網固定PDF，桌機及iPhone HTTP200 application/pdf，與已核實保險局同版PDF位元組及SHA完全一致；保誠總字1090995、11004909551、1110445485；完整EOF。"
+    }
+  ],
+  "remaining_link_repairs": [
+    "36465",
+    "30263",
+    "44306",
+    "17646"
+  ],
+  "separate_stopped_missing": "44390"
+}
