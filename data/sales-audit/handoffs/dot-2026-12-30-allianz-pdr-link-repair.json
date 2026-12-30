@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-12-30 10:57（台北時間）",
+  "base_commit": "13c8cb4504c3e364ef12197306b30f0411995107",
+  "release": "sales-20261230105700-allianz-pdr-link-repair",
+  "scope": "修復安聯30263原保險局過期下載網址；僅條款來源、網址、查核日期",
+  "before": {
+    "current": 3845,
+    "missing": 213,
+    "riders": 33,
+    "known_failed_downloads": 4
+  },
+  "expected_after": {
+    "current": 3845,
+    "missing": 213,
+    "riders": 33,
+    "known_failed_downloads": 3
+  },
+  "verified": [
+    {
+      "id": "30263",
+      "name": "安聯人壽守護寶照護健康保險附約",
+      "url": "https://es.allianz.com.tw/partner/FileDownload/FileDownload.aspx?GUID=fe02768c-7fac-46e5-af91-4555fd5a0620",
+      "previous_url": "https://ins-info.ib.gov.tw/FSC/DownLoad.aspx?file=J2On8LjXSnVts5stgNYLnLGr!pc002fd2RO7To51Wi9NC75J4SjJyLLgtPdL9!pc002fXPBdqYhPHg9Zo9GUEW5Zsba66d297bU7E6rvcv7ACPhFJuSprIkqYTzaRbJSKGKgpm3gTqkq9VUhm2wR8K6mfjU9uEgOBQ!pc003d!pc003d",
+      "previous_handoff": "dot-2026-12-29-allianz-pdr-ib-disclosure.json",
+      "sha256": "7a6ab1581f1048f4e7283188c5c33b88cde1f067019af3c8e3dd3aa064d06aea",
+      "bytes": 480588,
+      "pages": 7,
+      "verification": "安聯官網公開契約條款清單實際同名列按鈕回傳PDF；原始11306489，與保險局已核實同版位元組完全一致。10:03及約10:57兩輪獨立桌機、手機訪客 HTTP200 application/pdf同SHA及EOF；另一獨立GUID亦同檔。GUID可能隨時間失效，持續複查，不稱永久。30261為不同保發商品原始文號，不變更。"
+    }
+  ],
+  "remaining_link_repairs": [
+    "36465",
+    "44306",
+    "17646"
+  ],
+  "separate_stopped_missing": "44390"
+}
