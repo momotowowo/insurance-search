@@ -1,5 +1,6 @@
 window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "products": [
+    {"name":"中國人壽鑫收益變額壽險","insurer":"中國人壽","sector":"人身保險","category":"投資型","status":"停售","sale_date":"2021-11-14","stop_date":"","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=205131MV1A03023A11C90000000","source":"保發中心","id":"12272","original_insurer":"中國人壽","current_insurer":"凱基人壽","first_seen_at":"2026-11-09T08:14:13.106854+08:00","first_seen_source":"baseline","insurer_assignment_status":"verified_merge"},
     {"name":"宏泰人壽保倍心安傷害保險(第4次部分變更)","insurer":"宏泰人壽","sector":"人身保險","category":"未分類","status":"現售","sale_date":"2023-02-09","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=217211MZ1A00621A11Z10000004","source":"保發中心","id":"27595","original_insurer":"宏泰人壽","current_insurer":"宏泰人壽","first_seen_at":"2026-11-09T08:14:13.106854+08:00","first_seen_source":"baseline","terms_url":"https://web.archive.org/web/20230802231311id_/http://www.hontai.com.tw/18pages/_upload/files/termTMADD.pdf","terms_status":"已核實條款","terms_source":"官網歷史存檔","terms_checked_at":"2026-12-30"},
     {"name":"宏泰人壽金添利利率變動型終身保險(第4次部分變更)","insurer":"宏泰人壽","sector":"人身保險","category":"未分類","status":"現售","sale_date":"2023-02-09","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=217131MA4B00123A11Z10000004","source":"保發中心","id":"27613","original_insurer":"宏泰人壽","current_insurer":"宏泰人壽","first_seen_at":"2026-11-09T08:14:13.106854+08:00","first_seen_source":"baseline","terms_url":"https://web.archive.org/web/20240918142530id_/http://www.hontai.com.tw/18pages/_upload/files/termITO.pdf","terms_status":"已核實條款","terms_source":"官網歷史存檔","terms_checked_at":"2026-12-30"},
     {"name":"宏泰人壽可樂美美元利率變動型終身壽險","insurer":"宏泰人壽","sector":"人身保險","category":"未分類","status":"現售","sale_date":"2024-01-19","stop_date":"未停售","tii_url":"https://insprod.tii.org.tw/DetailList.aspx?productId=217131MA1A03223B11Z10000000","source":"保發中心","id":"27697","original_insurer":"宏泰人壽","current_insurer":"宏泰人壽","first_seen_at":"2026-11-09T08:14:13.106854+08:00","first_seen_source":"baseline","terms_url":"https://web.archive.org/web/20240918154446id_/http://www.hontai.com.tw/18pages/_upload/files/termUPE.pdf","terms_status":"已核實條款","terms_source":"官網歷史存檔","terms_checked_at":"2026-12-30"},
@@ -42686,7 +42687,7 @@ window.INSURANCE_RIDER_PRODUCT_UPDATES= {
   "meta": {
     "title": "台灣壽險商品公開資料",
     "fetched_at": "2026-11-08 08:21（台北時間）；保發中心壽險 2026-11-08（台北時間）",
-    "site_updated_at": "2026-12-30 14:41（台北時間）",
+    "site_updated_at": "2026-12-31 00:30（台北時間）",
     "site_updated_at_rule": "每次推上 main 更新網站，都要把 site_updated_at 改成該次提交當下的台北時間，格式 YYYY-MM-DD HH:MM（台北時間）。包括每日早上查核：即使只保存 data/source-checks/、沒有改商品，也要一起更新本欄並上調 index.html 的 release token。兩個 overlay 檔值必須一致，原地修改，不可用 JSON 重產 JS（JS 另有 00615）。不要改或刪 fetched_at。完整規則見 data/sales-audit/shared-rules.md。",
     "count": 44235,
     "stats": {
