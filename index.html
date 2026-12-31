@@ -446,7 +446,7 @@
     function loadScript(src) {
       return new Promise((resolve,reject) => {
         const script=document.createElement('script');
-        const release = 'sales-20261231172133-esun3-gov6-detail';
+        const release = 'sales-20261231215231-gov2-detail';
         script.src=src+(src.includes('?') ? '&' : '?')+'v='+release; script.onload=resolve;
         script.onerror=()=>reject(new Error('無法下載資料，請檢查網路連線。'));
         document.head.appendChild(script);
