@@ -446,7 +446,7 @@
     function loadScript(src) {
       return new Promise((resolve,reject) => {
         const script=document.createElement('script');
-        const release = 'sales-20270102095936-taiwanbank-xb-xc-je-stop';
+        const release = 'sales-20270102125601-pca-07515-terms-note';
         script.src=src+(src.includes('?') ? '&' : '?')+'v='+release; script.onload=resolve;
         script.onerror=()=>reject(new Error('無法下載資料，請檢查網路連線。'));
         document.head.appendChild(script);
@@ -1016,12 +1016,13 @@
       const detailUrl = p.terms_detail_url || "";
       const detail = /^https:\/\/ins-info\.ib\.gov\.tw\/customer\/life5-1-1\.aspx\?/.test(detailUrl) ? ` <a class="ghost" href="${escapeAttr(detailUrl)}" target="_blank" rel="noopener noreferrer">保險局商品明細（點契約條款）</a>` : "";
       if (!termsUrl) return `<span class="sub">${detail ? "PDF直連待補" : "條款尚未取得"}</span>` + detail + tii + dm + approval;
-      const termsLabel = p.terms_source === "官網歷史存檔" ? "開啟條款（官網歷史存檔）" : p.terms_source === "保險局公開資訊觀測站" ? "開啟條款（保險局公開資訊）" : "開啟條款";
+      const termsLabel = p.terms_version_note ? "開啟條款（文號差異）" : p.terms_source === "官網歷史存檔" ? "開啟條款（官網歷史存檔）" : p.terms_source === "保險局公開資訊觀測站" ? "開啟條款（保險局公開資訊）" : "開啟條款";
+      const termsNote = p.terms_version_note ? ` <span class="sub">${escapeHtml(p.terms_version_note)}</span>` : "";
       // Cross-site POST in a new tab is often blocked on phones; use a normal link for GET terms.
       if (p.terms_method === "POST" && p.terms_params) {
-        return `<button class="ghost" type="button" data-i="${i}">${termsLabel}</button>` + tii + dm;
+        return `<button class="ghost" type="button" data-i="${i}">${termsLabel}</button>` + termsNote + tii + dm;
       }
-      return `<a class="ghost" href="${escapeAttr(termsUrl)}" target="_blank" rel="noopener noreferrer">${termsLabel}</a>` + tii + dm;
+      return `<a class="ghost" href="${escapeAttr(termsUrl)}" target="_blank" rel="noopener noreferrer">${termsLabel}</a>` + termsNote + tii + dm;
     }
 
     function metaLine(p) {
